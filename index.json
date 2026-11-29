@@ -51453,6 +51453,33 @@
         "edgar": "f085527fbea5b719a7c0a140c4fdeabf76bfcafb9a6e883cb1e85fb75e9a3998",
         "fred": "81826733bb49d221834610d4bb08fe7241ffded0916cdaa1ca2896f8a78cd27d"
       }
+    },
+    {
+      "report_id": "20261129T052942Z-1a043edb/SCHW",
+      "ticker": "SCHW",
+      "generated_at": "2026-11-29T05:30:00.476626+00:00",
+      "as_of": "2026-11-28",
+      "quality": "ready",
+      "market_as_of": "2026-11-27",
+      "news_as_of": "2026-11-28",
+      "sha256": {
+        "md": "eb8818191d221920843c28182f14a327f2091eee475d69343ebd585ab0feb1b8",
+        "json": "59fd65de6796340f20db704b5c096433d8ced514cfb37c2dc64bfc834bee55af",
+        "pdf": "ba152686dbb7b05a223cd6811f1cfc4c6eb562fab5cc668932be1a40eaf260bd"
+      },
+      "md": "archive/20261129T052942Z-1a043edb/SCHW/SCHW-intelligence-20261128.md",
+      "json": "archive/20261129T052942Z-1a043edb/SCHW/SCHW-intelligence-20261128.json",
+      "pdf": "archive/20261129T052942Z-1a043edb/SCHW/SCHW-intelligence-20261128.pdf",
+      "source_sha256": {
+        "quant": "88f1187a2c3192d2d9977dac95fa0743084431257dc7d0c9304b2e5ff0ef0e35",
+        "info": "a44298eda2ba32b6edd202fae91703d99cf9845eddcec00a2ad99a225f701d85",
+        "ai-intel": "684ae02e2b3035f6b91beb4cedb8cbbb8b9b17b26142ee0fbee85b94436dd685",
+        "rss-items": "7b340814c2e2fcb90208e6dfe5220d443c8c1a6a8ff6aab5c5718322f93ef9f0",
+        "comparables": "f2e14eb0949a756502fcaede2e96b07811c193eea20cb07a213a24cc2534e875",
+        "earnings": "87a8cdad58dcaccafb9d54a655a7662c55d426741961513013f40423982bddc7",
+        "edgar": "2d55aea193fe0c09fb0c73e963cb845514f608cb257bb0823ae552e84dc623b7",
+        "fred": "6c9a45a040f17e9933d5f30eb446faca7d30a23b73cab8da7edb01cefff9a06b"
+      }
     }
   ],
   "refresh_plan": {
@@ -51629,7 +51656,9 @@
       "VRTX",
       "XYL"
     ],
-    "successful_tickers": [],
+    "successful_tickers": [
+      "SCHW"
+    ],
     "reused_tickers": [],
     "workflow_run_id": "46229337523",
     "degraded_tickers": [],
@@ -51688,9 +51717,22 @@
       "XYL"
     ],
     "ai_deferred_tickers": [],
-    "stage_seconds": {},
+    "stage_seconds": {
+      "SCHW": {
+        "quant": 2.018,
+        "ai_extract": 4.226,
+        "comparables": 1.719,
+        "earnings": 1.268,
+        "edgar": 2.119,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.565
+      }
+    },
     "current_ticker": "SCHW",
-    "last_progress_at": "2026-11-29T05:29:46.437682+00:00"
+    "last_progress_at": "2026-11-29T05:29:46.437682+00:00",
+    "news_cache_candidates": {
+      "SCHW": 1
+    }
   },
   "last_complete_refresh": "2026-11-28T06:10:51.485269+00:00",
   "last_complete_business_date": "2026-11-27"
