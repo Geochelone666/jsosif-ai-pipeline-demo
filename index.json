@@ -51480,6 +51480,33 @@
         "edgar": "2d55aea193fe0c09fb0c73e963cb845514f608cb257bb0823ae552e84dc623b7",
         "fred": "6c9a45a040f17e9933d5f30eb446faca7d30a23b73cab8da7edb01cefff9a06b"
       }
+    },
+    {
+      "report_id": "20261129T052942Z-1a043edb/ENB",
+      "ticker": "ENB",
+      "generated_at": "2026-11-29T05:30:12.311071+00:00",
+      "as_of": "2026-11-28",
+      "quality": "ready",
+      "market_as_of": "2026-11-27",
+      "news_as_of": "2026-11-28",
+      "sha256": {
+        "md": "ae69d8219012301939c4ddbe686533b3e43d302cf990b2cecd783a4eafddf2b1",
+        "json": "202dc60110ae07bd747c8bc58f40b0d577b7cc6d8c30f13520f6206a5e22377a",
+        "pdf": "54cda83007d0eb9b4a52ccb1de58317e58e0aec9fba1935f73c3f93099bb579a"
+      },
+      "md": "archive/20261129T052942Z-1a043edb/ENB/ENB-intelligence-20261128.md",
+      "json": "archive/20261129T052942Z-1a043edb/ENB/ENB-intelligence-20261128.json",
+      "pdf": "archive/20261129T052942Z-1a043edb/ENB/ENB-intelligence-20261128.pdf",
+      "source_sha256": {
+        "quant": "ba03c8b73226eb7cba598db88cdce201b4cbac6732735f21e82bf4d8d8763755",
+        "info": "55bf8aeb92896bce10dacc518dffe7925de4f594b2c6de764a89bd27a2d29c16",
+        "ai-intel": "be9231fe8cec1924f11f4d4fc08495ed637783127e4fc5b8ba944d17fde52302",
+        "rss-items": "f38405242fc6ee58e2bc36c55e1dfad04c52190b368ed90bd4b0ae579e31bb2d",
+        "comparables": "755fda0cb17da41148c8b8355cf05ddd4e8abc764821afe7b8053c86c71e5537",
+        "earnings": "44cc791323e48ca4b25e328d0579a3e2abb07228a03909c205becc6f3f06d96c",
+        "edgar": "83c3d9e07b9d286ac249125859caeca15a910785114e8f2db2bd443ca118b3b1",
+        "fred": "6c9a45a040f17e9933d5f30eb446faca7d30a23b73cab8da7edb01cefff9a06b"
+      }
     }
   ],
   "refresh_plan": {
@@ -51657,7 +51684,8 @@
       "XYL"
     ],
     "successful_tickers": [
-      "SCHW"
+      "SCHW",
+      "ENB"
     ],
     "reused_tickers": [],
     "workflow_run_id": "46229337523",
@@ -51726,12 +51754,22 @@
         "edgar": 2.119,
         "regenerate_report": 0.114,
         "report_pdf": 0.565
+      },
+      "ENB": {
+        "quant": 0.968,
+        "ai_extract": 0.565,
+        "comparables": 1.618,
+        "earnings": 1.268,
+        "edgar": 2.62,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.466
       }
     },
     "current_ticker": "ENB",
     "last_progress_at": "2026-11-29T05:30:02.681912+00:00",
     "news_cache_candidates": {
-      "SCHW": 1
+      "SCHW": 1,
+      "ENB": 7
     }
   },
   "last_complete_refresh": "2026-11-28T06:10:51.485269+00:00",
