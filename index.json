@@ -52857,6 +52857,33 @@
         "edgar": "28696725205966a0710cca1fd5ff6d4e71bd2ac969ee83f157c38c4356eadbfb",
         "fred": "f93c439d20ce55528303f826064d34b8933662718d50d8ceee847cafaece5530"
       }
+    },
+    {
+      "report_id": "20261130T060117Z-599d8557/NVAX",
+      "ticker": "NVAX",
+      "generated_at": "2026-11-30T06:02:55.878129+00:00",
+      "as_of": "2026-11-29",
+      "quality": "degraded",
+      "market_as_of": "2026-11-27",
+      "news_as_of": "2026-11-29",
+      "sha256": {
+        "md": "e0f84d6e99d564a8cd50b63b8b8cfab2ab3eede6a91e7e304255adad20ee6fd0",
+        "json": "b060d58c986261299a3c9f10038bb41017868405e412df43eb51430bc8198502",
+        "pdf": "bc274d3007c1c2ce39275741f06d816593b888b456e29370e861b6dbcddee416"
+      },
+      "md": "archive/20261130T060117Z-599d8557/NVAX/NVAX-intelligence-20261129.md",
+      "json": "archive/20261130T060117Z-599d8557/NVAX/NVAX-intelligence-20261129.json",
+      "pdf": "archive/20261130T060117Z-599d8557/NVAX/NVAX-intelligence-20261129.pdf",
+      "source_sha256": {
+        "quant": "85498f44daaf23160286511603286a1a9214a3126bbd77c5024dd176d07398e8",
+        "info": "833245761a61cb4aeb2b355f6f16ce670bcb91af3f4bc3fbc50e1518db5d2f44",
+        "ai-intel": "231e49e7eee9fb67b22d903b3ac1fef9fd30365aa45ab8ef9f09a572c3411df9",
+        "rss-items": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "comparables": "5c42f0841231119c8abb5e234fde825656ede1916363fa1a172d24a4e41a2ce6",
+        "earnings": "2929b5dd0644559e315cbe26a0d5cc5f456394141cdd037977f84c9f0112a253",
+        "edgar": "cdb7f49e2004af0713f02f0162c1cb6fde59c0412fb2dae3ce0ed9a2b5d9e619",
+        "fred": "f93c439d20ce55528303f826064d34b8933662718d50d8ceee847cafaece5530"
+      }
     }
   ],
   "refresh_plan": {
@@ -53035,13 +53062,15 @@
     ],
     "successful_tickers": [
       "SPGI",
-      "BRK-B"
+      "BRK-B",
+      "NVAX"
     ],
     "reused_tickers": [],
     "workflow_run_id": "46363345550",
     "degraded_tickers": [
       "SPGI",
-      "BRK-B"
+      "BRK-B",
+      "NVAX"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -53116,13 +53145,23 @@
         "edgar": 1.968,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
+      },
+      "NVAX": {
+        "quant": 0.816,
+        "ai_extract": 23.477,
+        "comparables": 1.417,
+        "earnings": 0.867,
+        "edgar": 1.969,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.418
       }
     },
     "current_ticker": "NVAX",
     "last_progress_at": "2026-11-30T06:02:24.736467+00:00",
     "news_cache_candidates": {
       "SPGI": 8,
-      "BRK-B": 22
+      "BRK-B": 22,
+      "NVAX": 3
     }
   },
   "last_complete_refresh": "2026-11-29T05:29:42.088676+00:00",
