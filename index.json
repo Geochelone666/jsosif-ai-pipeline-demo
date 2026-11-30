@@ -53505,6 +53505,33 @@
         "edgar": "d8ab10f077d207a698f5ecede5d36f0629ab079656152bd647ee9399ae453e99",
         "fred": "f93c439d20ce55528303f826064d34b8933662718d50d8ceee847cafaece5530"
       }
+    },
+    {
+      "report_id": "20261130T060117Z-599d8557/CAT",
+      "ticker": "CAT",
+      "generated_at": "2026-11-30T06:16:32.969796+00:00",
+      "as_of": "2026-11-29",
+      "quality": "degraded",
+      "market_as_of": "2026-11-27",
+      "news_as_of": "2026-11-29",
+      "sha256": {
+        "md": "c2e31d3e510527e95e64866d9d50ab440ad24c1faa8363e4b2b45b22da358774",
+        "json": "6c177850cf3f6e11df63da50a58084eba8b213833563e718931fb219b2a22725",
+        "pdf": "d320b1b5b48f60ff4d30fae77beae5587e2e840f50ea1a28eaa44e8b81dddd58"
+      },
+      "md": "archive/20261130T060117Z-599d8557/CAT/CAT-intelligence-20261129.md",
+      "json": "archive/20261130T060117Z-599d8557/CAT/CAT-intelligence-20261129.json",
+      "pdf": "archive/20261130T060117Z-599d8557/CAT/CAT-intelligence-20261129.pdf",
+      "source_sha256": {
+        "quant": "3a3fc6fb6b4e5e637bf0454af0103a7c9d0efe36e9e48efb561e1e2e557e08f4",
+        "info": "b1465de8c4bf50765d635ad07592702325efaf9f8ec554b6026993929a8502bc",
+        "ai-intel": "21ea4e0a6c2ede56a5cea5a68ef4f765f3b4e57bf22a5e660d119e80a3094153",
+        "rss-items": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "comparables": "74c0464a6ab775fd8b9c0b6feeea3f81f0b9c8417a47308465d16033848f2a92",
+        "earnings": "a54aecbce48a10c1c0c51dc3a3d62383d97f5588cb94a6764668adbedca16b25",
+        "edgar": "22c0be1fa71f64bd216d99364d28dfa704ffccbe9a3a9244d72075ac80465062",
+        "fred": "f93c439d20ce55528303f826064d34b8933662718d50d8ceee847cafaece5530"
+      }
     }
   ],
   "refresh_plan": {
@@ -53707,7 +53734,8 @@
       "AMZN",
       "ASML",
       "ATD.TO",
-      "BMO.TO"
+      "BMO.TO",
+      "CAT"
     ],
     "reused_tickers": [],
     "workflow_run_id": "46363345550",
@@ -53737,7 +53765,8 @@
       "AMZN",
       "ASML",
       "ATD.TO",
-      "BMO.TO"
+      "BMO.TO",
+      "CAT"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -54028,6 +54057,15 @@
         "edgar": 2.621,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
+      },
+      "CAT": {
+        "quant": 0.868,
+        "ai_extract": 22.435,
+        "comparables": 1.669,
+        "earnings": 0.867,
+        "edgar": 1.97,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
       }
     },
     "current_ticker": "CAT",
@@ -54058,7 +54096,8 @@
       "AMZN": 16,
       "ASML": 20,
       "ATD.TO": 3,
-      "BMO.TO": 4
+      "BMO.TO": 4,
+      "CAT": 11
     }
   },
   "last_complete_refresh": "2026-11-29T05:29:42.088676+00:00",
