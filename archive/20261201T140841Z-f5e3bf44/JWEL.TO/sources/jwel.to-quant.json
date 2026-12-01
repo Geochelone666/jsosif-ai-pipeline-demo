@@ -1,0 +1,148 @@
+{
+  "ticker": "JWEL.TO",
+  "errors": [],
+  "sources": [
+    "https://finance.yahoo.com/quote/JWEL.TO/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/JWEL.TO/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 45.72999954223633,
+    "Return 1D (%)": 0.021868594195662006,
+    "Return 1W (%)": 0.13138028398655965,
+    "Return 1M (%)": 0.2850900711959703,
+    "Return YTD (%)": 38.4145212888974,
+    "Return 1Y (%)": 34.92609639281874,
+    "Annualized volatility (%)": 21.338491896131593,
+    "Max drawdown (%)": -14.622038433626072,
+    "Sharpe (rf=0)": 1.556262627501217,
+    "Beta vs SPY": 0.16734497626468198,
+    "MA50": 45.55459999084473,
+    "Close vs MA50 (%)": 0.3850314818412359,
+    "MA200": 40.024591007232665,
+    "Close vs MA200 (%)": 14.25475786616448,
+    "RSI (14, Wilder)": 68.17075863356948,
+    "MACD (12,26)": 0.05733840124232614,
+    "MACD signal (9)": 0.06292440677896316,
+    "MACD histogram": -0.005586005536637018,
+    "Downside deviation (rf=0, %)": 10.246226423881884,
+    "Sortino (rf=0)": 3.2410270953787776,
+    "Historical VaR 95% (1D, %)": 1.4949631679378055,
+    "Historical ES 95% (1D, %)": 2.073922126823835,
+    "Correlation vs SPY": 0.11753614881325726,
+    "Tracking error vs SPY (%)": 24.795756885283314,
+    "P/E (trailing)": 27.884146,
+    "P/B": 3.7379434,
+    "EV/EBITDA": 16.889,
+    "Revenue growth (%)": 2.1999999999999997,
+    "Forward P/E (estimate)": 18.5442,
+    "Gross margin (%)": 41.944999,
+    "Operating margin (%)": 14.235999999999999,
+    "Return on equity (%)": 13.475001,
+    "Free cash flow yield (%)": 0.005471939923678251
+  },
+  "as_of": "2026-11-30",
+  "verification": {
+    "base_date": "2025-11-28",
+    "base_close": 33.89262771606445,
+    "end_close": 45.72999954223633,
+    "manual_1Y_pct": 34.92609639281875,
+    "passed": true
+  },
+  "fetched_at": "2026-12-01T14:25:13.507702+00:00",
+  "requested_as_of": "2026-11-30",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "JWEL.TO",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1796134149.686079
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "CAD",
+    "financial_currency": "CAD"
+  },
+  "history_count": {
+    "JWEL.TO": 292,
+    "SPY": 292
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 292 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 292. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'JWEL.TO'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-11-30'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
