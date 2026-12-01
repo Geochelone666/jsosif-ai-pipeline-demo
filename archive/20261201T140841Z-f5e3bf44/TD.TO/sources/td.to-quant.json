@@ -1,0 +1,161 @@
+{
+  "ticker": "TD.TO",
+  "errors": [
+    "warning: enterpriseToEbitda unavailable (N/A)",
+    "warning: EV/EBITDA unavailable (N/A)",
+    "warning: Free cash flow yield (%) unavailable (N/A)"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/TD.TO/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/TD.TO/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 165.6999969482422,
+    "Return 1D (%)": -0.3188346224622274,
+    "Return 1W (%)": -0.30684660671663755,
+    "Return 1M (%)": -4.791999919339885,
+    "Return YTD (%)": 31.95601528939318,
+    "Return 1Y (%)": 45.089926022183604,
+    "Annualized volatility (%)": 18.275071294177554,
+    "Max drawdown (%)": -9.433851402771676,
+    "Sharpe (rf=0)": 2.178225103741091,
+    "Beta vs SPY": 0.7001697452719241,
+    "MA50": 170.28912170410158,
+    "Close vs MA50 (%)": -2.6949018879982023,
+    "MA200": 156.27619049072266,
+    "Close vs MA200 (%)": 6.030225351621277,
+    "RSI (14, Wilder)": 41.38381405790795,
+    "MACD (12,26)": -1.9830814767792617,
+    "MACD signal (9)": -1.218021989988352,
+    "MACD histogram": -0.7650594867909097,
+    "Downside deviation (rf=0, %)": 12.713763272437435,
+    "Sortino (rf=0)": 3.131033527416313,
+    "Historical VaR 95% (1D, %)": 1.958448694976871,
+    "Historical ES 95% (1D, %)": 2.760831498534638,
+    "Correlation vs SPY": 0.5746235176795433,
+    "Tracking error vs SPY (%)": 15.73590355533186,
+    "P/E (trailing)": 17.816917,
+    "P/B": 2.20055,
+    "EV/EBITDA": null,
+    "Revenue growth (%)": 11.5,
+    "Forward P/E (estimate)": 14.862773,
+    "Gross margin (%)": 0.0,
+    "Operating margin (%)": 35.144,
+    "Return on equity (%)": 12.828000000000001,
+    "Free cash flow yield (%)": null
+  },
+  "as_of": "2026-11-30",
+  "verification": {
+    "base_date": "2025-11-28",
+    "base_close": 114.20503234863281,
+    "end_close": 165.6999969482422,
+    "manual_1Y_pct": 45.08992602218359,
+    "passed": true
+  },
+  "fetched_at": "2026-12-01T14:38:13.020277+00:00",
+  "requested_as_of": "2026-11-30",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "TD.TO",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1796134149.686079
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {
+    "EV/EBITDA": {
+      "status": "undefined",
+      "reason": "undefined: fundamental value is missing or non-finite"
+    },
+    "Free cash flow yield (%)": {
+      "status": "undefined",
+      "reason": "undefined: finite free cash flow and positive market capitalization are required"
+    }
+  },
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "CAD",
+    "financial_currency": "CAD"
+  },
+  "history_count": {
+    "TD.TO": 292,
+    "SPY": 292
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 292 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 292. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'TD.TO'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-11-30'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
