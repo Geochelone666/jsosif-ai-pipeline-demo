@@ -54153,6 +54153,33 @@
         "edgar": "66aed35731040ffb3231245a8c67cc63e002f9ec9f15fd0d3632d1831b0014d9",
         "fred": "f93c439d20ce55528303f826064d34b8933662718d50d8ceee847cafaece5530"
       }
+    },
+    {
+      "report_id": "20261201T140841Z-f5e3bf44/BRK-B",
+      "ticker": "BRK-B",
+      "generated_at": "2026-12-01T14:10:30.472410+00:00",
+      "as_of": "2026-11-30",
+      "quality": "ready",
+      "market_as_of": "2026-11-30",
+      "news_as_of": "2026-11-30",
+      "sha256": {
+        "md": "08e5cca75b0dea08777549c6e18c6073de9dbe2e1265099e7a16e7b29ab286ff",
+        "json": "cd4fb99248c65afb625ae3fddd3b40718163c8ef2b235b8d96aa51de7b9811bb",
+        "pdf": "0380c5c0e3be5dd67382cc6faa4de15adb0fdaa88445d564a187a52b3057a147"
+      },
+      "md": "archive/20261201T140841Z-f5e3bf44/BRK-B/BRK-B-intelligence-20261130.md",
+      "json": "archive/20261201T140841Z-f5e3bf44/BRK-B/BRK-B-intelligence-20261130.json",
+      "pdf": "archive/20261201T140841Z-f5e3bf44/BRK-B/BRK-B-intelligence-20261130.pdf",
+      "source_sha256": {
+        "quant": "1196b24ae9d783f4d535a7274dd1e9602a0d0faca3da19f41d51253317ad94aa",
+        "info": "17e1a50cdb9355e7fd2ef8d90128c8351575bc63f677f0012e9312a47cf45efb",
+        "ai-intel": "a370dd36697bc96ee358d01f13c0d40b1f544eb3de3461da5d2eb148a236efb2",
+        "rss-items": "dcccb49cdbfcc1f8ad27232e692aa9dadc09a52e39059423e7981a88df911159",
+        "comparables": "040c6d22dc002edfaa5afc7fe40f8300ef80d30457088e2bfa752637bc627c1c",
+        "earnings": "375c7b4783737e64d676489fc564c2beea57c4dbb5c29089c1d14354275ab9b3",
+        "edgar": "28696725205966a0710cca1fd5ff6d4e71bd2ac969ee83f157c38c4356eadbfb",
+        "fred": "94ab632444df0608779512326224a211b62cc8a40d50a07dd495f3727ebe4490"
+      }
     }
   ],
   "refresh_plan": {
@@ -54329,7 +54356,9 @@
       "VRTX",
       "XYL"
     ],
-    "successful_tickers": [],
+    "successful_tickers": [
+      "BRK-B"
+    ],
     "reused_tickers": [],
     "workflow_run_id": "46663811155",
     "degraded_tickers": [],
@@ -54388,7 +54417,17 @@
       "XYL"
     ],
     "ai_deferred_tickers": [],
-    "stage_seconds": {},
+    "stage_seconds": {
+      "BRK-B": {
+        "quant": 2.018,
+        "ai_extract": 74.688,
+        "comparables": 1.768,
+        "earnings": 0.966,
+        "edgar": 2.169,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.717
+      }
+    },
     "current_ticker": "BRK-B",
     "last_progress_at": "2026-12-01T14:09:02.744787+00:00"
   },
