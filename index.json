@@ -55503,6 +55503,33 @@
         "edgar": "c9637f9dbafce73892ec4d88083651a365a5b64f8e13042f3fabd6ed1ad162d7",
         "fred": "94ab632444df0608779512326224a211b62cc8a40d50a07dd495f3727ebe4490"
       }
+    },
+    {
+      "report_id": "20261202T195833Z-601e3585/ASML",
+      "ticker": "ASML",
+      "generated_at": "2026-12-02T19:59:58.950647+00:00",
+      "as_of": "2026-12-01",
+      "quality": "degraded",
+      "market_as_of": "2026-12-01",
+      "news_as_of": "2026-12-01",
+      "sha256": {
+        "md": "b0eaba1dd302a9a91a42e01568dff4134064bbf71f544ecb9149c51718d2598a",
+        "json": "d43fd85057069fd4133b6309040a6c8130f4248d12e19f63e62e8ddfcb887d78",
+        "pdf": "6844d65bf76d16cb086f6b230697fda9115ca9681d89f5dd030d84a0364eb0e9"
+      },
+      "md": "archive/20261202T195833Z-601e3585/ASML/ASML-intelligence-20261201.md",
+      "json": "archive/20261202T195833Z-601e3585/ASML/ASML-intelligence-20261201.json",
+      "pdf": "archive/20261202T195833Z-601e3585/ASML/ASML-intelligence-20261201.pdf",
+      "source_sha256": {
+        "quant": "a1d74252369763e9eba22d5262ac447479a5e0e4439c74cb128a360dcec667d3",
+        "info": "9b18725b068b5b3a6d666fd7a2e860d83568334661106e8900fcfcc65bd5f886",
+        "ai-intel": "b48351d03881142e82b3ab6f30eda5adec094e57cc8552fe01c8a13b5be1c920",
+        "rss-items": "a8d47b012bfe99bf729ec6b099fd6b79b86fb87c517da311650961979f3b100b",
+        "comparables": "565e2c5d9953d51172e923409349a8b434ff71e9ea21a71a99a847bf39b97148",
+        "earnings": "4998ba6d0729c5b58cbdcb57866acdeded8279bff454222b373121c2ad762202",
+        "edgar": "1c379c91a6cfa737d5d731ce6fe954a101161a600ef6bbf75811386c15d4dfed",
+        "fred": "0d480400de71d8e02bdf8fb02e1da40aea940424767512018b32e8591670dcfd"
+      }
     }
   ],
   "refresh_plan": {
@@ -55679,10 +55706,14 @@
       "VRTX",
       "XYL"
     ],
-    "successful_tickers": [],
+    "successful_tickers": [
+      "ASML"
+    ],
     "reused_tickers": [],
     "workflow_run_id": "46957934797",
-    "degraded_tickers": [],
+    "degraded_tickers": [
+      "ASML"
+    ],
     "failed_tickers": [],
     "failures": [],
     "ai_selected_tickers": [
@@ -55738,7 +55769,17 @@
       "XYL"
     ],
     "ai_deferred_tickers": [],
-    "stage_seconds": {},
+    "stage_seconds": {
+      "ASML": {
+        "quant": 1.971,
+        "ai_extract": 68.605,
+        "comparables": 2.019,
+        "earnings": 1.267,
+        "edgar": 2.87,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.615
+      }
+    },
     "current_ticker": "ASML",
     "last_progress_at": "2026-12-02T19:58:38.718525+00:00"
   },
