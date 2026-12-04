@@ -1,0 +1,260 @@
+{
+  "ticker": "JWEL.TO",
+  "errors": [
+    "warning: JWEL.TO insufficient history; unavailable metrics are N/A",
+    "warning: Return 1D (%) unavailable (N/A)",
+    "warning: Return 1W (%) unavailable (N/A)",
+    "warning: Return 1M (%) unavailable (N/A)",
+    "warning: Return YTD (%) unavailable (N/A)",
+    "warning: Return 1Y (%) unavailable (N/A)",
+    "warning: Annualized volatility (%) unavailable (N/A)",
+    "warning: Max drawdown (%) unavailable (N/A)",
+    "warning: Sharpe (rf=0) unavailable (N/A)",
+    "warning: Beta vs SPY unavailable (N/A)",
+    "warning: MA50 unavailable (N/A)",
+    "warning: Close vs MA50 (%) unavailable (N/A)",
+    "warning: MA200 unavailable (N/A)",
+    "warning: Close vs MA200 (%) unavailable (N/A)",
+    "warning: RSI (14, Wilder) unavailable (N/A)",
+    "warning: MACD (12,26) unavailable (N/A)",
+    "warning: MACD signal (9) unavailable (N/A)",
+    "warning: MACD histogram unavailable (N/A)",
+    "warning: Downside deviation (rf=0, %) unavailable (N/A)",
+    "warning: Sortino (rf=0) unavailable (N/A)",
+    "warning: Historical VaR 95% (1D, %) unavailable (N/A)",
+    "warning: Historical ES 95% (1D, %) unavailable (N/A)",
+    "warning: Correlation vs SPY unavailable (N/A)",
+    "warning: Tracking error vs SPY (%) unavailable (N/A)"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/JWEL.TO/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/JWEL.TO/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 45.72999954223633,
+    "Return 1D (%)": null,
+    "Return 1W (%)": null,
+    "Return 1M (%)": null,
+    "Return YTD (%)": null,
+    "Return 1Y (%)": null,
+    "Annualized volatility (%)": null,
+    "Max drawdown (%)": null,
+    "Sharpe (rf=0)": null,
+    "Beta vs SPY": null,
+    "MA50": null,
+    "Close vs MA50 (%)": null,
+    "MA200": null,
+    "Close vs MA200 (%)": null,
+    "RSI (14, Wilder)": null,
+    "MACD (12,26)": null,
+    "MACD signal (9)": null,
+    "MACD histogram": null,
+    "Downside deviation (rf=0, %)": null,
+    "Sortino (rf=0)": null,
+    "Historical VaR 95% (1D, %)": null,
+    "Historical ES 95% (1D, %)": null,
+    "Correlation vs SPY": null,
+    "Tracking error vs SPY (%)": null,
+    "P/E (trailing)": 27.884146,
+    "P/B": 3.7379434,
+    "EV/EBITDA": 16.889,
+    "Revenue growth (%)": 2.1999999999999997,
+    "Forward P/E (estimate)": 18.5442,
+    "Gross margin (%)": 41.944999,
+    "Operating margin (%)": 14.235999999999999,
+    "Return on equity (%)": 13.475001,
+    "Free cash flow yield (%)": 0.005471939923678251
+  },
+  "as_of": "2026-12-01",
+  "verification": null,
+  "fetched_at": "2026-12-04T13:05:30.907207+00:00",
+  "requested_as_of": "2026-12-03",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "JWEL.TO",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1796388731.9168847
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 0,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {
+    "Return 1D (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=2 points"
+    },
+    "Return 1W (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=2 points"
+    },
+    "Return 1M (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=2 points"
+    },
+    "Return YTD (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=2 points"
+    },
+    "Return 1Y (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=2 points"
+    },
+    "Annualized volatility (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=3 points in the trailing calendar year"
+    },
+    "Max drawdown (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=3 points in the trailing calendar year"
+    },
+    "Sharpe (rf=0)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=3 points in the trailing calendar year"
+    },
+    "Beta vs SPY": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=2 points of date-aligned returns"
+    },
+    "MA50": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=50 points"
+    },
+    "Close vs MA50 (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=50 points"
+    },
+    "MA200": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=200 points"
+    },
+    "Close vs MA200 (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=200 points"
+    },
+    "RSI (14, Wilder)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=15 points for 14 changes of Wilder warmup"
+    },
+    "MACD (12,26)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=26 points for MACD warmup"
+    },
+    "MACD signal (9)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=34 points for MACD warmup"
+    },
+    "MACD histogram": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=34 points for MACD warmup"
+    },
+    "Downside deviation (rf=0, %)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=21 points daily closes in the trailing year"
+    },
+    "Sortino (rf=0)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=21 points daily closes in the trailing year"
+    },
+    "Historical VaR 95% (1D, %)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=101 points daily closes in the trailing year"
+    },
+    "Historical ES 95% (1D, %)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=101 points daily closes in the trailing year"
+    },
+    "Correlation vs SPY": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=20 points of date-aligned daily return pairs"
+    },
+    "Tracking error vs SPY (%)": {
+      "status": "insufficient",
+      "reason": "insufficient history: need >=20 points of date-aligned daily return pairs"
+    }
+  },
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "CAD",
+    "financial_currency": "CAD"
+  },
+  "history_count": {
+    "JWEL.TO": 1,
+    "SPY": 295
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 1 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 1. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'JWEL.TO'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-03'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
