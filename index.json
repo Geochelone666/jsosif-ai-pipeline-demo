@@ -58230,6 +58230,33 @@
         "edgar": "94de0f4ebfa187af9c1d3ee7d567757bf9d478c384b73fb88bda876b84cca691",
         "fred": "799531bf8abb72f31544a8ba2584783511b67238069210dd56a2f6751243e284"
       }
+    },
+    {
+      "report_id": "20261204T125203Z-1528874f/ACN",
+      "ticker": "ACN",
+      "generated_at": "2026-12-04T12:53:41.682012+00:00",
+      "as_of": "2026-12-03",
+      "quality": "ready",
+      "market_as_of": "2026-12-03",
+      "news_as_of": "2026-12-03",
+      "sha256": {
+        "md": "3b74cd5b7198f5bdc137b9976ef88a0499c930cd1abbc01eb424758cb312cae1",
+        "json": "8bccbf3a95e41e0d8cd976fcbd85d2e7254ba6cd3f04e632273de4f036d570ce",
+        "pdf": "11a81e72be93b6e6a4f4a236b4e0b27da7a91c3da70596533cb143ef6f9e4fc4"
+      },
+      "md": "archive/20261204T125203Z-1528874f/ACN/ACN-intelligence-20261203.md",
+      "json": "archive/20261204T125203Z-1528874f/ACN/ACN-intelligence-20261203.json",
+      "pdf": "archive/20261204T125203Z-1528874f/ACN/ACN-intelligence-20261203.pdf",
+      "source_sha256": {
+        "quant": "f5e8d7724b2026994407bcf048a60b715359e9ca703c692c70bc31710c885a1d",
+        "info": "c115391940339d0078c0403e2ebc500aba4b8062b4e80dd493f6b7172a9c1008",
+        "ai-intel": "7897bb6f6d91e51038570eb4b9b98bcab69f0c8b8e1992a09ed866b15f905202",
+        "rss-items": "d8e93efac26a886568ded088bb4c9de0efbb928bcc2a40e98c5ddd128fff8554",
+        "comparables": "0ec91610bcc422d720debf9ccafce8e904ad1e6f8f6b837ff4a22cd9ce41741b",
+        "earnings": "46d3d99561a7adadef049a9b5c7596c07bcf983fb42e4753e8608fb4cadbf06d",
+        "edgar": "0b5aae9e99fe90c380a8aaef35602bb4c9cc4460b34175556a0fa70120fa4191",
+        "fred": "799531bf8abb72f31544a8ba2584783511b67238069210dd56a2f6751243e284"
+      }
     }
   ],
   "refresh_plan": {
@@ -58407,7 +58434,8 @@
       "XYL"
     ],
     "successful_tickers": [
-      "MU"
+      "MU",
+      "ACN"
     ],
     "reused_tickers": [],
     "workflow_run_id": "47338114074",
@@ -58476,12 +58504,22 @@
         "edgar": 1.919,
         "regenerate_report": 0.165,
         "report_pdf": 0.766
+      },
+      "ACN": {
+        "quant": 1.067,
+        "ai_extract": 4.875,
+        "comparables": 1.62,
+        "earnings": 1.167,
+        "edgar": 1.869,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.668
       }
     },
     "current_ticker": "ACN",
     "last_progress_at": "2026-12-04T12:53:27.842544+00:00",
     "news_cache_candidates": {
-      "MU": 23
+      "MU": 23,
+      "ACN": 14
     }
   },
   "last_complete_refresh": "2026-12-03T23:38:37.300525+00:00",
