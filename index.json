@@ -58203,6 +58203,33 @@
         "edgar": "cdb7f49e2004af0713f02f0162c1cb6fde59c0412fb2dae3ce0ed9a2b5d9e619",
         "fred": "833bce504deff02228b072711a029593f49153967942e33d1ba06b1a749510e6"
       }
+    },
+    {
+      "report_id": "20261204T125203Z-1528874f/MU",
+      "ticker": "MU",
+      "generated_at": "2026-12-04T12:53:25.175664+00:00",
+      "as_of": "2026-12-03",
+      "quality": "ready",
+      "market_as_of": "2026-12-03",
+      "news_as_of": "2026-12-03",
+      "sha256": {
+        "md": "b3740bd8a461d34cb1e7fdbe40bdd858ea8ee77bd3d6576b3d0278973b1c7ba3",
+        "json": "0b7c06bb07112df44e2ae10936a41d338c14e579be06e8cbad5a2a3db03bdaae",
+        "pdf": "aefb02e2239b38099bf067fc63726796c5478c5ba146babce781b5174eae947d"
+      },
+      "md": "archive/20261204T125203Z-1528874f/MU/MU-intelligence-20261203.md",
+      "json": "archive/20261204T125203Z-1528874f/MU/MU-intelligence-20261203.json",
+      "pdf": "archive/20261204T125203Z-1528874f/MU/MU-intelligence-20261203.pdf",
+      "source_sha256": {
+        "quant": "fd1443a6b44f82850ff7de41b278f3b3c79045905619285719f671020b04e25b",
+        "info": "72dd7f26bf2a811b74a68ed6fec9920c98a583cc1be6af3238f764ee251fa018",
+        "ai-intel": "a597f0f37ccb4f81f690d07877f8cf8494b89b5124dd1b64005ef1764b711621",
+        "rss-items": "fca40280f0f0369eba43f48a0c76e8932e179ffa5faa354559e181e85d337bfa",
+        "comparables": "be446f29277a826820b9dd9d8a034ebf15373f294b1ebe00b55aa670e4485f43",
+        "earnings": "c36abed6399f5c1d80661d729ad456e8611302033fd77cf4779b58c4d3bd85a4",
+        "edgar": "94de0f4ebfa187af9c1d3ee7d567757bf9d478c384b73fb88bda876b84cca691",
+        "fred": "799531bf8abb72f31544a8ba2584783511b67238069210dd56a2f6751243e284"
+      }
     }
   ],
   "refresh_plan": {
@@ -58379,7 +58406,9 @@
       "VRTX",
       "XYL"
     ],
-    "successful_tickers": [],
+    "successful_tickers": [
+      "MU"
+    ],
     "reused_tickers": [],
     "workflow_run_id": "47338114074",
     "degraded_tickers": [],
@@ -58438,9 +58467,22 @@
       "XYL"
     ],
     "ai_deferred_tickers": [],
-    "stage_seconds": {},
+    "stage_seconds": {
+      "MU": {
+        "quant": 1.767,
+        "ai_extract": 67.427,
+        "comparables": 1.568,
+        "earnings": 1.118,
+        "edgar": 1.919,
+        "regenerate_report": 0.165,
+        "report_pdf": 0.766
+      }
+    },
     "current_ticker": "MU",
-    "last_progress_at": "2026-12-04T12:52:07.975188+00:00"
+    "last_progress_at": "2026-12-04T12:52:07.975188+00:00",
+    "news_cache_candidates": {
+      "MU": 23
+    }
   },
   "last_complete_refresh": "2026-12-03T23:38:37.300525+00:00",
   "last_complete_business_date": "2026-12-02"
