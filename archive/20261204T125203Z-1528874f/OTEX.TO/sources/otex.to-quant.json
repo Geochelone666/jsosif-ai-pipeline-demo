@@ -1,0 +1,155 @@
+{
+  "ticker": "OTEX.TO",
+  "errors": [
+    "warning: Free cash flow yield (%) unavailable (N/A)"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/OTEX.TO/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/OTEX.TO/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 32.619998931884766,
+    "Return 1D (%)": -0.7001508460267369,
+    "Return 1W (%)": -3.6336768026051236,
+    "Return 1M (%)": -9.514564154691108,
+    "Return YTD (%)": -24.520304251298608,
+    "Return 1Y (%)": -27.112652916286763,
+    "Annualized volatility (%)": 38.156104888070494,
+    "Max drawdown (%)": -38.60462696526109,
+    "Sharpe (rf=0)": -0.6422469485704312,
+    "Beta vs SPY": 0.5055341073592593,
+    "MA50": 34.72440006256104,
+    "Close vs MA50 (%)": -6.060295143717065,
+    "MA200": 32.51316077232361,
+    "Close vs MA200 (%)": 0.3285997332258761,
+    "RSI (14, Wilder)": 37.393747719917066,
+    "MACD (12,26)": -0.6417243618248065,
+    "MACD signal (9)": -0.5333569398435957,
+    "MACD histogram": -0.10836742198121085,
+    "Downside deviation (rf=0, %)": 27.001533571481005,
+    "Sortino (rf=0)": -0.907564819191582,
+    "Historical VaR 95% (1D, %)": 4.010258913531528,
+    "Historical ES 95% (1D, %)": 4.739307198402343,
+    "Correlation vs SPY": 0.1991993618734426,
+    "Tracking error vs SPY (%)": 38.28434799831205,
+    "P/E (trailing)": 8.912568,
+    "P/B": 1.3402601,
+    "EV/EBITDA": 7.906,
+    "Revenue growth (%)": -4.0,
+    "Forward P/E (estimate)": 5.4707007,
+    "Gross margin (%)": 77.185,
+    "Operating margin (%)": 23.023,
+    "Return on equity (%)": 16.169000999999998,
+    "Free cash flow yield (%)": null
+  },
+  "as_of": "2026-12-03",
+  "verification": {
+    "base_date": "2025-12-03",
+    "base_close": 44.75399398803711,
+    "end_close": 32.619998931884766,
+    "manual_1Y_pct": -27.112652916286756,
+    "passed": true
+  },
+  "fetched_at": "2026-12-04T13:11:22.800946+00:00",
+  "requested_as_of": "2026-12-03",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "OTEX.TO",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1796388731.9168847
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 251,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {
+    "Free cash flow yield (%)": {
+      "status": "undefined",
+      "reason": "undefined: free cash flow and market capitalization currency match is unverified"
+    }
+  },
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "CAD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "OTEX.TO": 295,
+    "SPY": 295
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 295 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 295. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'OTEX.TO'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-03'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
