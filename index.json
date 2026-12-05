@@ -59553,6 +59553,33 @@
         "edgar": "c4caef2bbe3026d563d6747f452c8862d71ff1184b971ad6bcad4dbf34da9733",
         "fred": "799531bf8abb72f31544a8ba2584783511b67238069210dd56a2f6751243e284"
       }
+    },
+    {
+      "report_id": "20261205T055441Z-f4bf76bd/TD.TO",
+      "ticker": "TD.TO",
+      "generated_at": "2026-12-05T05:54:59.324394+00:00",
+      "as_of": "2026-12-04",
+      "quality": "ready",
+      "market_as_of": "2026-12-04",
+      "news_as_of": "2026-12-04",
+      "sha256": {
+        "md": "47ecea2662343e5872b4a2ef744a38853ca63806ec0b4309bc256cacbd5a48a1",
+        "json": "cab2975424012f277783305d5eb74f57b94341cf3f28f30150641180c7dfdc51",
+        "pdf": "9d537d636241e4651b009cb23d61bcb9d9a8b53e73a7369a85854b11de04e92d"
+      },
+      "md": "archive/20261205T055441Z-f4bf76bd/TD.TO/TD.TO-intelligence-20261204.md",
+      "json": "archive/20261205T055441Z-f4bf76bd/TD.TO/TD.TO-intelligence-20261204.json",
+      "pdf": "archive/20261205T055441Z-f4bf76bd/TD.TO/TD.TO-intelligence-20261204.pdf",
+      "source_sha256": {
+        "quant": "ee94149bdf2008821c1bcb74b79cee7ffc4e87253d826975edf375d39395ec09",
+        "info": "2398879cbb9458cb2ce733fa78a36718ae0bf6cd9daad6fb3ed68b9d12e2fdc9",
+        "ai-intel": "0a2467683cdd3e6547838a0c83bc7194401934ba0ec95cda81da420e55f5e530",
+        "rss-items": "f6a3be3a136f3d7bae6fb2075ee73f6a70cfc9a381a6cee94e6f2606f78c02b7",
+        "comparables": "235a865fa86622a0eedc9a0b217954a5cfadabbd6e8e93daf855afc4266e91b1",
+        "earnings": "1b24b53c5c82ba676982a92c36135715e1416b21b6e67e1f7fb9271b46f444db",
+        "edgar": "fdbad70495d3a20d04a817374040f426c7cc410d49f9120b667b4fa6d7d01276",
+        "fred": "238b2fef6694e71cdf975b2858e7c9d48c994e5d40932363762ba21002e5a0b6"
+      }
     }
   ],
   "refresh_plan": {
@@ -59729,7 +59756,9 @@
       "VRTX",
       "XYL"
     ],
-    "successful_tickers": [],
+    "successful_tickers": [
+      "TD.TO"
+    ],
     "reused_tickers": [],
     "workflow_run_id": "47486142115",
     "degraded_tickers": [],
@@ -59788,9 +59817,22 @@
       "XYL"
     ],
     "ai_deferred_tickers": [],
-    "stage_seconds": {},
+    "stage_seconds": {
+      "TD.TO": {
+        "quant": 2.371,
+        "ai_extract": 5.239,
+        "comparables": 1.267,
+        "earnings": 0.967,
+        "edgar": 0.064,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.615
+      }
+    },
     "current_ticker": "TD.TO",
-    "last_progress_at": "2026-12-05T05:54:46.242516+00:00"
+    "last_progress_at": "2026-12-05T05:54:46.242516+00:00",
+    "news_cache_candidates": {
+      "TD.TO": 5
+    }
   },
   "last_complete_refresh": "2026-12-04T12:52:03.014785+00:00",
   "last_complete_business_date": "2026-12-03"
