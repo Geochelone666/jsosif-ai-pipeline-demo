@@ -60903,6 +60903,33 @@
         "edgar": "748e4b58d0461f2a9407df065979e185a9fda127e302722f6c92bd9f1a058025",
         "fred": "238b2fef6694e71cdf975b2858e7c9d48c994e5d40932363762ba21002e5a0b6"
       }
+    },
+    {
+      "report_id": "20261206T054233Z-9efaec0f/TSM",
+      "ticker": "TSM",
+      "generated_at": "2026-12-06T05:44:01.266612+00:00",
+      "as_of": "2026-12-05",
+      "quality": "ready",
+      "market_as_of": "2026-12-04",
+      "news_as_of": "2026-12-05",
+      "sha256": {
+        "md": "da711f7876e89adf37870ff7ca4b25e79268338aefb9d5e829ad462fe6b40c93",
+        "json": "f6d69eda5ef67acab4f90ad779d2435f009f345fa5307e35fa8403ab2d9cb96a",
+        "pdf": "f5f981c6f9895339e92d039f11e3f2e623623cae28aa8cacdd15f5b365356e07"
+      },
+      "md": "archive/20261206T054233Z-9efaec0f/TSM/TSM-intelligence-20261205.md",
+      "json": "archive/20261206T054233Z-9efaec0f/TSM/TSM-intelligence-20261205.json",
+      "pdf": "archive/20261206T054233Z-9efaec0f/TSM/TSM-intelligence-20261205.pdf",
+      "source_sha256": {
+        "quant": "ba4148a1ee3fd72e24c1489d2372f8b265ed9464bcccee0010e70d7760a280e4",
+        "info": "07cbd333da4be7f117ff941935cc98af0adb1f985fa15c4099f0314b6c42b27c",
+        "ai-intel": "f7b91a02c01ba0e0b01fdb3c053342d11d831adb5d20a999953345e30e401351",
+        "rss-items": "1809a8a04d9ee12b573ef1f3df10bde827503e95c8e7fafbd96b19bd14ef950e",
+        "comparables": "18af9b2bffef6184067c2f7eb6b962dcf696ea29f5dae5273487a57db8fec337",
+        "earnings": "8e9d7f712489020cf296f44938c8150ec1ee4b5cf36865430ab6bff93db82659",
+        "edgar": "6926ecf322b7d73e23f466fc41aeeaf0a9909607c7d690f772090f5197ed62b7",
+        "fred": "6eeada68813c2a94ffcf995cfab7b909994a17d92ee24d0e80c083e6397638d0"
+      }
     }
   ],
   "refresh_plan": {
@@ -61079,7 +61106,9 @@
       "VRTX",
       "XYL"
     ],
-    "successful_tickers": [],
+    "successful_tickers": [
+      "TSM"
+    ],
     "reused_tickers": [],
     "workflow_run_id": "47614298830",
     "degraded_tickers": [],
@@ -61138,9 +61167,22 @@
       "XYL"
     ],
     "ai_deferred_tickers": [],
-    "stage_seconds": {},
+    "stage_seconds": {
+      "TSM": {
+        "quant": 2.422,
+        "ai_extract": 71.219,
+        "comparables": 1.568,
+        "earnings": 1.017,
+        "edgar": 2.571,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.766
+      }
+    },
     "current_ticker": "TSM",
-    "last_progress_at": "2026-12-06T05:42:39.148731+00:00"
+    "last_progress_at": "2026-12-06T05:42:39.148731+00:00",
+    "news_cache_candidates": {
+      "TSM": 17
+    }
   },
   "last_complete_refresh": "2026-12-05T05:54:41.365860+00:00",
   "last_complete_business_date": "2026-12-04"
