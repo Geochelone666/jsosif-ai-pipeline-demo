@@ -61902,6 +61902,33 @@
         "edgar": "11d9c92ae3aa22be88346212ba85a272b0292566c0c822e3c0e68d8d6750c983",
         "fred": "6eeada68813c2a94ffcf995cfab7b909994a17d92ee24d0e80c083e6397638d0"
       }
+    },
+    {
+      "report_id": "20261206T054233Z-9efaec0f/JPM",
+      "ticker": "JPM",
+      "generated_at": "2026-12-06T05:56:16.655190+00:00",
+      "as_of": "2026-12-05",
+      "quality": "ready",
+      "market_as_of": "2026-12-04",
+      "news_as_of": "2026-12-05",
+      "sha256": {
+        "md": "75b172fbbe816609dac730eea4bdfddcfb9482078322baaeadf7e61ca5b75f5d",
+        "json": "0f2380560edfaf743a8f47c4bcd697265bb121cd37fd1bd3332a78c6dd827602",
+        "pdf": "41c90633e22f20ccffba5a183a963ea6c6b500fc2cf76b9a485a0de54f8ac22f"
+      },
+      "md": "archive/20261206T054233Z-9efaec0f/JPM/JPM-intelligence-20261205.md",
+      "json": "archive/20261206T054233Z-9efaec0f/JPM/JPM-intelligence-20261205.json",
+      "pdf": "archive/20261206T054233Z-9efaec0f/JPM/JPM-intelligence-20261205.pdf",
+      "source_sha256": {
+        "quant": "9eafb9b94282e44c2e0b3d5a601adf41c32719a5519a8cc52891a996e1bec778",
+        "info": "f8c9504b3b3ef1d5673e47cf0eb9401bc9aeff6a3c9a8bcd068bddd80d2ae89b",
+        "ai-intel": "91b7d8a6d697d64922d6489481a1596f5f1a6097c3517c51da48033c1720d360",
+        "rss-items": "37f1900a1db15d6f8235e79fb59b83f08e70fe126c4ed79dd2a783772141dd3a",
+        "comparables": "a19ac837dab83fb4d0992633adf3f1c37f284c8992ae5b6519ac788272e3892b",
+        "earnings": "e230e88d6d0f23c5b6e291bba30fbdf097e78188d6d5dd75a8f195ef5b7e32ff",
+        "edgar": "03ef020248d59ce665e95e6aae8f048cdfe42b0a4406bb5ae1c91074ba5591fb",
+        "fred": "6eeada68813c2a94ffcf995cfab7b909994a17d92ee24d0e80c083e6397638d0"
+      }
     }
   ],
   "refresh_plan": {
@@ -62115,7 +62142,8 @@
       "GIS",
       "GOOGL",
       "ISRG",
-      "J"
+      "J",
+      "JPM"
     ],
     "reused_tickers": [],
     "workflow_run_id": "47614298830",
@@ -62508,6 +62536,15 @@
         "edgar": 2.07,
         "regenerate_report": 0.114,
         "report_pdf": 0.566
+      },
+      "JPM": {
+        "quant": 1.016,
+        "ai_extract": 20.589,
+        "comparables": 1.87,
+        "earnings": 1.02,
+        "edgar": 2.07,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.566
       }
     },
     "current_ticker": "JPM",
@@ -62548,7 +62585,8 @@
       "GIS": 10,
       "GOOGL": 23,
       "ISRG": 14,
-      "J": 16
+      "J": 16,
+      "JPM": 16
     }
   },
   "last_complete_refresh": "2026-12-05T05:54:41.365860+00:00",
