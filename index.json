@@ -62280,6 +62280,33 @@
         "edgar": "1b55a6f30ac762b47056dffb3e9b785406619202abd132e01e77ccd84dcc095c",
         "fred": "3788f2cbfc14f216b851f0a16649eda7ad11b3e2c958576a8c50995d055bc2ca"
       }
+    },
+    {
+      "report_id": "20261207T060256Z-6cc7ce87/AMTM",
+      "ticker": "AMTM",
+      "generated_at": "2026-12-07T06:03:30.249814+00:00",
+      "as_of": "2026-12-06",
+      "quality": "ready",
+      "market_as_of": "2026-12-04",
+      "news_as_of": "2026-12-06",
+      "sha256": {
+        "md": "97b887af4e6a8ccbe4eeb9141714f2ec1a09fd48b67d17675d1986b58521c23e",
+        "json": "6c7c24a91f0651913f658dc25aa9d142af7371b96e7d66c9a16b91b5ef804125",
+        "pdf": "a309739d99a634da3935fddbc819fa3a6075d249924a71b93b3ce21564958d82"
+      },
+      "md": "archive/20261207T060256Z-6cc7ce87/AMTM/AMTM-intelligence-20261206.md",
+      "json": "archive/20261207T060256Z-6cc7ce87/AMTM/AMTM-intelligence-20261206.json",
+      "pdf": "archive/20261207T060256Z-6cc7ce87/AMTM/AMTM-intelligence-20261206.pdf",
+      "source_sha256": {
+        "quant": "36c7321e357729e6a03765c0cdeed36d8500eba03fe98c073d4bd96fa84cc2ee",
+        "info": "8fdf247cc0ffd33ad4d06a26654d562d9a7e6fc11262cddd6be410dc377e31e8",
+        "ai-intel": "f5f3813575fd5f449f009e4cb728019d1524a982970dc197599a04dcb30a71f4",
+        "rss-items": "046446f3aba91f884e5807942060d5755e2ae88992772f0cdb2928466992d2b9",
+        "comparables": "29fefb8fb53d4ee89af7df3de1c31267c9bd16879e6cc43bce54029b0328ca46",
+        "earnings": "98d1b1e13b68ea13a877946843ab0370c5e85f04c97f8ca347ca53db13f6946f",
+        "edgar": "e3d98c83748520d0a5d65692b8dac35a17ca79f360a8cf722a9b1f0db8084a0b",
+        "fred": "3788f2cbfc14f216b851f0a16649eda7ad11b3e2c958576a8c50995d055bc2ca"
+      }
     }
   ],
   "refresh_plan": {
@@ -62457,7 +62484,8 @@
       "XYL"
     ],
     "successful_tickers": [
-      "AMD"
+      "AMD",
+      "AMTM"
     ],
     "reused_tickers": [],
     "workflow_run_id": "47760668637",
@@ -62526,12 +62554,22 @@
         "edgar": 2.018,
         "regenerate_report": 0.114,
         "report_pdf": 0.565
+      },
+      "AMTM": {
+        "quant": 0.816,
+        "ai_extract": 2.82,
+        "comparables": 1.266,
+        "earnings": 0.917,
+        "edgar": 2.67,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.465
       }
     },
     "current_ticker": "AMTM",
     "last_progress_at": "2026-12-07T06:03:19.026650+00:00",
     "news_cache_candidates": {
-      "AMD": 13
+      "AMD": 13,
+      "AMTM": 4
     }
   },
   "last_complete_refresh": "2026-12-06T05:42:33.036093+00:00",
