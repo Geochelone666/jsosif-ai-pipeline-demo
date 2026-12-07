@@ -62253,6 +62253,33 @@
         "edgar": "eeb58dcf97a8fa920479b78db115af031ba21b1e6c6bf12a59a9e4047aa53dd6",
         "fred": "6eeada68813c2a94ffcf995cfab7b909994a17d92ee24d0e80c083e6397638d0"
       }
+    },
+    {
+      "report_id": "20261207T060256Z-6cc7ce87/AMD",
+      "ticker": "AMD",
+      "generated_at": "2026-12-07T06:03:16.355960+00:00",
+      "as_of": "2026-12-06",
+      "quality": "ready",
+      "market_as_of": "2026-12-04",
+      "news_as_of": "2026-12-06",
+      "sha256": {
+        "md": "10d92bca6739a2ca8e593e7c89428ac4ce46c47f78317ea0cdfc83ad1b93f046",
+        "json": "3ee5f7747eafbe18277f549a008dde4d8a7da8c51975991a60c8c1ed6b928a20",
+        "pdf": "b33cb81c40c143eca8a33d45f079e0316f4c2e14c1f8981db8be7e1a741440e9"
+      },
+      "md": "archive/20261207T060256Z-6cc7ce87/AMD/AMD-intelligence-20261206.md",
+      "json": "archive/20261207T060256Z-6cc7ce87/AMD/AMD-intelligence-20261206.json",
+      "pdf": "archive/20261207T060256Z-6cc7ce87/AMD/AMD-intelligence-20261206.pdf",
+      "source_sha256": {
+        "quant": "f1921f9568a761fda607f6abf9b70e3cf09aa7b8b99931737b95fcbd458fc49e",
+        "info": "0064412475e0bd8435eb64da12de5b2b6de693811bd68353eea92101895d52ac",
+        "ai-intel": "cd3122ff89b57311773707ec7bc6d778b3515a3cf45aa550217c7e8a9c751c9f",
+        "rss-items": "7fc805d34915e97f4b1e1a9ea8a1d844abb8f7214ac02e274c35ddaef73d9434",
+        "comparables": "c7b7bb53cb134d09938eecc37ddd260b4698cbb1f0e6e6910c222ecdc7ec02dd",
+        "earnings": "6057722eff29f6bc1d301423f105f3f3fa3ca64d81e8d2907d731b55b3254984",
+        "edgar": "1b55a6f30ac762b47056dffb3e9b785406619202abd132e01e77ccd84dcc095c",
+        "fred": "3788f2cbfc14f216b851f0a16649eda7ad11b3e2c958576a8c50995d055bc2ca"
+      }
     }
   ],
   "refresh_plan": {
@@ -62429,7 +62456,9 @@
       "VRTX",
       "XYL"
     ],
-    "successful_tickers": [],
+    "successful_tickers": [
+      "AMD"
+    ],
     "reused_tickers": [],
     "workflow_run_id": "47760668637",
     "degraded_tickers": [],
@@ -62488,9 +62517,22 @@
       "XYL"
     ],
     "ai_deferred_tickers": [],
-    "stage_seconds": {},
+    "stage_seconds": {
+      "AMD": {
+        "quant": 2.018,
+        "ai_extract": 5.377,
+        "comparables": 1.567,
+        "earnings": 0.917,
+        "edgar": 2.018,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.565
+      }
+    },
     "current_ticker": "AMD",
-    "last_progress_at": "2026-12-07T06:03:01.627206+00:00"
+    "last_progress_at": "2026-12-07T06:03:01.627206+00:00",
+    "news_cache_candidates": {
+      "AMD": 13
+    }
   },
   "last_complete_refresh": "2026-12-06T05:42:33.036093+00:00",
   "last_complete_business_date": "2026-12-05"
