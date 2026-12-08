@@ -63657,6 +63657,33 @@
         "edgar": "d07a86b21e04a792b7e86f5ceb8024014c65bfb1e0d5a097eb427142ed4bed6e",
         "fred": "75f801258419fba06d3cc888b2d23a5ef37e3e6c78f74113af8ee47351aa310e"
       }
+    },
+    {
+      "report_id": "20261208T094336Z-3ec94665/ISRG",
+      "ticker": "ISRG",
+      "generated_at": "2026-12-08T09:44:20.932573+00:00",
+      "as_of": "2026-12-07",
+      "quality": "ready",
+      "market_as_of": "2026-12-07",
+      "news_as_of": "2026-12-07",
+      "sha256": {
+        "md": "f2efe0c5f249b5df244cd7fc751942521186cd672acff023bcc52bc21a248068",
+        "json": "4bd1d0f5750a9d1dc3eceb236b8cda3653e426cd06b919ff776d034416152bcd",
+        "pdf": "a040d3685668f03088299b09b4f06a6097ba6b4f40482f38c91c17fb504953c4"
+      },
+      "md": "archive/20261208T094336Z-3ec94665/ISRG/ISRG-intelligence-20261207.md",
+      "json": "archive/20261208T094336Z-3ec94665/ISRG/ISRG-intelligence-20261207.json",
+      "pdf": "archive/20261208T094336Z-3ec94665/ISRG/ISRG-intelligence-20261207.pdf",
+      "source_sha256": {
+        "quant": "ad111ff926d7d0b2f1936788afef26a62c0beb1dad685ec0d5a46c92fb1161cb",
+        "info": "f7f26cf4c78513eb3c2005875116a3af5004d740926f2f5c975ab2fc21108df4",
+        "ai-intel": "9ce678a2904133c06d5b4a921de72a7280a2b651595ecc6ed7674dc84ceef018",
+        "rss-items": "912c129c3f6219a7fe05c7918f6f947c45dbd3eb7f9f809f65038f8ca69fbb0a",
+        "comparables": "596f80c626d2abf7743b611c8468bb951c184f8e6867e4d2d9d555b9771471b7",
+        "earnings": "77ba715b4eb50f6ca1e1af3b72ae3710be9e9a91537634c9a0d9921da36d8dc9",
+        "edgar": "62c16e3841f3cf2ea0dd44572c876251f5676d7aebcd47cde9cc056458de3412",
+        "fred": "75f801258419fba06d3cc888b2d23a5ef37e3e6c78f74113af8ee47351aa310e"
+      }
     }
   ],
   "refresh_plan": {
@@ -63835,7 +63862,8 @@
     ],
     "successful_tickers": [
       "JWEL.TO",
-      "GOOGL"
+      "GOOGL",
+      "ISRG"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48032195484",
@@ -63915,13 +63943,23 @@
         "edgar": 1.968,
         "regenerate_report": 0.214,
         "report_pdf": 0.668
+      },
+      "ISRG": {
+        "quant": 0.916,
+        "ai_extract": 2.224,
+        "comparables": 1.517,
+        "earnings": 1.167,
+        "edgar": 2.569,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.565
       }
     },
     "current_ticker": "ISRG",
     "last_progress_at": "2026-12-08T09:44:09.359944+00:00",
     "news_cache_candidates": {
       "JWEL.TO": 2,
-      "GOOGL": 22
+      "GOOGL": 22,
+      "ISRG": 11
     }
   },
   "last_complete_refresh": "2026-12-07T06:02:56.708344+00:00",
