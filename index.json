@@ -64197,6 +64197,33 @@
         "edgar": "faba50584504083cb9308f36f772d9435b0503602fc066ab502c60842855fd41",
         "fred": "75f801258419fba06d3cc888b2d23a5ef37e3e6c78f74113af8ee47351aa310e"
       }
+    },
+    {
+      "report_id": "20261208T094336Z-3ec94665/SPGI",
+      "ticker": "SPGI",
+      "generated_at": "2026-12-08T09:52:48.138457+00:00",
+      "as_of": "2026-12-07",
+      "quality": "ready",
+      "market_as_of": "2026-12-07",
+      "news_as_of": "2026-12-07",
+      "sha256": {
+        "md": "f9fab587688679690730bd2b3b139f0e5a579d158f0e107e5883f162ef6f9b16",
+        "json": "bc4e1f4b88040d8441098de8862175647eaed0436d0cc21088dc5d7004eb9c6c",
+        "pdf": "5b52da3e3fad64d4585a6f85712799d2d73aee7747696edae641fb3352fa842b"
+      },
+      "md": "archive/20261208T094336Z-3ec94665/SPGI/SPGI-intelligence-20261207.md",
+      "json": "archive/20261208T094336Z-3ec94665/SPGI/SPGI-intelligence-20261207.json",
+      "pdf": "archive/20261208T094336Z-3ec94665/SPGI/SPGI-intelligence-20261207.pdf",
+      "source_sha256": {
+        "quant": "476b52d3eed7fbe82eaf129b135ed3029dc54a5819e0f363dde2e2079431f8d6",
+        "info": "65a5168d61f1c9314557fbc557448bb67d285839145a089e2e71f897e7cda867",
+        "ai-intel": "68563d0c563143bae49b94582b46a9eeb82e6a1e81c9511a313d5a75d09e7031",
+        "rss-items": "9118e085333dbd4aca9edeab63ee36b625063b6b0721a03f1bcdd2e1854f35fe",
+        "comparables": "8ec354be8bcca51c28c4cefa5d9b9a7d115fc232f229a2c23a585ef42f81ad7d",
+        "earnings": "12e5a3e95cf8f34940a2c03676a6d006ba2aa2aff3a8656178427f48b01965c2",
+        "edgar": "a9703ee13671ef676ee843003bece362a7413b4cfa08c136e010b8d2bf561a79",
+        "fred": "75f801258419fba06d3cc888b2d23a5ef37e3e6c78f74113af8ee47351aa310e"
+      }
     }
   ],
   "refresh_plan": {
@@ -64395,7 +64422,8 @@
       "PEP",
       "PFE",
       "SCHW",
-      "SHOP.TO"
+      "SHOP.TO",
+      "SPGI"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48032195484",
@@ -64655,6 +64683,15 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.566
+      },
+      "SPGI": {
+        "quant": 0.966,
+        "ai_extract": 5.927,
+        "comparables": 1.367,
+        "earnings": 1.066,
+        "edgar": 2.068,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.615
       }
     },
     "current_ticker": "SPGI",
@@ -64681,7 +64718,8 @@
       "PEP": 21,
       "PFE": 10,
       "SCHW": 6,
-      "SHOP.TO": 2
+      "SHOP.TO": 2,
+      "SPGI": 12
     }
   },
   "last_complete_refresh": "2026-12-07T06:02:56.708344+00:00",
