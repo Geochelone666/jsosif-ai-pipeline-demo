@@ -1,0 +1,148 @@
+{
+  "ticker": "BRK-B",
+  "errors": [],
+  "sources": [
+    "https://finance.yahoo.com/quote/BRK-B/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/BRK-B/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 576.280029296875,
+    "Return 1D (%)": -0.9743075506868704,
+    "Return 1W (%)": 0.3762339228834177,
+    "Return 1M (%)": 0.9441423934795523,
+    "Return YTD (%)": 14.648370893157514,
+    "Return 1Y (%)": 14.264193496719413,
+    "Annualized volatility (%)": 15.176682170114717,
+    "Max drawdown (%)": -8.402055295144306,
+    "Sharpe (rf=0)": 1.0558574577353452,
+    "Beta vs SPY": 0.06437876116947829,
+    "MA50": 550.3114013671875,
+    "Close vs MA50 (%)": 4.718896949103968,
+    "MA200": 506.3914501953125,
+    "Close vs MA200 (%)": 13.801295238023247,
+    "RSI (14, Wilder)": 56.12871612420019,
+    "MACD (12,26)": 6.34768739690594,
+    "MACD signal (9)": 8.558987125982407,
+    "MACD histogram": -2.211299729076467,
+    "Downside deviation (rf=0, %)": 10.203522985657349,
+    "Sortino (rf=0)": 1.5704784588146166,
+    "Historical VaR 95% (1D, %)": 1.4212145156038265,
+    "Historical ES 95% (1D, %)": 2.0519142008211495,
+    "Correlation vs SPY": 0.06426789413899263,
+    "Tracking error vs SPY (%)": 20.744055910724953,
+    "P/E (trailing)": 16.128744,
+    "P/B": 0.0010743216,
+    "EV/EBITDA": -2.04,
+    "Revenue growth (%)": 11.200000000000001,
+    "Forward P/E (estimate)": 25.257029,
+    "Gross margin (%)": 26.601999999999997,
+    "Operating margin (%)": 26.601999999999997,
+    "Return on equity (%)": 10.574,
+    "Free cash flow yield (%)": 4.285998369519543
+  },
+  "as_of": "2026-12-07",
+  "verification": {
+    "base_date": "2025-12-05",
+    "base_close": 504.3399963378906,
+    "end_close": 576.280029296875,
+    "manual_1Y_pct": 14.264193496719423,
+    "passed": true
+  },
+  "fetched_at": "2026-12-08T10:00:05.077016+00:00",
+  "requested_as_of": "2026-12-07",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "BRK-B",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1796723026.0495718
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "BRK-B": 297,
+    "SPY": 297
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 297 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 297. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'BRK-B'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-07'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
