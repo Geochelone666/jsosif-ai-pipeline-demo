@@ -64980,6 +64980,33 @@
         "edgar": "83a60fbd7fc7cbb0ebec5389d20330b894de84b4ec4fb7e1f098408af8b08518",
         "fred": "8b3f514b7f44976f303b56ce21c7f8686a62236d503bfd949e65783a9e3173bf"
       }
+    },
+    {
+      "report_id": "20261209T093044Z-532e7f5b/OTEX.TO",
+      "ticker": "OTEX.TO",
+      "generated_at": "2026-12-09T09:31:11.642798+00:00",
+      "as_of": "2026-12-08",
+      "quality": "ready",
+      "market_as_of": "2026-12-08",
+      "news_as_of": "2026-12-08",
+      "sha256": {
+        "md": "d76dfc220ebec4fc2887cd93c11d3dae2b78433ec455d8262c62bac4ff0b9763",
+        "json": "26620778a3d8a14fcfb08f5a6ad1d801818eb77197c74d143963060fb1c93587",
+        "pdf": "d580e952d38436d6f03d4c8858fd9e11f7546bb0aab175fbca79407d70831078"
+      },
+      "md": "archive/20261209T093044Z-532e7f5b/OTEX.TO/OTEX.TO-intelligence-20261208.md",
+      "json": "archive/20261209T093044Z-532e7f5b/OTEX.TO/OTEX.TO-intelligence-20261208.json",
+      "pdf": "archive/20261209T093044Z-532e7f5b/OTEX.TO/OTEX.TO-intelligence-20261208.pdf",
+      "source_sha256": {
+        "quant": "e02eb0d5ad742448d089836e02146d865c8eff0f6fcf6f739810546473c6aa68",
+        "info": "b8d7d0f40824fd5f5ad59025bf063eaf9a03ada831a183248be350d934a1317f",
+        "ai-intel": "97cca49c65ad01288569ed5e8e88a10baffe963216f03a1745b582c6a4f1aea9",
+        "rss-items": "f4ceccdc4e230f9e0626384222a40ab77d2dea8720e7d7d8f450dfa06ed1b760",
+        "comparables": "842ec93df963b696707a13e90074e66c7260afebec19cc5f0da450cd48f38c77",
+        "earnings": "b70244336542d9a462e6bd6474e6748166d2b5dffda361b4b718211b9abef419",
+        "edgar": "e4901d988082a1f72d2c7259394b4d7d84ccf5337db0a3476e85104fd418b4de",
+        "fred": "8b3f514b7f44976f303b56ce21c7f8686a62236d503bfd949e65783a9e3173bf"
+      }
     }
   ],
   "refresh_plan": {
@@ -65157,7 +65184,8 @@
       "XYL"
     ],
     "successful_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "OTEX.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48271334970",
@@ -65228,10 +65256,22 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.465
+      },
+      "OTEX.TO": {
+        "quant": 0.916,
+        "ai_extract": 2.172,
+        "comparables": 1.622,
+        "earnings": 1.017,
+        "edgar": 1.918,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
       }
     },
     "current_ticker": "OTEX.TO",
-    "last_progress_at": "2026-12-09T09:31:00.881047+00:00"
+    "last_progress_at": "2026-12-09T09:31:00.881047+00:00",
+    "news_cache_candidates": {
+      "OTEX.TO": 2
+    }
   },
   "last_complete_refresh": "2026-12-08T09:43:36.281867+00:00",
   "last_complete_business_date": "2026-12-07"
