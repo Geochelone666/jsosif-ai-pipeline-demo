@@ -65034,6 +65034,33 @@
         "edgar": "1687851d304b8a245f28adbb786d61707fd9a075930d8139f582a8b240886087",
         "fred": "8b3f514b7f44976f303b56ce21c7f8686a62236d503bfd949e65783a9e3173bf"
       }
+    },
+    {
+      "report_id": "20261209T093044Z-532e7f5b/PFE",
+      "ticker": "PFE",
+      "generated_at": "2026-12-09T09:31:42.319731+00:00",
+      "as_of": "2026-12-08",
+      "quality": "ready",
+      "market_as_of": "2026-12-08",
+      "news_as_of": "2026-12-08",
+      "sha256": {
+        "md": "baff51f3257807436c9458eb270a35caf7a06394261af0b09c47f6a4d7150661",
+        "json": "603a1f08954ce49114e9b773a2f0b33547a56c091a4db5f5fa338f03e5ab04c6",
+        "pdf": "05dc2a9bdaa3afe5f9b7004145193113bb7fd2a17798164323468d2e3ba22d01"
+      },
+      "md": "archive/20261209T093044Z-532e7f5b/PFE/PFE-intelligence-20261208.md",
+      "json": "archive/20261209T093044Z-532e7f5b/PFE/PFE-intelligence-20261208.json",
+      "pdf": "archive/20261209T093044Z-532e7f5b/PFE/PFE-intelligence-20261208.pdf",
+      "source_sha256": {
+        "quant": "b5ced23428c089cd9853293d54eff5708a3b9cde71654026487001d8f595926c",
+        "info": "09e3aaaee1fb09f529b2a13632e7f14c0af4437fa9ab9a420e0fc5cf2efa0faa",
+        "ai-intel": "a2745712414fa1b3f0f0aae1c3756b92a805a9a17fb97bcf3398561fd348f7d6",
+        "rss-items": "214a790c5a02c5590fda3c1bbff749c793c90a43f6440039f6554be93e5cd4eb",
+        "comparables": "b06812290448a7b119c8f79356df5c2a1f67e38e651512c8430066b6ce67e568",
+        "earnings": "de06039867a7ff30e636a4dc50290956fbdaa2f4b8850cd5e22fafc1c135bf1d",
+        "edgar": "2e4ca40563b8f68d5c232ccc433cc23180c3f808545a5c9c306fc6945dab0bcc",
+        "fred": "8b3f514b7f44976f303b56ce21c7f8686a62236d503bfd949e65783a9e3173bf"
+      }
     }
   ],
   "refresh_plan": {
@@ -65213,7 +65240,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "OTEX.TO",
-      "PEP"
+      "PEP",
+      "PFE"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48271334970",
@@ -65302,13 +65330,23 @@
         "edgar": 1.868,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
+      },
+      "PFE": {
+        "quant": 1.016,
+        "ai_extract": 2.519,
+        "comparables": 1.817,
+        "earnings": 1.017,
+        "edgar": 1.868,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.416
       }
     },
     "current_ticker": "PFE",
     "last_progress_at": "2026-12-09T09:31:30.803823+00:00",
     "news_cache_candidates": {
       "OTEX.TO": 2,
-      "PEP": 19
+      "PEP": 19,
+      "PFE": 10
     }
   },
   "last_complete_refresh": "2026-12-08T09:43:36.281867+00:00",
