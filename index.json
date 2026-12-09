@@ -66168,6 +66168,33 @@
         "edgar": "94de0f4ebfa187af9c1d3ee7d567757bf9d478c384b73fb88bda876b84cca691",
         "fred": "8b3f514b7f44976f303b56ce21c7f8686a62236d503bfd949e65783a9e3173bf"
       }
+    },
+    {
+      "report_id": "20261209T093044Z-532e7f5b/NFLX",
+      "ticker": "NFLX",
+      "generated_at": "2026-12-09T09:51:55.401685+00:00",
+      "as_of": "2026-12-08",
+      "quality": "ready",
+      "market_as_of": "2026-12-08",
+      "news_as_of": "2026-12-08",
+      "sha256": {
+        "md": "0ba84e4e93c912152dda0f8c4224090a5bdb0567f0fe6ef52894cb4213b7cc1b",
+        "json": "f41312c10e5a2a7e930655e41a8f3d9890db2906eca51acc56f3804d7bb7d561",
+        "pdf": "d478281bc07941f8077ec96a734d4794c13a7d2a22e93a95cfb25ccda51f07b9"
+      },
+      "md": "archive/20261209T093044Z-532e7f5b/NFLX/NFLX-intelligence-20261208.md",
+      "json": "archive/20261209T093044Z-532e7f5b/NFLX/NFLX-intelligence-20261208.json",
+      "pdf": "archive/20261209T093044Z-532e7f5b/NFLX/NFLX-intelligence-20261208.pdf",
+      "source_sha256": {
+        "quant": "688adc8fccae39b2022a7a26d2f24684d5070d873f2395eac7b151a35cacca45",
+        "info": "0c4e05667d0a0e6c44246fc39e91614b6e6dc642dfdb6c51da44a74da2eb30f3",
+        "ai-intel": "7c2a1e2ed3ba14d6582b1ac8e99771095ab98f69cd048decabdd6b36f38d6d88",
+        "rss-items": "f0baef33433a542293b97733c3736d0fc41c08acbfffc3625d4721bf4f598dc8",
+        "comparables": "d470cd814f9ddd0b062bc0c9fc3b6f72bbd44ca11d5c7169359d1d12867c339b",
+        "earnings": "18c244cbd928bea4bd5008f66a5daf7ed0e066cd192ff060428cb3387ef77805",
+        "edgar": "bc2408d6ed634597e3e87d0ef853a5d6643a130f9a9c257a9855115bf0746f3e",
+        "fred": "8b3f514b7f44976f303b56ce21c7f8686a62236d503bfd949e65783a9e3173bf"
+      }
     }
   ],
   "refresh_plan": {
@@ -66389,7 +66416,8 @@
       "META",
       "MG.TO",
       "MSFT",
-      "MU"
+      "MU",
+      "NFLX"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48271334970",
@@ -66859,6 +66887,15 @@
         "edgar": 1.867,
         "regenerate_report": 0.114,
         "report_pdf": 0.465
+      },
+      "NFLX": {
+        "quant": 0.765,
+        "ai_extract": 32.032,
+        "comparables": 1.568,
+        "earnings": 1.017,
+        "edgar": 2.018,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.417
       }
     },
     "current_ticker": "NFLX",
@@ -66907,7 +66944,8 @@
       "META": 17,
       "MG.TO": 7,
       "MSFT": 17,
-      "MU": 19
+      "MU": 19,
+      "NFLX": 22
     }
   },
   "last_complete_refresh": "2026-12-08T09:43:36.281867+00:00",
