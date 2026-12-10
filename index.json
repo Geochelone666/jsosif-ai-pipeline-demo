@@ -66411,6 +66411,33 @@
         "edgar": "c4caef2bbe3026d563d6747f452c8862d71ff1184b971ad6bcad4dbf34da9733",
         "fred": "da56ec917523f56c771733189a7862a46516e0f7ec77b69fffd2ff9b95ba1cbf"
       }
+    },
+    {
+      "report_id": "20261210T125231Z-f6e71cad/AMTM",
+      "ticker": "AMTM",
+      "generated_at": "2026-12-10T12:56:37.360536+00:00",
+      "as_of": "2026-12-09",
+      "quality": "ready",
+      "market_as_of": "2026-12-09",
+      "news_as_of": "2026-12-09",
+      "sha256": {
+        "md": "c8287352d3d4e0284b953771d6dc852c71e07cde3a5cb8849827a3729f795e99",
+        "json": "db335f20466c126b288155636a12b2d3b80f1e6b39c0a2c31601d919ba3849cc",
+        "pdf": "d0ad5954eaaf63d8dca2fe06114fe0e640b62a8d6fc7b827b63ef332f162a8df"
+      },
+      "md": "archive/20261210T125231Z-f6e71cad/AMTM/AMTM-intelligence-20261209.md",
+      "json": "archive/20261210T125231Z-f6e71cad/AMTM/AMTM-intelligence-20261209.json",
+      "pdf": "archive/20261210T125231Z-f6e71cad/AMTM/AMTM-intelligence-20261209.pdf",
+      "source_sha256": {
+        "quant": "f0e38a354264f927d512efdac09c98b6aca635399e17ad67f3c996c2960b8c48",
+        "info": "7af99f18e2bebc289afcb3eb872d90b7b719a89259b96159419be840c9009c37",
+        "ai-intel": "38327a9dbbdc441073e02d65a39e811e90e8524dd06bef08cdef9a0e6a756e33",
+        "rss-items": "67e569856600451a5b4a5c219aeed7d418f99ec18575c740c0d5a883010b51bd",
+        "comparables": "cd4677110cff45d9916208d411fa92ea604ad5d618b24d860837fe0177f58bdf",
+        "earnings": "98d1b1e13b68ea13a877946843ab0370c5e85f04c97f8ca347ca53db13f6946f",
+        "edgar": "e3d98c83748520d0a5d65692b8dac35a17ca79f360a8cf722a9b1f0db8084a0b",
+        "fred": "da56ec917523f56c771733189a7862a46516e0f7ec77b69fffd2ff9b95ba1cbf"
+      }
     }
   ],
   "refresh_plan": {
@@ -66591,7 +66618,8 @@
       "JWEL.TO",
       "CSCO",
       "META",
-      "AAPL"
+      "AAPL",
+      "AMTM"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48549992603",
@@ -66690,6 +66718,15 @@
         "edgar": 2.119,
         "regenerate_report": 0.114,
         "report_pdf": 0.565
+      },
+      "AMTM": {
+        "quant": 0.916,
+        "ai_extract": 2.82,
+        "comparables": 1.367,
+        "earnings": 1.068,
+        "edgar": 2.822,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.566
       }
     },
     "current_ticker": "AMTM",
@@ -66697,7 +66734,8 @@
     "news_cache_candidates": {
       "CSCO": 16,
       "META": 17,
-      "AAPL": 10
+      "AAPL": 10,
+      "AMTM": 9
     }
   },
   "last_complete_refresh": "2026-12-09T09:30:44.169369+00:00",
