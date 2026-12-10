@@ -66384,6 +66384,33 @@
         "edgar": "48aa2bdeb44504800639fbf7ceafbd893e23455714235f62c40b3ca49203201e",
         "fred": "da56ec917523f56c771733189a7862a46516e0f7ec77b69fffd2ff9b95ba1cbf"
       }
+    },
+    {
+      "report_id": "20261210T125231Z-f6e71cad/AAPL",
+      "ticker": "AAPL",
+      "generated_at": "2026-12-10T12:56:21.978700+00:00",
+      "as_of": "2026-12-09",
+      "quality": "degraded",
+      "market_as_of": "2026-12-09",
+      "news_as_of": "2026-12-09",
+      "sha256": {
+        "md": "57db5313b82af9bd683fc966ba4efb876dafcd8c09b50d24dd3135a1b95d86ce",
+        "json": "b1c2a4e9e02964119a8bb77278df07fd6b3071e0a5eaf70c567558bf21f91772",
+        "pdf": "8c458c99dbfd9a1577751a207f74eba9c202eaeeaf4a010ac0dc9ddff02caf78"
+      },
+      "md": "archive/20261210T125231Z-f6e71cad/AAPL/AAPL-intelligence-20261209.md",
+      "json": "archive/20261210T125231Z-f6e71cad/AAPL/AAPL-intelligence-20261209.json",
+      "pdf": "archive/20261210T125231Z-f6e71cad/AAPL/AAPL-intelligence-20261209.pdf",
+      "source_sha256": {
+        "quant": "70fdb5f8c6ce499d9534516797529af5622828f77cc11d043a8fa03351556320",
+        "info": "dd0fad67587ba8c11e9c7831c4a06afd699a808eebabf8ffe82e9fedd22eeb48",
+        "ai-intel": "1a8b36bafa029b032d74cda159934058a6972ea5ba94af05ae939f5ae363d6b9",
+        "rss-items": "461125cc505543562bd3b9cdc8ba8438c3073383de92460f79766c80e42cfa53",
+        "comparables": "83cb2dc35e81e5952da96f05f6f39148aaa57b58b50c05dbcbea36ba9b796335",
+        "earnings": "63c6e4ca891993c37393ccd137c7be6dad1c77d1cc9a2dc0c6ba0c03b60c8ef7",
+        "edgar": "c4caef2bbe3026d563d6747f452c8862d71ff1184b971ad6bcad4dbf34da9733",
+        "fred": "da56ec917523f56c771733189a7862a46516e0f7ec77b69fffd2ff9b95ba1cbf"
+      }
     }
   ],
   "refresh_plan": {
@@ -66563,12 +66590,14 @@
     "successful_tickers": [
       "JWEL.TO",
       "CSCO",
-      "META"
+      "META",
+      "AAPL"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48549992603",
     "degraded_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "AAPL"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -66652,13 +66681,23 @@
         "edgar": 2.068,
         "regenerate_report": 0.114,
         "report_pdf": 0.616
+      },
+      "AAPL": {
+        "quant": 0.916,
+        "ai_extract": 47.479,
+        "comparables": 1.317,
+        "earnings": 1.017,
+        "edgar": 2.119,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.565
       }
     },
     "current_ticker": "AAPL",
     "last_progress_at": "2026-12-10T12:55:26.186762+00:00",
     "news_cache_candidates": {
       "CSCO": 16,
-      "META": 17
+      "META": 17,
+      "AAPL": 10
     }
   },
   "last_complete_refresh": "2026-12-09T09:30:44.169369+00:00",
