@@ -68544,6 +68544,33 @@
         "edgar": "1b55a6f30ac762b47056dffb3e9b785406619202abd132e01e77ccd84dcc095c",
         "fred": "6e1e167e53368442ca75471ce3021ac4e953baf165ea4c56a70a9a3ebcd2f7f7"
       }
+    },
+    {
+      "report_id": "20261211T133447Z-da411cdc/AMTM",
+      "ticker": "AMTM",
+      "generated_at": "2026-12-11T13:54:37.643989+00:00",
+      "as_of": "2026-12-10",
+      "quality": "ready",
+      "market_as_of": "2026-12-10",
+      "news_as_of": "2026-12-10",
+      "sha256": {
+        "md": "6d739a2e98017837bd3150acf0a91538d132d016911a6e5d4cc258ec696ed682",
+        "json": "e6352190003b3ba804d68459c69bebf58f64e66305106c6fd2bd82442eb8bb55",
+        "pdf": "641512f0399d6a96b5a1aa1568a51d3b7bb0a429c94b924ab0b14a1158df3fac"
+      },
+      "md": "archive/20261211T133447Z-da411cdc/AMTM/AMTM-intelligence-20261210.md",
+      "json": "archive/20261211T133447Z-da411cdc/AMTM/AMTM-intelligence-20261210.json",
+      "pdf": "archive/20261211T133447Z-da411cdc/AMTM/AMTM-intelligence-20261210.pdf",
+      "source_sha256": {
+        "quant": "b84ff5853d5795d6f3fe0741d9e95e734b45a5f9b91db477623ccc333ec198f0",
+        "info": "9994c62df2597feca919d9bcf9d6e5ec9d89f91514defdaea32d510b4640fe19",
+        "ai-intel": "d0f53b5c19174fac8d211d77315423daddb7de14ee863fda8bbf2bbb62496a74",
+        "rss-items": "54fdf371546099d0b0eec2369f156239ff800ec2f28cf5ef87f0f64a665207ae",
+        "comparables": "cca67c7895f238baf936148dfc97d26c589fab7478d5e8feec11ff3066289639",
+        "earnings": "98d1b1e13b68ea13a877946843ab0370c5e85f04c97f8ca347ca53db13f6946f",
+        "edgar": "e3d98c83748520d0a5d65692b8dac35a17ca79f360a8cf722a9b1f0db8084a0b",
+        "fred": "6e1e167e53368442ca75471ce3021ac4e953baf165ea4c56a70a9a3ebcd2f7f7"
+      }
     }
   ],
   "refresh_plan": {
@@ -68753,7 +68780,8 @@
       "VRTX",
       "XYL",
       "ACN",
-      "AMD"
+      "AMD",
+      "AMTM"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48793270340",
@@ -69112,6 +69140,15 @@
         "edgar": 2.02,
         "regenerate_report": 0.165,
         "report_pdf": 0.666
+      },
+      "AMTM": {
+        "quant": 1.067,
+        "ai_extract": 2.677,
+        "comparables": 1.669,
+        "earnings": 1.168,
+        "edgar": 2.672,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.616
       }
     },
     "current_ticker": "AMTM",
@@ -69147,7 +69184,8 @@
       "VRTX": 7,
       "XYL": 5,
       "ACN": 20,
-      "AMD": 21
+      "AMD": 21,
+      "AMTM": 8
     }
   },
   "last_complete_refresh": "2026-12-10T12:52:31.837943+00:00",
