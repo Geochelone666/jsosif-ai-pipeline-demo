@@ -1,0 +1,219 @@
+# J Intelligence Report
+
+- ticker: **J**
+- Report as_of: **2026-12-10**
+- Market data as_of: **2026-12-10**
+- Quant sources: https://finance.yahoo.com/quote/J/history/, https://finance.yahoo.com/quote/SPY/history/, https://finance.yahoo.com/quote/J/key-statistics/
+- AI analysis snapshot as_of: **2026-12-10**
+- Snapshot note: report rendering uses saved source snapshots with separate observation dates. The daily price bar may be provisional before the listing market closes. Check source dates and availability.
+- Market data fetched_at (UTC): **2026-12-11T13:37:45.172085+00:00**
+- AI status: **Available**
+- AI model (configured): **openai/gpt-oss-20b** (RSS headlines; rule and AI item counts: {'unique_headlines': 14, 'rule': 1, 'ai': 11, 'unknown': 0, 'irrelevant': 2})
+- AI model(s) actually used: **openai/gpt-oss-20b**
+- Verified recent classification reuse: **11** exact headline/source/date matches; prior report **20261210T125231Z-f6e71cad/J** (reused decisions are not new model calls).
+- News classification review flags (heuristic, not confirmed errors): **0**; {}
+- RSS source audit (metadata only, not article fact-checking): 14 unique headlines; 8 named publishers; 0 exact duplicates; 14 HTTPS source links; largest publisher share 21.43%; oldest publication 2026-12-03
+
+## QUANTITATIVE
+
+| Metric | Value |
+|---|---:|
+| Close | 149.1400 |
+| Return 1D (%) | -1.9461 |
+| Return 1W (%) | -3.2689 |
+| Return 1M (%) | -4.8474 |
+| Return YTD (%) | 13.7876 |
+| Return 1Y (%) | 11.4403 |
+| Annualized volatility (%) | 32.8633 |
+| Beta vs SPY | 0.7847 |
+| Max drawdown (%) | -28.8516 |
+| Sharpe (rf=0) | 0.4955 |
+| Downside deviation (rf=0, %) | 23.4539 |
+| Sortino (rf=0) | 0.6943 |
+| Historical VaR 95% (1D, %) | 3.0532 |
+| Historical ES 95% (1D, %) | 4.9389 |
+| Correlation vs SPY | 0.3677 |
+| Tracking error vs SPY (%) | 30.7402 |
+| P/E (trailing) | 44.39 |
+| P/B | 5.19 |
+| EV/EBITDA | 13.61 |
+| Revenue growth (%) | 49.40 |
+| Forward P/E (estimate) | 15.83 |
+| Gross margin (%) | 20.84 |
+| Operating margin (%) | 7.96 |
+| Return on equity (%) | 8.75 |
+| Free cash flow yield (%) | 4.32 |
+| MA50 | 148.7070 |
+| Close vs MA50 (%) | 0.2911 |
+| MA200 | 135.3137 |
+| Close vs MA200 (%) | 10.2180 |
+| RSI (14, Wilder) | 46.7082 |
+| MACD (12,26) | 0.2046 |
+| MACD signal (9) | 0.5954 |
+| MACD histogram | -0.3908 |
+
+Methodology: adjusted daily closes (yfinance auto_adjust=True; Stooq fallback if unavailable). 1Y return uses the last trading day on or before the one-year boundary.
+Market data sample: {'J': 300, 'SPY': 300}.
+Fundamental context (yfinance company info snapshot): forward P/E is an estimate; gross/operating margins and return on equity are provider-reported fractional ratios converted to percentages. Free cash flow yield is computed only when financial and listing currencies are explicitly equal. Vendor fundamentals can be stale and may use different fiscal periods.
+Additional risk measures use a trailing calendar year of observed daily adjusted closes: downside deviation and Sortino use a zero target and sqrt(252) scaling (minimum 20 daily returns); historical one-day 95% VaR/ES use the empirical 5th percentile and tail average (minimum 100 daily returns); correlation and tracking error align asset/SPY return end dates (minimum 20 pairs). Values are historical, not forecasts. SPY comparisons are in each listing's native currency, without FX conversion.
+
+## HOW TO READ THE QUANTITATIVE SECTION
+
+These rule-based bands are judgment choices for this research report, not investment advice.
+
+- **Close**: The latest adjusted closing price is measured in the quoted currency. This value: 149.1400 -> Price level only; it does not by itself indicate valuation.
+- **Return 1D (%)**: The adjusted closing price change over one trading day is measured as a percentage. This value: -1.9461 -> Adjusted price fell over this period.
+- **Return 1W (%)**: The adjusted closing price change over one week is measured as a percentage. This value: -3.2689 -> Adjusted price fell over this period.
+- **Return 1M (%)**: The adjusted closing price change over one month is measured as a percentage. This value: -4.8474 -> Adjusted price fell over this period.
+- **Return YTD (%)**: The adjusted closing price change over the year to date is measured as a percentage. This value: 13.7876 -> Adjusted price rose over this period.
+- **Return 1Y (%)**: The adjusted closing price change over one year is measured as a percentage. This value: 11.4403 -> Adjusted price rose over this period.
+- **Annualized volatility (%)**: The variability of daily returns is scaled to one year as a percentage. This value: 32.8633 -> Moderate annualized volatility.
+- **Downside deviation (rf=0, %)**: Root-mean-square downside daily return below zero, annualized with 252 trading days; historical, not predictive. This value: 23.4539 -> No interpretation rule is available for this metric.
+- **Sortino (rf=0)**: Mean daily return divided by zero-target downside deviation, scaled by sqrt(252); undefined when downside deviation is zero. This value: 0.6943 -> No interpretation rule is available for this metric.
+- **Historical VaR 95% (1D, %)**: Observed daily loss at the empirical fifth-percentile return, floored at zero; not a maximum loss. This value: 3.0532 -> No interpretation rule is available for this metric.
+- **Historical ES 95% (1D, %)**: Average observed loss in returns at or below the empirical fifth percentile, floored at zero. This value: 4.9389 -> No interpretation rule is available for this metric.
+- **Correlation vs SPY**: Pearson correlation of date-aligned daily asset/SPY returns in the sample; native-currency returns are not converted. This value: 0.3677 -> No interpretation rule is available for this metric.
+- **Tracking error vs SPY (%)**: Annualized sample standard deviation of date-aligned daily asset-minus-SPY returns, in percentage points. This value: 30.7402 -> No interpretation rule is available for this metric.
+- **Beta vs SPY**: Beta estimates how sensitively returns move with the SPY market benchmark. This value: 0.7847 -> Moves with the market with reduced sensitivity.
+- **Max drawdown (%)**: The largest peak-to-trough price decline in the sampled history is measured as a percentage. This value: -28.8516 -> Moderate peak-to-trough loss magnitude.
+- **Sharpe (rf=0)**: Sharpe measures annualized return per unit of volatility using a zero risk-free rate. This value: 0.4955 -> Modest risk-adjusted return.
+- **Forward P/E (estimate)**: Vendor estimate of price relative to expected future earnings; estimates can change. This value: 15.8251 -> No interpretation rule is available for this metric.
+- **Gross margin (%)**: Gross profit divided by revenue, using the vendor-provided ratio; periods may differ. This value: 20.8420 -> No interpretation rule is available for this metric.
+- **Operating margin (%)**: Operating income divided by revenue, using the vendor-provided ratio. This value: 7.9570 -> No interpretation rule is available for this metric.
+- **Return on equity (%)**: Vendor-reported profit relative to shareholder equity; leverage can affect the ratio. This value: 8.7460 -> Adjusted price rose over this period.
+- **Free cash flow yield (%)**: Free cash flow divided by market capitalization, only when both reported currencies match. This value: 4.3248 -> No interpretation rule is available for this metric.
+- **P/E (trailing)**: The share price is divided by trailing earnings per share. This value: 44.3869 -> High trailing earnings multiple under the research bands.
+- **RSI (14, Wilder)**: The 14-period relative strength index compares recent gains with losses on a 0 to 100 scale. This value: 46.7082 -> Neutral momentum reading.
+- **MACD histogram**: The difference between MACD and its signal line measures their momentum gap in price units. This value: -0.3908 -> Negative momentum relative to the MACD signal line.
+- **Close vs MA50 (%)**: The closing price distance from its 50-day moving average is measured as a percentage. This value: 0.2911 -> Slightly above the moving-average trend level.
+- **Close vs MA200 (%)**: The closing price distance from its 200-day moving average is measured as a percentage. This value: 10.2180 -> Clearly above the moving-average trend level.
+
+## TAILWINDS
+
+### Jacobs to design, build and operate new wastewater treatment facility in Oregon
+- Summary: Jacobs will design, build, and operate a new wastewater treatment facility in Oregon, expanding its infrastructure services.
+- Date: 2026-12-09 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1Z3MnRVcFEyVUxLeHREQUNxU2RaMlhLN0hwRHJjRUVYLTFCa1hZVVNXaDN1VGlaNHlZbGxLMTAzN0RidnNXNW9laEN0NlYyU0RNM215WUI4QnBKb3hKeEw1VHZPNklSZTVXbVVCOG8zVGJneHZKWjYzcjRuOVEzN2xDZFh3ZnJucTlILWdwWHdxdllRUjhSTE9RU2UxQUVJa3lhaHJ2NzVPTHVYS01nNA?oc=5>
+
+### Can Jacobs' Oregon Wastewater Win Bolster Its Long-Term Growth?
+- Summary: Jacobs' Oregon Wastewater project could enhance long-term growth prospects.
+- Date: 2026-12-10 | Impact: medium | Horizon: medium | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbjZqMDhqUHJTZ2tHam05XzItT1JteHBkN21JVU51RTg3cHlSWVB5TnAwTkowcnJ6akVHYVdsYmdDeENoOUxWQVhKNF91RmU1WnJrMlhkblRJMWJaVURvZ3hRdThybGJPczVRYWtTRGFLXzdPTzNXemNXOHNvVGRKcHBINzBzLWduaHFOWEFXLTV3bWdFbTR3Q2pNU1EyVUI2cXlHRVFJOWVLelZrVVBQdHBzdnFqamEw?oc=5>
+
+### Jacobs selected to support BHP's Minerals Australia operations
+- Summary: Jacobs will support BHP’s Minerals Australia operations, indicating a new partnership that could enhance service offerings and revenue streams.
+- Date: 2026-12-10 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMipwFBVV95cUxQNktZbUVkOXhYU3N0Q2tKdXIxWU5BR3NvRjZCM3dUTVBFakhUQkhWMlVxT1d6T3RZdkE3SGF6OVZkXzBIajRpNEUxamQ5THowMldxYnVJaXQ2OVYxczlDQ3VLM09nNVl2bl9US0RMRGFkbjNOSllnZTM1NVkxYTc3dXMxZUJqdjZhSVpoQy1HN3JMQlotU25vVVF3RXdlWDhlNkxyUlEtNA?oc=5>
+
+## HEADWINDS
+
+No items in this run
+
+## CATALYSTS
+
+### Jacobs Stock (NYSE:J): Keating’s Share Sale and Quarterly Results Draw Attention
+- Summary: Jacobs Stock (NYSE:J): Keating’s Share Sale and Quarterly Results Draw Attention
+- Date: 2026-12-03 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVJFWHppLTI1ZFNlNlRXaXRncXkzcEgyQllxUTMzN01Vc2ZzYXZQRk5sNjI3R1A2WWM2SkNJY1BfbVFVeThYUXVad3FMMGh6dEIyMU1vanNaa2tVZXV6TUxoNDlpSEZGY2pvcnJxRFgxTGVBSFNqSkNhaEdoMFV2VW44NFdaQzlLNUNuQXlEcDBncWN1TjlQdXNYQVU4eGhEMmlYWkRhbE1JNUdMQ0xfSnNsMDQxOFNlM2RfMzZ3?oc=5>
+
+### As his stock units vested, Jacobs Solutions (J) executive VP Allen tendered 112 shares for taxes.
+- Summary: Executive VP Allen’s vested units prompted 112 shares tendered for tax withholding.
+- Date: 2026-12-03 | Impact: low | Horizon: short | Confidence: 1
+- Sources: <https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm51MG5LT2x5dVNmN3JzekFabjFUNVA0Sndxd3h3UTBqSGVwTzhhbjV2b0JudmgteWxPR2NiSTdMeXN4a2FjUVJwUVZ5M0FTbW53c0pNZnV1eTNZSDh1RWM4alJIVVF5QlZoZVlHd0pub0NEZ0tPTXA4MW11QVpWd3V3Y1dHQm94d29kdlloYXl0TE4xT3hrZGNjS1RIWGhIVDZTZUJXbkhLUXRYYXkzTw?oc=5>
+
+### JACOBS SOLUTIONS INC. Initial Statement of Beneficial Ownership
+- Summary: Jacobs Solutions files initial beneficial ownership statement, disclosing share ownership details.
+- Date: 2026-12-03 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMixwFBVV95cUxNRXZYRHgzTEpab0I4NHlmR1FpZjJwU08xMFFpaEVTaVRkUF80eGtxR0hfeUE4R3lRU0RLQWpkS1AxbVVfVHl3N0MzMnRqNlBFRWQ5aUxCaFkzMWhzc194RVhUXzFtV0MyVEs4TlNwWWZXTmU5bW5sTW5iQVVMRTRla1FwSmozaGJweWV0ZFdQTTdVaWlBTzZCRDZ0WHhsanB2Q004NE8xdkJubzlPSXExVmE1M0phb1RJLXFUUlhqcVgxOWpleWJR?oc=5>
+
+### When his stock units vested, Jacobs Solutions (J) CEO Pragada tendered 955 shares for tax withholding.
+- Summary: CEO Pragada’s vested stock units led to 955 shares tendered for tax purposes.
+- Date: 2026-12-03 | Impact: low | Horizon: short | Confidence: 1
+- Sources: <https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkRhYXdqYjhtWldId3JLQU94ZEV3V2lJLUZjN19mck9hSHRVbU1rS1loUExWalpEUXhCZUc0Nm44S3kwQnk5RVBqQ2V3SFZYUk1HSVRRaHBwVnVNTnRSZkJjcWJWM2dVTWVWLWQzdkVVNVFJX1NfVXl2eUI2UWVQUjVvaFVZckxFX25OYUdiclZlVTQ5WV9KT3ZRYWZkMzFiOUhxVk9JTVFSRkg1VmtRVA?oc=5>
+
+### Stock grants of 6,660 and 13,321 units vest on different schedules for Jacobs Solutions (J) COO Mark Fallon.
+- Summary: COO Mark Fallon’s stock units vesting on staggered dates, reflecting ongoing equity compensation.
+- Date: 2026-12-03 | Impact: low | Horizon: short | Confidence: 1
+- Sources: <https://news.google.com/rss/articles/CBMisAFBVV95cUxPOWpUR0NGdjZXM1ZvR0djR05VRzVtNXNzS1FjZ3VJVTVDVHRfZ2NfTkxlaWY0YURJQXJPbS1pZEpvNExpRnV5MHVkUzEyeVBKVmFGSml1TDBqdk8zbkdsb1JJRUJJTy1EWXBNLVBMUGptVkM3SURldm94V1piNi1kbDVYNFhYQncxeFZWd2UxQ2M5NVhrUF9XejdQLURST1hXU2tKSXRBakxoQXd2RUQySQ?oc=5>
+
+### When his stock units vested, Jacobs Solutions (J) CFO Nathamuni had 402 shares withheld for taxes.
+- Summary: CFO Nathamuni’s vested units resulted in 402 shares withheld for taxes.
+- Date: 2026-12-03 | Impact: low | Horizon: short | Confidence: 1
+- Sources: <https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTZWa1BIdWhLcW8tbEdDcFBoLXRnWTc1VnhhY1pjM3ozMWY0ZlMxYmFrT3ViQ1ZVTHBJMjVBOXNJbktydjFrZURQLXpnUUVWLXZXTUFQcjZob2hxU0dpU1VUeFc4bjh5cXN3TExDcERGNGQwbVctTUQxaGNvVS1yU2hnYWgxc3loQWM1cFl1WjdhNVlhZVpGVXRmNGVacndjb21SQVlXaWMzOU8yc0JjaQ?oc=5>
+
+### Jacobs Solutions (NYSE:J) Stock Rating Raised to Buy at Wall Street Zen
+- Summary: Wall Street Zen upgrades Jacobs Solutions to Buy, boosting investor confidence.
+- Date: 2026-12-05 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMiywFBVV95cUxNZFpJWjA4a0M5ZVYzUzVxUjF3bXpLVXR3eGxFaG41ZmQ3T1hRNHNKTkRBdzVYU01qYzI5M3RhdUJENHc1d0hPNjVhNV9teXNrWERaY2h5dVhHUWpQUFNkRGRhSXA0bDltNzVQcE15bE1BQlZlTnV5TlRZOXJDdlMwLUlpdklYR3FkY1lZYzBMVkIwUXZqT3pVcUU0VkRzUWE2Qzdwd21YX2ZZRzF0OXp4bGoybVFOazhvMm1OUWpJem5nMjJOTUMwTzlKVQ?oc=5>
+
+### Jacobs Solutions (NYSE:J) Stock Unloaded by Rep. William R. Keating
+- Summary: Rep. Keating unloads J shares.
+- Date: 2026-12-03 | Impact: low | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMixAFBVV95cUxPNEtVTkhSWDRiYmRvNXZvb2QtWndnQWxSeW5oNEgzUUFDNXR2QXBoMnlGLTdMWmlFT0tqR3RjZ0VQaExLa09PSVZ2c2JZLVVDWldCUDB4amNJSmowWkZkMWR1dnNXTFl3bHNvdUVQVHZzcHZNRUU4Sld4eTYzSmhkWkFxUGRBMjFkU0tfRDU4dGdWZnNiMkZGbllhdThJVDdReVdJVmJkYV9Xc2dFclg1bmVrclNZNExuemdJZ254UWNWRUlV?oc=5>
+
+## RISKS
+
+### Jacobs Solutions CFO Venkatesh Nathamuni Withholds 402 Shares for RSU Tax Obligations
+- Summary: CFO withholds 402 shares to cover RSU tax obligations, indicating internal tax management actions.
+- Date: 2026-12-03 | Impact: low | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkVneF9zbkxZQ3RsZWlVTjc1RFdXZVhKclc2b25yWDFzOHlVeEloWlFLcWVFLXpscmFXSnZqcmRFclcwRWhLa2Nfb1ZSb0tHYUd0SVIzYlUzd0hYSlRraWtKY2YzaGVzaTFqcFZEWEtvaUNnUG9DVzJyMkNUeUdHT1pQTF9Hc3BYV3AxbktpbEhxUHRSbmxHd0ZNRVh4aTBhV2FJdVlhMGQ5S3U1N2x3VG5vcC0tdWUtS3gybVJ1b1FzMHgteFA2TUVad0Y?oc=5>
+
+## PEER COMPARABLES
+
+| ticker | P/E | P/B | EV/EBITDA | Revenue growth (%) | Market cap (listing currency) | 1Y return (%) |
+|---|---:|---:|---:|---:|---:|---:|
+| **J** | **44.39** | **5.19** | **13.61** | **49.40** | **17,322,870,784.00 USD** | **11.44** |
+| ACM | 28.82 | 4.59 | 13.40 | -7.10 | 10,543,102,976.00 USD | -16.04 |
+| FLR | N/A | 2.42 | 10.77 | 10.50 | 6,168,226,304.00 USD | 10.90 |
+| KBR | 10.94 | 2.69 | 10.20 | 5.00 | 4,748,003,328.00 USD | -12.13 |
+
+Peers fetched as_of: 2026-12-10; J reuses existing data (market data as_of: 2026-12-10); fundamentals are yfinance info snapshots. 1Y return uses adjusted daily closes relative to the nearest trading day on or before one year earlier; missing values are not interpolated.
+
+## EARNINGS CALENDAR
+
+- Last reported earnings: 2026-11-23
+- Next expected earnings: 2027-02-02 (yfinance; expected dates may change)
+
+## MACRO (FRED)
+
+Fetched as_of: 2026-12-10
+
+| Metric | series_id | Latest value | Observation date |
+|---|---|---:|---|
+| Unemployment rate (%) | UNRATE | 4.00 | 2026-11-01 |
+| Consumer Price Index (1982–1984=100) | CPIAUCSL | 337.20 | 2026-11-01 |
+| Federal funds rate (%) | FEDFUNDS | 3.88 | 2026-11-01 |
+| ISM Manufacturing PMI | NAPM | N/A | N/A |
+
+## LATEST FILING (EDGAR)
+
+- Form: 10-K
+- Filing date: 2026-11-23
+- Revenue (latest available single quarter): 4,142,644,000.00 USD; period 2018-06-30/2018-09-28; fiscal year/reporting period 2018/FY
+- Net income (latest available single quarter): 136,553,000.00 USD; period 2026-03-28/2026-06-26; fiscal year/reporting period 2026/Q3
+- SEC link: https://www.sec.gov/Archives/edgar/data/52988/000162828026075495/jec-20261002.htm
+
+SEC requests use the configured organization and contact identity; unavailable source data is shown as N/A. Financial values use directly reported periods of approximately three months, without deriving quarters from cumulative values; fiscal year/period labels come from original facts and may refer to later comparative statements.
+
+API documentation: [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), [FRED observations](https://fred.stlouisfed.org/docs/api/fred/series_observations.html).
+
+## SOURCES
+
+- https://news.google.com/rss/articles/CBMisAFBVV95cUxQV1Z3MnRVcFEyVUxLeHREQUNxU2RaMlhLN0hwRHJjRUVYLTFCa1hZVVNXaDN1VGlaNHlZbGxLMTAzN0RidnNXNW9laEN0NlYyU0RNM215WUI4QnBKb3hKeEw1VHZPNklSZTVXbVVCOG8zVGJneHZKWjYzcjRuOVEzN2xDZFh3ZnJucTlILWdwWHdxdllRUjhSTE9RU2UxQUVJa3lhaHJ2NzVPTHVYS01nNA?oc=5
+- https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbjZqMDhqUHJTZ2tHam05XzItT1JteHBkN21JVU51RTg3cHlSWVB5TnAwTkowcnJ6akVHYVdsYmdDeENoOUxWQVhKNF91RmU1WnJrMlhkblRJMWJaVURvZ3hRdThybGJPczVRYWtTRGFLXzdPTzNXemNXOHNvVGRKcHBINzBzLWduaHFOWEFXLTV3bWdFbTR3Q2pNU1EyVUI2cXlHRVFJOWVLelZrVVBQdHBzdnFqamEw?oc=5
+- https://news.google.com/rss/articles/CBMipwFBVV95cUxQNktZbUVkOXhYU3N0Q2tKdXIxWU5BR3NvRjZCM3dUTVBFakhUQkhWMlVxT1d6T3RZdkE3SGF6OVZkXzBIajRpNEUxamQ5THowMldxYnVJaXQ2OVYxczlDQ3VLM09nNVl2bl9US0RMRGFkbjNOSllnZTM1NVkxYTc3dXMxZUJqdjZhSVpoQy1HN3JMQlotU25vVVF3RXdlWDhlNkxyUlEtNA?oc=5
+- https://news.google.com/rss/articles/CBMivgFBVV95cUxQTVJFWHppLTI1ZFNlNlRXaXRncXkzcEgyQllxUTMzN01Vc2ZzYXZQRk5sNjI3R1A2WWM2SkNJY1BfbVFVeThYUXVad3FMMGh6dEIyMU1vanNaa2tVZXV6TUxoNDlpSEZGY2pvcnJxRFgxTGVBSFNqSkNhaEdoMFV2VW44NFdaQzlLNUNuQXlEcDBncWN1TjlQdXNYQVU4eGhEMmlYWkRhbE1JNUdMQ0xfSnNsMDQxOFNlM2RfMzZ3?oc=5
+- https://news.google.com/rss/articles/CBMisAFBVV95cUxPbm51MG5LT2x5dVNmN3JzekFabjFUNVA0Sndxd3h3UTBqSGVwTzhhbjV2b0JudmgteWxPR2NiSTdMeXN4a2FjUVJwUVZ5M0FTbW53c0pNZnV1eTNZSDh1RWM4alJIVVF5QlZoZVlHd0pub0NEZ0tPTXA4MW11QVpWd3V3Y1dHQm94d29kdlloYXl0TE4xT3hrZGNjS1RIWGhIVDZTZUJXbkhLUXRYYXkzTw?oc=5
+- https://news.google.com/rss/articles/CBMixwFBVV95cUxNRXZYRHgzTEpab0I4NHlmR1FpZjJwU08xMFFpaEVTaVRkUF80eGtxR0hfeUE4R3lRU0RLQWpkS1AxbVVfVHl3N0MzMnRqNlBFRWQ5aUxCaFkzMWhzc194RVhUXzFtV0MyVEs4TlNwWWZXTmU5bW5sTW5iQVVMRTRla1FwSmozaGJweWV0ZFdQTTdVaWlBTzZCRDZ0WHhsanB2Q004NE8xdkJubzlPSXExVmE1M0phb1RJLXFUUlhqcVgxOWpleWJR?oc=5
+- https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkRhYXdqYjhtWldId3JLQU94ZEV3V2lJLUZjN19mck9hSHRVbU1rS1loUExWalpEUXhCZUc0Nm44S3kwQnk5RVBqQ2V3SFZYUk1HSVRRaHBwVnVNTnRSZkJjcWJWM2dVTWVWLWQzdkVVNVFJX1NfVXl2eUI2UWVQUjVvaFVZckxFX25OYUdiclZlVTQ5WV9KT3ZRYWZkMzFiOUhxVk9JTVFSRkg1VmtRVA?oc=5
+- https://news.google.com/rss/articles/CBMisAFBVV95cUxPOWpUR0NGdjZXM1ZvR0djR05VRzVtNXNzS1FjZ3VJVTVDVHRfZ2NfTkxlaWY0YURJQXJPbS1pZEpvNExpRnV5MHVkUzEyeVBKVmFGSml1TDBqdk8zbkdsb1JJRUJJTy1EWXBNLVBMUGptVkM3SURldm94V1piNi1kbDVYNFhYQncxeFZWd2UxQ2M5NVhrUF9XejdQLURST1hXU2tKSXRBakxoQXd2RUQySQ?oc=5
+- https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTZWa1BIdWhLcW8tbEdDcFBoLXRnWTc1VnhhY1pjM3ozMWY0ZlMxYmFrT3ViQ1ZVTHBJMjVBOXNJbktydjFrZURQLXpnUUVWLXZXTUFQcjZob2hxU0dpU1VUeFc4bjh5cXN3TExDcERGNGQwbVctTUQxaGNvVS1yU2hnYWgxc3loQWM1cFl1WjdhNVlhZVpGVXRmNGVacndjb21SQVlXaWMzOU8yc0JjaQ?oc=5
+- https://news.google.com/rss/articles/CBMiywFBVV95cUxNZFpJWjA4a0M5ZVYzUzVxUjF3bXpLVXR3eGxFaG41ZmQ3T1hRNHNKTkRBdzVYU01qYzI5M3RhdUJENHc1d0hPNjVhNV9teXNrWERaY2h5dVhHUWpQUFNkRGRhSXA0bDltNzVQcE15bE1BQlZlTnV5TlRZOXJDdlMwLUlpdklYR3FkY1lZYzBMVkIwUXZqT3pVcUU0VkRzUWE2Qzdwd21YX2ZZRzF0OXp4bGoybVFOazhvMm1OUWpJem5nMjJOTUMwTzlKVQ?oc=5
+- https://news.google.com/rss/articles/CBMixAFBVV95cUxPNEtVTkhSWDRiYmRvNXZvb2QtWndnQWxSeW5oNEgzUUFDNXR2QXBoMnlGLTdMWmlFT0tqR3RjZ0VQaExLa09PSVZ2c2JZLVVDWldCUDB4amNJSmowWkZkMWR1dnNXTFl3bHNvdUVQVHZzcHZNRUU4Sld4eTYzSmhkWkFxUGRBMjFkU0tfRDU4dGdWZnNiMkZGbllhdThJVDdReVdJVmJkYV9Xc2dFclg1bmVrclNZNExuemdJZ254UWNWRUlV?oc=5
+- https://news.google.com/rss/articles/CBMizAFBVV95cUxPZkVneF9zbkxZQ3RsZWlVTjc1RFdXZVhKclc2b25yWDFzOHlVeEloWlFLcWVFLXpscmFXSnZqcmRFclcwRWhLa2Nfb1ZSb0tHYUd0SVIzYlUzd0hYSlRraWtKY2YzaGVzaTFqcFZEWEtvaUNnUG9DVzJyMkNUeUdHT1pQTF9Hc3BYV3AxbktpbEhxUHRSbmxHd0ZNRVh4aTBhV2FJdVlhMGQ5S3U1N2x3VG5vcC0tdWUtS3gybVJ1b1FzMHgteFA2TUVad0Y?oc=5
+
+## Research notes and limitations
+
+- Daily multi-source research; AI items require human spot checks; RSS coverage is not guaranteed.
+- News classifications use source headlines, with rule-based extraction and the configured AI provider when its daily budget is available.
+- Missing market data or fundamentals are marked N/A; no numbers are fabricated. This report is not investment advice.
