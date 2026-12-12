@@ -70245,6 +70245,33 @@
         "edgar": "66aed35731040ffb3231245a8c67cc63e002f9ec9f15fd0d3632d1831b0014d9",
         "fred": "6a597f015fdcef0fd91204d205d8df8f94caccae2aab1228034ddbef2bcca87f"
       }
+    },
+    {
+      "report_id": "20261212T133627Z-f4c1c8fd/NVAX",
+      "ticker": "NVAX",
+      "generated_at": "2026-12-12T13:53:30.007386+00:00",
+      "as_of": "2026-12-11",
+      "quality": "ready",
+      "market_as_of": "2026-12-11",
+      "news_as_of": "2026-12-11",
+      "sha256": {
+        "md": "7c211838ee583b64847e0c61b5831a74bc6271912f5edb62ec07e624c5bcaa14",
+        "json": "8284620bc31563d9bf169ed864311185d481ff3dcaaa403445a2ca45caa7bedf",
+        "pdf": "92a91ed3471faa65a1c42fbe11ad5576ae9bb17e56409999b92d3c45bf796216"
+      },
+      "md": "archive/20261212T133627Z-f4c1c8fd/NVAX/NVAX-intelligence-20261211.md",
+      "json": "archive/20261212T133627Z-f4c1c8fd/NVAX/NVAX-intelligence-20261211.json",
+      "pdf": "archive/20261212T133627Z-f4c1c8fd/NVAX/NVAX-intelligence-20261211.pdf",
+      "source_sha256": {
+        "quant": "e3d5f3eff305912da1946dcb3f80f7107afc2c2cef92fea2df0b4511fa9bcebe",
+        "info": "bc0ecf3e6219b16b81adb40c56973f1c3355d4b62247477a167a7d5a73104bd7",
+        "ai-intel": "89691932d7d36a51d0f49910b81259c1e24be48a2700a9d0ab61b26a533d8ec8",
+        "rss-items": "c8846e8a10f865b423b28669fc883a941dd45e39e71fbd3064df244432a8bebb",
+        "comparables": "6332519ecf36bc0cd466b813675d3114ab1984b9201a5601d9583595835eb8a3",
+        "earnings": "2929b5dd0644559e315cbe26a0d5cc5f456394141cdd037977f84c9f0112a253",
+        "edgar": "cdb7f49e2004af0713f02f0162c1cb6fde59c0412fb2dae3ce0ed9a2b5d9e619",
+        "fred": "6a597f015fdcef0fd91204d205d8df8f94caccae2aab1228034ddbef2bcca87f"
+      }
     }
   ],
   "refresh_plan": {
@@ -70467,7 +70494,8 @@
       "MSFT",
       "MU",
       "NFLX",
-      "NTR.TO"
+      "NTR.TO",
+      "NVAX"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48980539307",
@@ -70944,6 +70972,15 @@
         "edgar": 2.673,
         "regenerate_report": 0.165,
         "report_pdf": 0.616
+      },
+      "NVAX": {
+        "quant": 1.471,
+        "ai_extract": 2.88,
+        "comparables": 2.221,
+        "earnings": 1.371,
+        "edgar": 2.221,
+        "regenerate_report": 0.165,
+        "report_pdf": 0.716
       }
     },
     "current_ticker": "NVAX",
@@ -70993,7 +71030,8 @@
       "MSFT": 15,
       "MU": 14,
       "NFLX": 22,
-      "NTR.TO": 4
+      "NTR.TO": 4,
+      "NVAX": 5
     }
   },
   "last_complete_refresh": "2026-12-11T13:34:47.264368+00:00",
