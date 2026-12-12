@@ -69597,6 +69597,33 @@
         "edgar": "d8ab10f077d207a698f5ecede5d36f0629ab079656152bd647ee9399ae453e99",
         "fred": "6a597f015fdcef0fd91204d205d8df8f94caccae2aab1228034ddbef2bcca87f"
       }
+    },
+    {
+      "report_id": "20261212T133627Z-f4c1c8fd/BRK-B",
+      "ticker": "BRK-B",
+      "generated_at": "2026-12-12T13:44:09.591138+00:00",
+      "as_of": "2026-12-11",
+      "quality": "ready",
+      "market_as_of": "2026-12-11",
+      "news_as_of": "2026-12-11",
+      "sha256": {
+        "md": "6959779b52557fdd6d17c5ac6fa0552e0ec410079529658bf8667ef1629bac6e",
+        "json": "b7e4b53927cfae1ba0aa12080995e1e5465e2d33a34f9e79e49ddaca1229af1e",
+        "pdf": "efe04139080e978107d332f3f1c4a9330b9e2bdcd71c231f820d9349c2e5a83d"
+      },
+      "md": "archive/20261212T133627Z-f4c1c8fd/BRK-B/BRK-B-intelligence-20261211.md",
+      "json": "archive/20261212T133627Z-f4c1c8fd/BRK-B/BRK-B-intelligence-20261211.json",
+      "pdf": "archive/20261212T133627Z-f4c1c8fd/BRK-B/BRK-B-intelligence-20261211.pdf",
+      "source_sha256": {
+        "quant": "431d61bc31e78c39af3275a06015e95eb4d50954e8275223b4ec0394fc0004f6",
+        "info": "d8c4dd6a81d3a2166256ef4cda9f8a73fa4eef17fcf28430165345997db9c137",
+        "ai-intel": "239ede599f09df261b4713b5c13465baa282848c14fce04224c6a1b0cd7c17d4",
+        "rss-items": "de03b894c288c011ec92979ade4cd51b2e87db428e343007470aca972d637447",
+        "comparables": "3869936987c9ef1abfce31d85f1517026024cb5cf14a79533ed28b24275a4fc8",
+        "earnings": "375c7b4783737e64d676489fc564c2beea57c4dbb5c29089c1d14354275ab9b3",
+        "edgar": "28696725205966a0710cca1fd5ff6d4e71bd2ac969ee83f157c38c4356eadbfb",
+        "fred": "6a597f015fdcef0fd91204d205d8df8f94caccae2aab1228034ddbef2bcca87f"
+      }
     }
   ],
   "refresh_plan": {
@@ -69795,7 +69822,8 @@
       "AMZN",
       "ASML",
       "ATD.TO",
-      "BMO.TO"
+      "BMO.TO",
+      "BRK-B"
     ],
     "reused_tickers": [],
     "workflow_run_id": "48980539307",
@@ -70056,6 +70084,15 @@
         "edgar": 2.823,
         "regenerate_report": 0.165,
         "report_pdf": 0.667
+      },
+      "BRK-B": {
+        "quant": 1.319,
+        "ai_extract": 7.844,
+        "comparables": 2.171,
+        "earnings": 1.47,
+        "edgar": 2.221,
+        "regenerate_report": 0.165,
+        "report_pdf": 0.667
       }
     },
     "current_ticker": "BRK-B",
@@ -70081,7 +70118,8 @@
       "AMZN": 17,
       "ASML": 16,
       "ATD.TO": 4,
-      "BMO.TO": 3
+      "BMO.TO": 3,
+      "BRK-B": 18
     }
   },
   "last_complete_refresh": "2026-12-11T13:34:47.264368+00:00",
