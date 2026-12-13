@@ -70380,6 +70380,33 @@
         "edgar": "83a60fbd7fc7cbb0ebec5389d20330b894de84b4ec4fb7e1f098408af8b08518",
         "fred": "d16105c4fe1b5b520d04e19e3c36b5b4611fa82cbc72676edf2bd0e1a14c3369"
       }
+    },
+    {
+      "report_id": "20261213T113407Z-96ab3a02/PEP",
+      "ticker": "PEP",
+      "generated_at": "2026-12-13T11:34:31.527362+00:00",
+      "as_of": "2026-12-12",
+      "quality": "ready",
+      "market_as_of": "2026-12-11",
+      "news_as_of": "2026-12-12",
+      "sha256": {
+        "md": "8149d49e30e4a9065f55c92015a0a8d33765f18869397ab06f218b7c08cb31a2",
+        "json": "098b5aa9c38020c5165817dccc817848cdc78030f01d97f6e0ca9e6158a7d757",
+        "pdf": "70854afc5d770554aa17f5a6497661313c1431db16fe1f82071f1821af167042"
+      },
+      "md": "archive/20261213T113407Z-96ab3a02/PEP/PEP-intelligence-20261212.md",
+      "json": "archive/20261213T113407Z-96ab3a02/PEP/PEP-intelligence-20261212.json",
+      "pdf": "archive/20261213T113407Z-96ab3a02/PEP/PEP-intelligence-20261212.pdf",
+      "source_sha256": {
+        "quant": "03b39ba0072ea5b70db9193e19a10ae2e9bcf60f3b7580ffcf231ce11290b683",
+        "info": "cac1d3d9cc17afa2657e8ad9b9a998594a690f2cb45d7b173cf6afe67ae537c2",
+        "ai-intel": "9fecae53ba2e685ad5292b3bc773c0f9e81b51afbd2ff37bd72c03fc7adae489",
+        "rss-items": "3f5ca2e0d22c2ba379b50022d7bff3ebdb54c97a946184888fd3d70d784b16c5",
+        "comparables": "d1948f89c53b40972dc5b9542f6d58e2bec64ef17045b2d6365a82d509a9f8a5",
+        "earnings": "8325394668fce6a23acd836bfdae826011a0f1db88a4d4df30a25d7cbe805536",
+        "edgar": "1687851d304b8a245f28adbb786d61707fd9a075930d8139f582a8b240886087",
+        "fred": "d16105c4fe1b5b520d04e19e3c36b5b4611fa82cbc72676edf2bd0e1a14c3369"
+      }
     }
   ],
   "refresh_plan": {
@@ -70557,7 +70584,8 @@
       "XYL"
     ],
     "successful_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "PEP"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49104386394",
@@ -70628,10 +70656,22 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.465
+      },
+      "PEP": {
+        "quant": 0.765,
+        "ai_extract": 3.07,
+        "comparables": 1.217,
+        "earnings": 0.866,
+        "edgar": 2.018,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
       }
     },
     "current_ticker": "PEP",
-    "last_progress_at": "2026-12-13T11:34:20.748301+00:00"
+    "last_progress_at": "2026-12-13T11:34:20.748301+00:00",
+    "news_cache_candidates": {
+      "PEP": 18
+    }
   },
   "last_complete_refresh": "2026-12-12T13:36:27.911357+00:00",
   "last_complete_business_date": "2026-12-11"
