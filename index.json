@@ -70542,6 +70542,33 @@
         "edgar": "28696725205966a0710cca1fd5ff6d4e71bd2ac969ee83f157c38c4356eadbfb",
         "fred": "d16105c4fe1b5b520d04e19e3c36b5b4611fa82cbc72676edf2bd0e1a14c3369"
       }
+    },
+    {
+      "report_id": "20261213T113407Z-96ab3a02/CAT",
+      "ticker": "CAT",
+      "generated_at": "2026-12-13T11:36:41.818201+00:00",
+      "as_of": "2026-12-12",
+      "quality": "ready",
+      "market_as_of": "2026-12-11",
+      "news_as_of": "2026-12-12",
+      "sha256": {
+        "md": "d8becd5d8b30e5784a04c6282892d04d7c08f4074e791d16f65ac0d73244561f",
+        "json": "c43ecc4b3d29434e890d065c5fb11a9fd465744e0412030b58da5fcd74cd7aaf",
+        "pdf": "c1f10ec4ede21c0d6f65f655b54d623230796627cf1d517aab0405f7dd11df6c"
+      },
+      "md": "archive/20261213T113407Z-96ab3a02/CAT/CAT-intelligence-20261212.md",
+      "json": "archive/20261213T113407Z-96ab3a02/CAT/CAT-intelligence-20261212.json",
+      "pdf": "archive/20261213T113407Z-96ab3a02/CAT/CAT-intelligence-20261212.pdf",
+      "source_sha256": {
+        "quant": "765056f713f1f3f36b0f306392d66e83e5f3ea640056d6465099439c8a79fdd4",
+        "info": "7282e6e4cf81f2c32c1f9854c4ebd0855b3fa05a73e80f6155ac2469e7b20df2",
+        "ai-intel": "9921095526a8f611ae5792b4c6d788a1ca0c9e8de19181801e78594d671a0ceb",
+        "rss-items": "24e58f4a35b35e5d67268944ed1aa95c53968a02c64eb7895d397b7a8032e371",
+        "comparables": "b59e19ed38a7384567f75246fd68895246fe9b441eb5ee7a7cc7afdbac6e114d",
+        "earnings": "a54aecbce48a10c1c0c51dc3a3d62383d97f5588cb94a6764668adbedca16b25",
+        "edgar": "22c0be1fa71f64bd216d99364d28dfa704ffccbe9a3a9244d72075ac80465062",
+        "fred": "d16105c4fe1b5b520d04e19e3c36b5b4611fa82cbc72676edf2bd0e1a14c3369"
+      }
     }
   ],
   "refresh_plan": {
@@ -70725,7 +70752,8 @@
       "ASML",
       "ATD.TO",
       "BMO.TO",
-      "BRK-B"
+      "BRK-B",
+      "CAT"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49104386394",
@@ -70850,6 +70878,15 @@
         "edgar": 2.118,
         "regenerate_report": 0.114,
         "report_pdf": 0.465
+      },
+      "CAT": {
+        "quant": 0.815,
+        "ai_extract": 0.465,
+        "comparables": 1.217,
+        "earnings": 0.916,
+        "edgar": 1.868,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
       }
     },
     "current_ticker": "CAT",
@@ -70860,7 +70897,8 @@
       "ASML": 19,
       "ATD.TO": 5,
       "BMO.TO": 1,
-      "BRK-B": 18
+      "BRK-B": 18,
+      "CAT": 12
     }
   },
   "last_complete_refresh": "2026-12-12T13:36:27.911357+00:00",
