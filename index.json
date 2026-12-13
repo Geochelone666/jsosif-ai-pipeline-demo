@@ -70488,6 +70488,33 @@
         "edgar": "4b862c74e0a8c8a2d3bb8372a327da1726e0e1e6d23d18f25b594ad5f28d6342",
         "fred": "d16105c4fe1b5b520d04e19e3c36b5b4611fa82cbc72676edf2bd0e1a14c3369"
       }
+    },
+    {
+      "report_id": "20261213T113407Z-96ab3a02/BMO.TO",
+      "ticker": "BMO.TO",
+      "generated_at": "2026-12-13T11:35:54.748491+00:00",
+      "as_of": "2026-12-12",
+      "quality": "ready",
+      "market_as_of": "2026-12-11",
+      "news_as_of": "2026-12-12",
+      "sha256": {
+        "md": "8a88bf7cf9037f7e8338334afafd2b133b62001c8ffd3081feca162063bbaf9e",
+        "json": "3a5359f0404f573d9b69a976c16b0627cabc59ecaee105b1ce5e0ce5389e31b1",
+        "pdf": "f58a229f25fc84ca866dde568d72efe57d89a35747453466eb0ef3c1cc0bebcd"
+      },
+      "md": "archive/20261213T113407Z-96ab3a02/BMO.TO/BMO.TO-intelligence-20261212.md",
+      "json": "archive/20261213T113407Z-96ab3a02/BMO.TO/BMO.TO-intelligence-20261212.json",
+      "pdf": "archive/20261213T113407Z-96ab3a02/BMO.TO/BMO.TO-intelligence-20261212.pdf",
+      "source_sha256": {
+        "quant": "757e81fa86200b826b1eaa945e22ced9ab3080fb9d8158b61eb6dacf1f35cf02",
+        "info": "08482ca8a075fd8cf4f143b23169c1baf959e579e5ce1d366a3e964a96d4a3d6",
+        "ai-intel": "945f00f599a42180efeb4ec1d69abc090ccae13fb0e99784bfccc82b43a11772",
+        "rss-items": "ef2b54cb56fd96cc385652d8f0a8903a31cec50a12bee3a39908685abaa42411",
+        "comparables": "caa1a9e00aa0028aeb484272113d8560dca5f116928eaad6588268ac0accf962",
+        "earnings": "0f1eb911db8c5be04289e42e8e15f06ca39aebce0f17356e39b1d2d3a687cfaa",
+        "edgar": "d8ab10f077d207a698f5ecede5d36f0629ab079656152bd647ee9399ae453e99",
+        "fred": "d16105c4fe1b5b520d04e19e3c36b5b4611fa82cbc72676edf2bd0e1a14c3369"
+      }
     }
   ],
   "refresh_plan": {
@@ -70669,7 +70696,8 @@
       "PEP",
       "AMZN",
       "ASML",
-      "ATD.TO"
+      "ATD.TO",
+      "BMO.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49104386394",
@@ -70776,6 +70804,15 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
+      },
+      "BMO.TO": {
+        "quant": 0.766,
+        "ai_extract": 2.068,
+        "comparables": 1.367,
+        "earnings": 0.866,
+        "edgar": 2.619,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
       }
     },
     "current_ticker": "BMO.TO",
@@ -70784,7 +70821,8 @@
       "PEP": 18,
       "AMZN": 17,
       "ASML": 19,
-      "ATD.TO": 5
+      "ATD.TO": 5,
+      "BMO.TO": 1
     }
   },
   "last_complete_refresh": "2026-12-12T13:36:27.911357+00:00",
