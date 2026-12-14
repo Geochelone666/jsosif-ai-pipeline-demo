@@ -72864,6 +72864,33 @@
         "edgar": "2819caba45ca7c4147706027e14cb6910abe3d1ac3bfc927c5a9c18dc47491d6",
         "fred": "e136f60888511ad7f6dafc1be9657203fae9e873fe5b72c72ba882a8cb1e3f6a"
       }
+    },
+    {
+      "report_id": "20261214T122013Z-e17bea85/CSCO",
+      "ticker": "CSCO",
+      "generated_at": "2026-12-14T12:37:57.509528+00:00",
+      "as_of": "2026-12-13",
+      "quality": "ready",
+      "market_as_of": "2026-12-11",
+      "news_as_of": "2026-12-13",
+      "sha256": {
+        "md": "64c86315dc615d30991206582a530949ea389beb1f5001f6db3684612496dc00",
+        "json": "ada405cd37041bb52a513e01876b1c17b6990f39c232623cfdb9154e15f95d1f",
+        "pdf": "5b51197bb81053d33207459c117b74b6a761573daa95769e6112b2740d9ef363"
+      },
+      "md": "archive/20261214T122013Z-e17bea85/CSCO/CSCO-intelligence-20261213.md",
+      "json": "archive/20261214T122013Z-e17bea85/CSCO/CSCO-intelligence-20261213.json",
+      "pdf": "archive/20261214T122013Z-e17bea85/CSCO/CSCO-intelligence-20261213.pdf",
+      "source_sha256": {
+        "quant": "5a6efff762ec451c15d76b35164a6961926903fc15d1a606a0c0c92a7e63839a",
+        "info": "098ba5576d2d15fa715e38be3b60f2f5a641f13d8e99b5b8d24404cdd866dd97",
+        "ai-intel": "f429b43b84f7a09b34e4bde264ef57355daa969f03f1211969893b9215212f35",
+        "rss-items": "af74cf82060ad1ec569224d6d45e7ec9c6faa656ad18223e819bb061f9b4a158",
+        "comparables": "b88db5b8386a6bfec489cd46fc0ece0c7cfdda57105a352c77ac7557e83402ff",
+        "earnings": "46ef9a82f30b96f899c31bb5d7d46afea8992ad9ccc480a4744121e7dc09051a",
+        "edgar": "52d29225829bef74758f4842322f82b33a9a786a0bf944ae80148c83355797a3",
+        "fred": "e136f60888511ad7f6dafc1be9657203fae9e873fe5b72c72ba882a8cb1e3f6a"
+      }
     }
   ],
   "refresh_plan": {
@@ -73083,7 +73110,8 @@
       "CAT",
       "CNQ.TO",
       "COST",
-      "CP.TO"
+      "CP.TO",
+      "CSCO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49284612894",
@@ -73532,6 +73560,15 @@
         "edgar": 3.171,
         "regenerate_report": 0.114,
         "report_pdf": 0.617
+      },
+      "CSCO": {
+        "quant": 0.917,
+        "ai_extract": 2.72,
+        "comparables": 1.267,
+        "earnings": 1.118,
+        "edgar": 2.119,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.666
       }
     },
     "current_ticker": "CSCO",
@@ -73578,7 +73615,8 @@
       "CAT": 10,
       "CNQ.TO": 8,
       "COST": 17,
-      "CP.TO": 18
+      "CP.TO": 18,
+      "CSCO": 20
     }
   },
   "last_complete_refresh": "2026-12-13T11:34:07.204756+00:00",
