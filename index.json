@@ -71892,6 +71892,33 @@
         "edgar": "69c52771b3db3ac2a77b85a74d975f1ae55850988b49f5a6acfa19af4a65f35a",
         "fred": "e136f60888511ad7f6dafc1be9657203fae9e873fe5b72c72ba882a8cb1e3f6a"
       }
+    },
+    {
+      "report_id": "20261214T122013Z-e17bea85/MCO",
+      "ticker": "MCO",
+      "generated_at": "2026-12-14T12:22:39.260606+00:00",
+      "as_of": "2026-12-13",
+      "quality": "ready",
+      "market_as_of": "2026-12-11",
+      "news_as_of": "2026-12-13",
+      "sha256": {
+        "md": "fe1bedeaf358d46525ab12362c60696ef1e16c89895a1f8b9b1c344a3f428ec4",
+        "json": "057e73a9ec93d0dd967ba6445c3855a158cea0e1a0582e67da7d9272e01c1ea7",
+        "pdf": "74ee0d63061d91be8096836e8f73b1e22f1813715bf702874f4a0850f59fb5c0"
+      },
+      "md": "archive/20261214T122013Z-e17bea85/MCO/MCO-intelligence-20261213.md",
+      "json": "archive/20261214T122013Z-e17bea85/MCO/MCO-intelligence-20261213.json",
+      "pdf": "archive/20261214T122013Z-e17bea85/MCO/MCO-intelligence-20261213.pdf",
+      "source_sha256": {
+        "quant": "d2c3b48d8b6cd84c8622c6541ce1a2297691eeaa6e5685620616dfa13c8ed8ae",
+        "info": "897a3a2939edad4a22a916959cc106b5dea5e2f813a04f4505431bb71714461d",
+        "ai-intel": "f0d4e1e3aedebb5cdd4b5aa7299536a7ec52f995ed3de19c2c70a4cbfb642cfc",
+        "rss-items": "f2abcf8613955a43f8737b1140f7115e263b4f3047c1dc667448a223fe2a372d",
+        "comparables": "0d8223784cba03b4e0a1906a6ae5fae5c05bff1148859a8cb3475606e02b7a6c",
+        "earnings": "40993ab769ed05a412f075064651a3e5ec2bce83ab4f42f96f82da5f75d95e47",
+        "edgar": "76057c8b8f72a745fc1194dbb80bb705c0610eddb11c5321d03b066cc967e720",
+        "fred": "e136f60888511ad7f6dafc1be9657203fae9e873fe5b72c72ba882a8cb1e3f6a"
+      }
     }
   ],
   "refresh_plan": {
@@ -72075,7 +72102,8 @@
       "J",
       "JPM",
       "MC.PA",
-      "MCK"
+      "MCK",
+      "MCO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49284612894",
@@ -72200,6 +72228,15 @@
         "edgar": 2.269,
         "regenerate_report": 0.114,
         "report_pdf": 0.616
+      },
+      "MCO": {
+        "quant": 0.918,
+        "ai_extract": 5.582,
+        "comparables": 1.418,
+        "earnings": 1.067,
+        "edgar": 2.018,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.615
       }
     },
     "current_ticker": "MCO",
@@ -72210,7 +72247,8 @@
       "J": 6,
       "JPM": 16,
       "MC.PA": 3,
-      "MCK": 8
+      "MCK": 8,
+      "MCO": 2
     }
   },
   "last_complete_refresh": "2026-12-13T11:34:07.204756+00:00",
