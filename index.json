@@ -71784,6 +71784,33 @@
         "edgar": "d07a86b21e04a792b7e86f5ceb8024014c65bfb1e0d5a097eb427142ed4bed6e",
         "fred": "e136f60888511ad7f6dafc1be9657203fae9e873fe5b72c72ba882a8cb1e3f6a"
       }
+    },
+    {
+      "report_id": "20261214T122013Z-e17bea85/J",
+      "ticker": "J",
+      "generated_at": "2026-12-14T12:21:11.793976+00:00",
+      "as_of": "2026-12-13",
+      "quality": "ready",
+      "market_as_of": "2026-12-11",
+      "news_as_of": "2026-12-13",
+      "sha256": {
+        "md": "50722f1134c5edda13ef18a612a86c70408893f7241828698a906c1035fbcf00",
+        "json": "6523616acdb2dc973a421658c1569d578e20afb950f859f47c86b876970cb4a1",
+        "pdf": "ed0395657e86a208cca940b6b8cf23d59b5a8b5d81ee4c1099cde5a74349cd37"
+      },
+      "md": "archive/20261214T122013Z-e17bea85/J/J-intelligence-20261213.md",
+      "json": "archive/20261214T122013Z-e17bea85/J/J-intelligence-20261213.json",
+      "pdf": "archive/20261214T122013Z-e17bea85/J/J-intelligence-20261213.pdf",
+      "source_sha256": {
+        "quant": "2f3559d93f84f61ee103394a9676d0040f458fe37eb64e803969fab9ba7fc13c",
+        "info": "f65c72a66072b486759e0a9b27a3dff55e492e438a8feb4fb7a8ed2b4ab186f2",
+        "ai-intel": "eb18d8f03129329d87b1e0032374ddd43efcd2b6be8931a3397b81081889e760",
+        "rss-items": "963a77aa326b186cc2e0de60d04142c5a21d40b62cbf31d448e79e7956079740",
+        "comparables": "b33ad2f40349f8849b7877fd468efd5f148380a6763b72001d8b883dcfe5a1be",
+        "earnings": "a10c0aab7a82a0b100c8e37c8011757c6a215269b2d939bd9218d107cc7d745a",
+        "edgar": "11d9c92ae3aa22be88346212ba85a272b0292566c0c822e3c0e68d8d6750c983",
+        "fred": "e136f60888511ad7f6dafc1be9657203fae9e873fe5b72c72ba882a8cb1e3f6a"
+      }
     }
   ],
   "refresh_plan": {
@@ -71963,7 +71990,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "TMC",
-      "GOOGL"
+      "GOOGL",
+      "J"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49284612894",
@@ -72052,13 +72080,23 @@
         "edgar": 2.069,
         "regenerate_report": 0.114,
         "report_pdf": 0.615
+      },
+      "J": {
+        "quant": 0.966,
+        "ai_extract": 2.369,
+        "comparables": 1.367,
+        "earnings": 1.116,
+        "edgar": 2.219,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.565
       }
     },
     "current_ticker": "J",
     "last_progress_at": "2026-12-14T12:21:00.593556+00:00",
     "news_cache_candidates": {
       "TMC": 3,
-      "GOOGL": 8
+      "GOOGL": 8,
+      "J": 6
     }
   },
   "last_complete_refresh": "2026-12-13T11:34:07.204756+00:00",
