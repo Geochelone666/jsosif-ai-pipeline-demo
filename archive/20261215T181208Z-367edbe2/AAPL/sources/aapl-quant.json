@@ -1,0 +1,148 @@
+{
+  "ticker": "AAPL",
+  "errors": [],
+  "sources": [
+    "https://finance.yahoo.com/quote/AAPL/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/AAPL/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 332.6700134277344,
+    "Return 1D (%)": -1.76582919726197,
+    "Return 1W (%)": -4.8045494299458475,
+    "Return 1M (%)": -6.624182870769912,
+    "Return YTD (%)": 22.7944618795185,
+    "Return 1Y (%)": 19.961547354187914,
+    "Annualized volatility (%)": 25.25621941128599,
+    "Max drawdown (%)": -12.70621764185459,
+    "Sharpe (rf=0)": 0.9131511256449755,
+    "Beta vs SPY": 0.5842317320331085,
+    "MA50": 345.8039855957031,
+    "Close vs MA50 (%)": -3.7980973947837393,
+    "MA200": 308.8989209747314,
+    "Close vs MA200 (%)": 7.695427480935568,
+    "RSI (14, Wilder)": 36.29991906253502,
+    "MACD (12,26)": -1.4204714655169823,
+    "MACD signal (9)": 0.8360138192244961,
+    "MACD histogram": -2.2564852847414785,
+    "Downside deviation (rf=0, %)": 17.37645578346645,
+    "Sortino (rf=0)": 1.3272410365119616,
+    "Historical VaR 95% (1D, %)": 2.110089798868341,
+    "Historical ES 95% (1D, %)": 3.5516168160223764,
+    "Correlation vs SPY": 0.35702231841846616,
+    "Tracking error vs SPY (%)": 24.448869118339385,
+    "P/E (trailing)": 36.694878,
+    "P/B": 42.722675,
+    "EV/EBITDA": 28.412,
+    "Revenue growth (%)": 11.700000000000001,
+    "Forward P/E (estimate)": 31.166355,
+    "Gross margin (%)": 48.786,
+    "Operating margin (%)": 33.009997,
+    "Return on equity (%)": 142.25699999999998,
+    "Free cash flow yield (%)": 2.2064361311415177
+  },
+  "as_of": "2026-12-14",
+  "verification": {
+    "base_date": "2025-12-12",
+    "base_close": 277.3138732910156,
+    "end_close": 332.6700134277344,
+    "manual_1Y_pct": 19.96154735418791,
+    "passed": true
+  },
+  "fetched_at": "2026-12-15T18:16:57.733219+00:00",
+  "requested_as_of": "2026-12-14",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "AAPL",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1797358338.2855234
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "AAPL": 302,
+    "SPY": 302
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 302 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 302. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'AAPL'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-14'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
