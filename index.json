@@ -74376,6 +74376,33 @@
         "edgar": "e4901d988082a1f72d2c7259394b4d7d84ccf5337db0a3476e85104fd418b4de",
         "fred": "7c36038503dbee143eaeb289ce5b54ff7fb539452d306f08b50de5c691ea2309"
       }
+    },
+    {
+      "report_id": "20261215T181208Z-367edbe2/PEP",
+      "ticker": "PEP",
+      "generated_at": "2026-12-15T18:37:50.469946+00:00",
+      "as_of": "2026-12-14",
+      "quality": "degraded",
+      "market_as_of": "2026-12-14",
+      "news_as_of": "2026-12-14",
+      "sha256": {
+        "md": "389fe1636724dcac882621f6fcf2a9cf5ea5ba6316ab24266b0653103d1f2cdd",
+        "json": "3219b756be7cdea2e6672ba1b3930f247e4dfd7485c859d62f1b57290cf4228d",
+        "pdf": "f5d00b5444565faf0aba3a1a87946321ab9006a22917a8f8ac0d51c79d1b5f56"
+      },
+      "md": "archive/20261215T181208Z-367edbe2/PEP/PEP-intelligence-20261214.md",
+      "json": "archive/20261215T181208Z-367edbe2/PEP/PEP-intelligence-20261214.json",
+      "pdf": "archive/20261215T181208Z-367edbe2/PEP/PEP-intelligence-20261214.pdf",
+      "source_sha256": {
+        "quant": "6633071ae138d27a74e3392cd5ba68e6f5cea4b49cb6416846e635923fcae34b",
+        "info": "682e9996067216cae7978e87ff4c3a9a7f76bfc6e5d43c8b963642c84e77630f",
+        "ai-intel": "f86155896752b708f3eba12a21fd5813e3a030e39a11fe5988e1c5d18a255633",
+        "rss-items": "0c389737e12d56e1575cdb6b42026304748b1728be3b0fe83adac0953d663301",
+        "comparables": "4f561a99496b807fed6e79608fb0e19356583fc1e37148e5a36a6f1e17c5a680",
+        "earnings": "8325394668fce6a23acd836bfdae826011a0f1db88a4d4df30a25d7cbe805536",
+        "edgar": "1687851d304b8a245f28adbb786d61707fd9a075930d8139f582a8b240886087",
+        "fred": "7c36038503dbee143eaeb289ce5b54ff7fb539452d306f08b50de5c691ea2309"
+      }
     }
   ],
   "refresh_plan": {
@@ -74601,12 +74628,14 @@
       "NVAX",
       "NVDA",
       "NVO",
-      "OTEX.TO"
+      "OTEX.TO",
+      "PEP"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49611721037",
     "degraded_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "PEP"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -75104,6 +75133,15 @@
         "edgar": 2.672,
         "regenerate_report": 0.114,
         "report_pdf": 0.468
+      },
+      "PEP": {
+        "quant": 0.866,
+        "ai_extract": 94.922,
+        "comparables": 1.269,
+        "earnings": 0.918,
+        "edgar": 3.926,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.465
       }
     },
     "current_ticker": "PEP",
@@ -75156,7 +75194,8 @@
       "NVAX": 4,
       "NVDA": 16,
       "NVO": 7,
-      "OTEX.TO": 1
+      "OTEX.TO": 1,
+      "PEP": 15
     }
   },
   "last_complete_refresh": "2026-12-14T12:20:13.592652+00:00",
