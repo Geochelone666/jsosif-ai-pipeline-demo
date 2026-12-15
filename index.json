@@ -73107,6 +73107,33 @@
         "edgar": "2e4ca40563b8f68d5c232ccc433cc23180c3f808545a5c9c306fc6945dab0bcc",
         "fred": "7c36038503dbee143eaeb289ce5b54ff7fb539452d306f08b50de5c691ea2309"
       }
+    },
+    {
+      "report_id": "20261215T181208Z-367edbe2/SCHW",
+      "ticker": "SCHW",
+      "generated_at": "2026-12-15T18:12:54.418006+00:00",
+      "as_of": "2026-12-14",
+      "quality": "ready",
+      "market_as_of": "2026-12-14",
+      "news_as_of": "2026-12-14",
+      "sha256": {
+        "md": "bd0e8b16504084df54db52075f3ca2f861f3c793439e27a5bdc7406f13c20290",
+        "json": "6d476d0a2acff60ad07b37ad60cba4546ae80db6bac8f4384c2429621d0cd5cb",
+        "pdf": "b34092a4c0cebe14e004e236af9247f47cc8018e713a14d5cef924f71bf9a8f1"
+      },
+      "md": "archive/20261215T181208Z-367edbe2/SCHW/SCHW-intelligence-20261214.md",
+      "json": "archive/20261215T181208Z-367edbe2/SCHW/SCHW-intelligence-20261214.json",
+      "pdf": "archive/20261215T181208Z-367edbe2/SCHW/SCHW-intelligence-20261214.pdf",
+      "source_sha256": {
+        "quant": "bd712bc691e2ad6ad0a0326e55011f65ad70808a758ab983a464c32649c85ab1",
+        "info": "2d134fcf7669bc6b203d8bbb9c26c68d9070f4abc54f8e0a97091d550e25b010",
+        "ai-intel": "2a1b8c3371ba07fbbe5dea596d3937641f6b0f949401f4f892bff44f5612159f",
+        "rss-items": "329d5a8d4c71655b0772de1cef54e5555ba6ce73a5665882ae2b3da06d4016df",
+        "comparables": "19d96811340d9cc2322a94eccfe95dc0a7739dd3345c56c4a75a7dd1423d198f",
+        "earnings": "87a8cdad58dcaccafb9d54a655a7662c55d426741961513013f40423982bddc7",
+        "edgar": "2d55aea193fe0c09fb0c73e963cb845514f608cb257bb0823ae552e84dc623b7",
+        "fred": "7c36038503dbee143eaeb289ce5b54ff7fb539452d306f08b50de5c691ea2309"
+      }
     }
   ],
   "refresh_plan": {
@@ -73285,7 +73312,8 @@
     ],
     "successful_tickers": [
       "JWEL.TO",
-      "PFE"
+      "PFE",
+      "SCHW"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49611721037",
@@ -73365,12 +73393,22 @@
         "edgar": 2.572,
         "regenerate_report": 0.114,
         "report_pdf": 0.466
+      },
+      "SCHW": {
+        "quant": 0.816,
+        "ai_extract": 6.134,
+        "comparables": 1.219,
+        "earnings": 0.918,
+        "edgar": 2.823,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.465
       }
     },
     "current_ticker": "SCHW",
     "last_progress_at": "2026-12-15T18:12:39.519594+00:00",
     "news_cache_candidates": {
-      "PFE": 6
+      "PFE": 6,
+      "SCHW": 19
     }
   },
   "last_complete_refresh": "2026-12-14T12:20:13.592652+00:00",
