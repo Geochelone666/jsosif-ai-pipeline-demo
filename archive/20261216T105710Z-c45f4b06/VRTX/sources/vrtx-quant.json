@@ -1,0 +1,151 @@
+{
+  "ticker": "VRTX",
+  "errors": [
+    "warning: VRTX invalid/missing prices skipped",
+    "warning: SPY invalid/missing prices skipped"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/VRTX/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/VRTX/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 529.5,
+    "Return 1D (%)": 1.5574043962450324,
+    "Return 1W (%)": -3.03085581227841,
+    "Return 1M (%)": -1.6895610840007458,
+    "Return YTD (%)": 16.794604091358867,
+    "Return 1Y (%)": 17.135649498020157,
+    "Annualized volatility (%)": 30.396623809959845,
+    "Max drawdown (%)": -15.211254913322614,
+    "Sharpe (rf=0)": 0.6480543240321522,
+    "Beta vs SPY": 0.41794012619873516,
+    "MA50": 528.9224011230468,
+    "Close vs MA50 (%)": 0.10920295221505949,
+    "MA200": 489.42325057983396,
+    "Close vs MA200 (%)": 8.188566720662728,
+    "RSI (14, Wilder)": 47.9834181400685,
+    "MACD (12,26)": -0.7069512590401246,
+    "MACD signal (9)": 1.1318259246512643,
+    "MACD histogram": -1.8387771836913889,
+    "Downside deviation (rf=0, %)": 19.20166323149371,
+    "Sortino (rf=0)": 1.0258831882706017,
+    "Historical VaR 95% (1D, %)": 2.9681567500615023,
+    "Historical ES 95% (1D, %)": 3.6698650516763993,
+    "Correlation vs SPY": 0.21221056631164034,
+    "Tracking error vs SPY (%)": 31.033037171111406,
+    "P/E (trailing)": 33.82238,
+    "P/B": 6.3036566,
+    "EV/EBITDA": 25.874,
+    "Revenue growth (%)": 11.799999999999999,
+    "Forward P/E (estimate)": 26.100607,
+    "Gross margin (%)": 54.809,
+    "Operating margin (%)": 37.791999999999994,
+    "Return on equity (%)": 20.802,
+    "Free cash flow yield (%)": 1.7737176112931914
+  },
+  "as_of": "2026-12-14",
+  "verification": {
+    "base_date": "2025-12-12",
+    "base_close": 452.0400085449219,
+    "end_close": 529.5,
+    "manual_1Y_pct": 17.135649498020143,
+    "passed": true
+  },
+  "fetched_at": "2026-12-16T11:16:05.430455+00:00",
+  "requested_as_of": "2026-12-15",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "VRTX",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully; warning: VRTX invalid/missing prices skipped"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully; warning: SPY invalid/missing prices skipped",
+      "cache_hit": true,
+      "observed_at": 1797418639.126641
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "VRTX": 302,
+    "SPY": 302
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 302 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 302. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'VRTX'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-15'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
