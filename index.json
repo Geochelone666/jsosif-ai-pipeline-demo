@@ -77022,6 +77022,33 @@
         "edgar": "e5f4d0b7df9a8dd343df62f47d20120120caa48454185939b64db826c40ffebc",
         "fred": "1dc5c8ca13a203396205e1e55be3f3879cd565650573cd428f3c8908381b2af4"
       }
+    },
+    {
+      "report_id": "20261217T043442Z-8127f757/GOOGL",
+      "ticker": "GOOGL",
+      "generated_at": "2026-12-17T04:57:59.833106+00:00",
+      "as_of": "2026-12-16",
+      "quality": "degraded",
+      "market_as_of": "2026-12-16",
+      "news_as_of": "2026-12-16",
+      "sha256": {
+        "md": "4ee708d63ebc69139d5d566f1e3bfcdcb734a8f65f4e14a2e66be180f64a8eb0",
+        "json": "d2f82a51cb3e4a5ecbbbbc3db4d877e3ae02fb1ca10eb616aedd5362eebdeb84",
+        "pdf": "2717b27b2bfadb99c99ed1e419a6a362941747f77c456ede83a85af388de4cd8"
+      },
+      "md": "archive/20261217T043442Z-8127f757/GOOGL/GOOGL-intelligence-20261216.md",
+      "json": "archive/20261217T043442Z-8127f757/GOOGL/GOOGL-intelligence-20261216.json",
+      "pdf": "archive/20261217T043442Z-8127f757/GOOGL/GOOGL-intelligence-20261216.pdf",
+      "source_sha256": {
+        "quant": "414fe5a8c3c6712cc2695a1d13ac2ead0b09a31233c783a49d8ad21f48e08140",
+        "info": "e052d087eeb9368c94cc9dec92a52cc1006492386030415f387156b2d5a9d4da",
+        "ai-intel": "5c11bba2beb739d75e6909ab4a86c8912d63749bd768cc22adc357152d1c12bf",
+        "rss-items": "3ac53b688768106676a94a3e54901f60a568e1a6b013854de8895e4b131671e8",
+        "comparables": "26aa864f081ed00111b7f19a932f318dfb6633dcd36798326a29099db70348f1",
+        "earnings": "edf6b46bd03e14cceea2b6f20a2b369ed3cab16df3dedcdad11fc88528ee24b2",
+        "edgar": "d07a86b21e04a792b7e86f5ceb8024014c65bfb1e0d5a097eb427142ed4bed6e",
+        "fred": "1dc5c8ca13a203396205e1e55be3f3879cd565650573cd428f3c8908381b2af4"
+      }
     }
   ],
   "refresh_plan": {
@@ -77245,7 +77272,8 @@
       "DIS",
       "ENB",
       "EW",
-      "GIS"
+      "GIS",
+      "GOOGL"
     ],
     "reused_tickers": [],
     "workflow_run_id": "49976648947",
@@ -77270,7 +77298,8 @@
       "DIS",
       "ENB",
       "EW",
-      "GIS"
+      "GIS",
+      "GOOGL"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -77750,6 +77779,15 @@
         "edgar": 2.423,
         "regenerate_report": 0.115,
         "report_pdf": 0.466
+      },
+      "GOOGL": {
+        "quant": 0.766,
+        "ai_extract": 0.466,
+        "comparables": 1.218,
+        "earnings": 0.917,
+        "edgar": 1.92,
+        "regenerate_report": 0.115,
+        "report_pdf": 0.465
       }
     },
     "current_ticker": "GOOGL",
@@ -77800,7 +77838,8 @@
       "DIS": 9,
       "ENB": 7,
       "EW": 16,
-      "GIS": 14
+      "GIS": 14,
+      "GOOGL": 15
     }
   },
   "last_complete_refresh": "2026-12-16T10:57:10.634424+00:00",
