@@ -1,0 +1,148 @@
+{
+  "ticker": "NVDA",
+  "errors": [],
+  "sources": [
+    "https://finance.yahoo.com/quote/NVDA/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/NVDA/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 137.77000427246094,
+    "Return 1D (%)": 11.753735915511253,
+    "Return 1W (%)": 9.715700093403434,
+    "Return 1M (%)": -11.237490008080053,
+    "Return YTD (%)": -25.837481904759397,
+    "Return 1Y (%)": -19.08675857193861,
+    "Annualized volatility (%)": 54.88251915428638,
+    "Max drawdown (%)": -50.08755054838393,
+    "Sharpe (rf=0)": -0.12756869001817253,
+    "Beta vs SPY": 2.5042594796528297,
+    "MA50": 175.69367111206054,
+    "Close vs MA50 (%)": -21.585106964616397,
+    "MA200": 198.61491596221924,
+    "Close vs MA200 (%)": -30.634613415103374,
+    "RSI (14, Wilder)": 43.89687276865774,
+    "MACD (12,26)": -13.654947064087906,
+    "MACD signal (9)": -14.759548194059716,
+    "MACD histogram": 1.10460112997181,
+    "Downside deviation (rf=0, %)": 33.87183967591074,
+    "Sortino (rf=0)": -0.20669946304654993,
+    "Historical VaR 95% (1D, %)": 4.408556564540084,
+    "Historical ES 95% (1D, %)": 6.450930887266942,
+    "Correlation vs SPY": 0.7208168795164831,
+    "Tracking error vs SPY (%)": 44.85265861302988,
+    "P/E (trailing)": 13.247116,
+    "P/B": 12.431872,
+    "EV/EBITDA": 13.435,
+    "Revenue growth (%)": 103.2,
+    "Forward P/E (estimate)": 8.288198,
+    "Gross margin (%)": 74.921,
+    "Operating margin (%)": 66.082,
+    "Return on equity (%)": 117.364,
+    "Free cash flow yield (%)": 2.3389713460185946
+  },
+  "as_of": "2026-12-17",
+  "verification": {
+    "base_date": "2025-12-17",
+    "base_close": 170.268798828125,
+    "end_close": 137.77000427246094,
+    "manual_1Y_pct": -19.086758571938613,
+    "passed": true
+  },
+  "fetched_at": "2026-12-18T04:18:02.503602+00:00",
+  "requested_as_of": "2026-12-17",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "NVDA",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1797565919.2846043
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 251,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "NVDA": 305,
+    "SPY": 305
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 305 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 305. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'NVDA'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-17'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
