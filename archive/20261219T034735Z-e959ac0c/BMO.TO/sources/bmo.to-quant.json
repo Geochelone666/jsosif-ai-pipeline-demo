@@ -1,0 +1,161 @@
+{
+  "ticker": "BMO.TO",
+  "errors": [
+    "warning: enterpriseToEbitda unavailable (N/A)",
+    "warning: EV/EBITDA unavailable (N/A)",
+    "warning: Free cash flow yield (%) unavailable (N/A)"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/BMO.TO/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/BMO.TO/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 210.92999267578125,
+    "Return 1D (%)": 0.25190056780972636,
+    "Return 1W (%)": -2.32461419004516,
+    "Return 1M (%)": -9.211039894380523,
+    "Return YTD (%)": 22.035081567518013,
+    "Return 1Y (%)": 22.426566022496154,
+    "Annualized volatility (%)": 20.694339882590164,
+    "Max drawdown (%)": -18.450370069185162,
+    "Sharpe (rf=0)": 1.0852668252538558,
+    "Beta vs SPY": 0.744512073574003,
+    "MA50": 232.15847564697265,
+    "Close vs MA50 (%)": -9.143962076780731,
+    "MA200": 226.39846885681152,
+    "Close vs MA200 (%)": -6.832412011944077,
+    "RSI (14, Wilder)": 30.6430788874097,
+    "MACD (12,26)": -6.6654344991862615,
+    "MACD signal (9)": -5.271811440495313,
+    "MACD histogram": -1.3936230586909488,
+    "Downside deviation (rf=0, %)": 14.419085953322233,
+    "Sortino (rf=0)": 1.5575800447966834,
+    "Historical VaR 95% (1D, %)": 2.1758034910373314,
+    "Historical ES 95% (1D, %)": 2.779718902895323,
+    "Correlation vs SPY": 0.5687215773110255,
+    "Tracking error vs SPY (%)": 17.644728957961277,
+    "P/E (trailing)": 16.727201,
+    "P/B": 1.7154777,
+    "EV/EBITDA": null,
+    "Revenue growth (%)": 4.3,
+    "Forward P/E (estimate)": 11.49208,
+    "Gross margin (%)": 0.0,
+    "Operating margin (%)": 38.621,
+    "Return on equity (%)": 10.757,
+    "Free cash flow yield (%)": null
+  },
+  "as_of": "2026-12-18",
+  "verification": {
+    "base_date": "2025-12-18",
+    "base_close": 172.29103088378906,
+    "end_close": 210.92999267578125,
+    "manual_1Y_pct": 22.42656602249615,
+    "passed": true
+  },
+  "fetched_at": "2026-12-19T03:54:40.007650+00:00",
+  "requested_as_of": "2026-12-18",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "BMO.TO",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1797652063.8800702
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 251,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {
+    "EV/EBITDA": {
+      "status": "undefined",
+      "reason": "undefined: fundamental value is missing or non-finite"
+    },
+    "Free cash flow yield (%)": {
+      "status": "undefined",
+      "reason": "undefined: finite free cash flow and positive market capitalization are required"
+    }
+  },
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "CAD",
+    "financial_currency": "CAD"
+  },
+  "history_count": {
+    "BMO.TO": 306,
+    "SPY": 306
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 306 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 306. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'BMO.TO'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-18'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
