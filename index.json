@@ -78696,6 +78696,33 @@
         "edgar": "1687851d304b8a245f28adbb786d61707fd9a075930d8139f582a8b240886087",
         "fred": "82d99572b3bbb3c59c21e7460e70f1607efd0418052796f85294cad721822d52"
       }
+    },
+    {
+      "report_id": "20261219T034735Z-e959ac0c/ATD.TO",
+      "ticker": "ATD.TO",
+      "generated_at": "2026-12-19T03:54:33.109406+00:00",
+      "as_of": "2026-12-18",
+      "quality": "ready",
+      "market_as_of": "2026-12-18",
+      "news_as_of": "2026-12-18",
+      "sha256": {
+        "md": "0fc27e1101bc10a8e63d9c1243fdc270f9024ab32a0d030071a26991762c326d",
+        "json": "a915628b5c9389ff8f6388417e637e6cc80717db8657e2c46c3fd114df97131b",
+        "pdf": "c65ff33a7029520cf3ab6c12d6ee1e9789d66859fcd385d0f71b2b6176a359d6"
+      },
+      "md": "archive/20261219T034735Z-e959ac0c/ATD.TO/ATD.TO-intelligence-20261218.md",
+      "json": "archive/20261219T034735Z-e959ac0c/ATD.TO/ATD.TO-intelligence-20261218.json",
+      "pdf": "archive/20261219T034735Z-e959ac0c/ATD.TO/ATD.TO-intelligence-20261218.pdf",
+      "source_sha256": {
+        "quant": "07f93c3432ff29ca786f109fcb689ef10d00ce596abc012821157bf7eddee87c",
+        "info": "42cacf28d9da522a8d7b219c473e007b79be6c1304813bfada23158e67b4d4e2",
+        "ai-intel": "da7450e345d36865974cd7cc5ea1ff5fe77968fc36c1018d132a8f6ddb567ee0",
+        "rss-items": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "comparables": "0374bad4b69a8265b410657e7b21058f446c8a0a5cfa1c78f3cc5b98b95776b7",
+        "earnings": "5e5663bae17c04e859c3782ce7136fd07b7c925277aebfcde12aa2b7b8efd645",
+        "edgar": "4b862c74e0a8c8a2d3bb8372a327da1726e0e1e6d23d18f25b594ad5f28d6342",
+        "fred": "82d99572b3bbb3c59c21e7460e70f1607efd0418052796f85294cad721822d52"
+      }
     }
   ],
   "refresh_plan": {
@@ -78881,7 +78908,8 @@
       "NVAX",
       "NVDA",
       "NVO",
-      "PEP"
+      "PEP",
+      "ATD.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50439522389",
@@ -79022,6 +79050,15 @@
         "comparables": 2.318,
         "earnings": 1.216,
         "edgar": 2.017,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
+      },
+      "ATD.TO": {
+        "quant": 1.267,
+        "ai_extract": 0.465,
+        "comparables": 2.368,
+        "earnings": 1.268,
+        "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
       }
