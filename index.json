@@ -80127,6 +80127,33 @@
         "edgar": "cdb7f49e2004af0713f02f0162c1cb6fde59c0412fb2dae3ce0ed9a2b5d9e619",
         "fred": "0a209cc99ae170dc9009288410bfcc2efdfb2fa28d28afdc8c87b8a3e379e43c"
       }
+    },
+    {
+      "report_id": "20261220T033421Z-fda1d68b/NVDA",
+      "ticker": "NVDA",
+      "generated_at": "2026-12-20T03:40:17.061928+00:00",
+      "as_of": "2026-12-19",
+      "quality": "ready",
+      "market_as_of": "2026-12-18",
+      "news_as_of": "2026-12-19",
+      "sha256": {
+        "md": "a89b32cfc00b5ac37d8b12b92d657cd5cbe3c5610266cf6d62912a2ed19e4198",
+        "json": "a0bf135a9d15e0eb5f11808587cb3817c5daa58e06a3970f722b8b8d1fd13c86",
+        "pdf": "8fcdc389765824474e28239b33efaa12f4ba33eea16978171c5e7739ae2c17b9"
+      },
+      "md": "archive/20261220T033421Z-fda1d68b/NVDA/NVDA-intelligence-20261219.md",
+      "json": "archive/20261220T033421Z-fda1d68b/NVDA/NVDA-intelligence-20261219.json",
+      "pdf": "archive/20261220T033421Z-fda1d68b/NVDA/NVDA-intelligence-20261219.pdf",
+      "source_sha256": {
+        "quant": "81b150803a070ce09a11d3a801d3905a6e71b0b1cf452529882e79896d89aa2c",
+        "info": "48c98245329c8bd06a33d6b441c524dd4ec411a539cd0b50b8c1860b8e54a880",
+        "ai-intel": "8c3fcfd0d3cbe8fe9d6ad8285847388ad1415aef26735c03a675f2c50318403c",
+        "rss-items": "d5274d54e213e1962646a904b0fc7409198e1f57c53e192458e4debe2268d8ee",
+        "comparables": "1ae00c7a2be44d19d7542c0bbe28009283865193957a3a31b935ffe3e1c0cdc2",
+        "earnings": "ecaa3ff1dcb0091ede1c6afe9f259b9dab31d4fcc76095e1442f48f606d73c28",
+        "edgar": "3f9981f974dcdf88e44b5fc25a37a4418eeaf177584cf6872402aa09d01730f8",
+        "fred": "0a209cc99ae170dc9009288410bfcc2efdfb2fa28d28afdc8c87b8a3e379e43c"
+      }
     }
   ],
   "refresh_plan": {
@@ -80315,7 +80342,8 @@
       "MU",
       "NFLX",
       "NTR.TO",
-      "NVAX"
+      "NVAX",
+      "NVDA"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50576188142",
@@ -80486,6 +80514,15 @@
         "edgar": 2.069,
         "regenerate_report": 0.115,
         "report_pdf": 0.618
+      },
+      "NVDA": {
+        "quant": 1.217,
+        "ai_extract": 5.08,
+        "comparables": 2.069,
+        "earnings": 1.367,
+        "edgar": 2.019,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.617
       }
     },
     "current_ticker": "NVDA",
@@ -80501,7 +80538,8 @@
       "MU": 20,
       "NFLX": 19,
       "NTR.TO": 1,
-      "NVAX": 6
+      "NVAX": 6,
+      "NVDA": 23
     }
   },
   "last_complete_refresh": "2026-12-19T03:47:35.538689+00:00",
