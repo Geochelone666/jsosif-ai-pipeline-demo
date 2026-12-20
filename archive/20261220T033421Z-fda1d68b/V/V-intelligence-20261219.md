@@ -1,0 +1,185 @@
+# V Intelligence Report
+
+- ticker: **V**
+- Report as_of: **2026-12-19**
+- Market data as_of: **2026-12-18**
+- Quant sources: https://finance.yahoo.com/quote/V/history/, https://finance.yahoo.com/quote/SPY/history/, https://finance.yahoo.com/quote/V/key-statistics/
+- AI analysis snapshot as_of: **2026-12-19**
+- Snapshot note: report rendering uses saved source snapshots with separate observation dates. The daily price bar may be provisional before the listing market closes. Check source dates and availability.
+- Market data fetched_at (UTC): **2026-12-20T03:46:15.012445+00:00**
+- AI status: **Available**
+- AI model (configured): **openai/gpt-oss-20b** (RSS headlines; rule and AI item counts: {'unique_headlines': 10, 'rule': 4, 'ai': 2, 'unknown': 0, 'irrelevant': 4})
+- AI model(s) actually used: **openai/gpt-oss-20b**
+- Verified recent classification reuse: **4** exact headline/source/date matches; prior report **20261219T034735Z-e959ac0c/V** (reused decisions are not new model calls).
+- News classification review flags (heuristic, not confirmed errors): **0**; {}
+- RSS source audit (metadata only, not article fact-checking): 10 unique headlines; 8 named publishers; 0 exact duplicates; 10 HTTPS source links; largest publisher share 20.0%; oldest publication 2026-12-12
+
+## QUANTITATIVE
+
+| Metric | Value |
+|---|---:|
+| Close | 428.2100 |
+| Return 1D (%) | 1.0787 |
+| Return 1W (%) | -0.2771 |
+| Return 1M (%) | 3.1285 |
+| Return YTD (%) | 23.0586 |
+| Return 1Y (%) | 24.7301 |
+| Annualized volatility (%) | 22.7979 |
+| Beta vs SPY | 0.3423 |
+| Max drawdown (%) | -17.1805 |
+| Sharpe (rf=0) | 1.0865 |
+| Downside deviation (rf=0, %) | 14.7527 |
+| Sortino (rf=0) | 1.6791 |
+| Historical VaR 95% (1D, %) | 1.9864 |
+| Historical ES 95% (1D, %) | 3.0086 |
+| Correlation vs SPY | 0.2380 |
+| Tracking error vs SPY (%) | 24.4731 |
+| P/E (trailing) | 34.76 |
+| P/B | 22.34 |
+| EV/EBITDA | 24.93 |
+| Revenue growth (%) | 13.20 |
+| Forward P/E (estimate) | 24.99 |
+| Gross margin (%) | 97.68 |
+| Operating margin (%) | 66.31 |
+| Return on equity (%) | 63.51 |
+| Free cash flow yield (%) | 2.63 |
+| MA50 | 416.8178 |
+| Close vs MA50 (%) | 2.7331 |
+| MA200 | 358.3189 |
+| Close vs MA200 (%) | 19.5053 |
+| RSI (14, Wilder) | 54.4023 |
+| MACD (12,26) | 2.9091 |
+| MACD signal (9) | 4.5702 |
+| MACD histogram | -1.6612 |
+
+Methodology: adjusted daily closes (yfinance auto_adjust=True; Stooq fallback if unavailable). 1Y return uses the last trading day on or before the one-year boundary.
+Market data sample: {'V': 306, 'SPY': 306}.
+Fundamental context (yfinance company info snapshot): forward P/E is an estimate; gross/operating margins and return on equity are provider-reported fractional ratios converted to percentages. Free cash flow yield is computed only when financial and listing currencies are explicitly equal. Vendor fundamentals can be stale and may use different fiscal periods.
+Additional risk measures use a trailing calendar year of observed daily adjusted closes: downside deviation and Sortino use a zero target and sqrt(252) scaling (minimum 20 daily returns); historical one-day 95% VaR/ES use the empirical 5th percentile and tail average (minimum 100 daily returns); correlation and tracking error align asset/SPY return end dates (minimum 20 pairs). Values are historical, not forecasts. SPY comparisons are in each listing's native currency, without FX conversion.
+
+## HOW TO READ THE QUANTITATIVE SECTION
+
+These rule-based bands are judgment choices for this research report, not investment advice.
+
+- **Close**: The latest adjusted closing price is measured in the quoted currency. This value: 428.2100 -> Price level only; it does not by itself indicate valuation.
+- **Return 1D (%)**: The adjusted closing price change over one trading day is measured as a percentage. This value: 1.0787 -> Adjusted price rose over this period.
+- **Return 1W (%)**: The adjusted closing price change over one week is measured as a percentage. This value: -0.2771 -> Adjusted price fell over this period.
+- **Return 1M (%)**: The adjusted closing price change over one month is measured as a percentage. This value: 3.1285 -> Adjusted price rose over this period.
+- **Return YTD (%)**: The adjusted closing price change over the year to date is measured as a percentage. This value: 23.0586 -> Adjusted price rose over this period.
+- **Return 1Y (%)**: The adjusted closing price change over one year is measured as a percentage. This value: 24.7301 -> Adjusted price rose over this period.
+- **Annualized volatility (%)**: The variability of daily returns is scaled to one year as a percentage. This value: 22.7979 -> Moderate annualized volatility.
+- **Downside deviation (rf=0, %)**: Root-mean-square downside daily return below zero, annualized with 252 trading days; historical, not predictive. This value: 14.7527 -> No interpretation rule is available for this metric.
+- **Sortino (rf=0)**: Mean daily return divided by zero-target downside deviation, scaled by sqrt(252); undefined when downside deviation is zero. This value: 1.6791 -> No interpretation rule is available for this metric.
+- **Historical VaR 95% (1D, %)**: Observed daily loss at the empirical fifth-percentile return, floored at zero; not a maximum loss. This value: 1.9864 -> No interpretation rule is available for this metric.
+- **Historical ES 95% (1D, %)**: Average observed loss in returns at or below the empirical fifth percentile, floored at zero. This value: 3.0086 -> No interpretation rule is available for this metric.
+- **Correlation vs SPY**: Pearson correlation of date-aligned daily asset/SPY returns in the sample; native-currency returns are not converted. This value: 0.2380 -> No interpretation rule is available for this metric.
+- **Tracking error vs SPY (%)**: Annualized sample standard deviation of date-aligned daily asset-minus-SPY returns, in percentage points. This value: 24.4731 -> No interpretation rule is available for this metric.
+- **Beta vs SPY**: Beta estimates how sensitively returns move with the SPY market benchmark. This value: 0.3423 -> Moves with the market with reduced sensitivity.
+- **Max drawdown (%)**: The largest peak-to-trough price decline in the sampled history is measured as a percentage. This value: -17.1805 -> Moderate peak-to-trough loss magnitude.
+- **Sharpe (rf=0)**: Sharpe measures annualized return per unit of volatility using a zero risk-free rate. This value: 1.0865 -> Strong risk-adjusted return.
+- **Forward P/E (estimate)**: Vendor estimate of price relative to expected future earnings; estimates can change. This value: 24.9939 -> No interpretation rule is available for this metric.
+- **Gross margin (%)**: Gross profit divided by revenue, using the vendor-provided ratio; periods may differ. This value: 97.6780 -> No interpretation rule is available for this metric.
+- **Operating margin (%)**: Operating income divided by revenue, using the vendor-provided ratio. This value: 66.3070 -> No interpretation rule is available for this metric.
+- **Return on equity (%)**: Vendor-reported profit relative to shareholder equity; leverage can affect the ratio. This value: 63.5070 -> Adjusted price rose over this period.
+- **Free cash flow yield (%)**: Free cash flow divided by market capitalization, only when both reported currencies match. This value: 2.6285 -> No interpretation rule is available for this metric.
+- **P/E (trailing)**: The share price is divided by trailing earnings per share. This value: 34.7573 -> High trailing earnings multiple under the research bands.
+- **RSI (14, Wilder)**: The 14-period relative strength index compares recent gains with losses on a 0 to 100 scale. This value: 54.4023 -> Neutral momentum reading.
+- **MACD histogram**: The difference between MACD and its signal line measures their momentum gap in price units. This value: -1.6612 -> Negative momentum relative to the MACD signal line.
+- **Close vs MA50 (%)**: The closing price distance from its 50-day moving average is measured as a percentage. This value: 2.7331 -> Slightly above the moving-average trend level.
+- **Close vs MA200 (%)**: The closing price distance from its 200-day moving average is measured as a percentage. This value: 19.5053 -> Clearly above the moving-average trend level.
+
+## TAILWINDS
+
+### Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments
+- Summary: Visa Powers Higher After Earnings Beat; Stock Primed For Agentic Payments
+- Date: 2026-12-18 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMiggFBVV95cUxOZG5EeXRIR1NWMFhjcnR5TDY3UTl2YXdDVE4zUk5ZZGRfZE10S3R1Zms3eFVCS1RveFdSZGEwSFF0bFA3RGNzRmJoUWU3cDIzM1lUek40Uk56djR2dzBWVmQ0ckU2UV94MUY2T2lEWkk5MWlkYWZnTnFiNjAybEpNcHJR?oc=5>
+
+## HEADWINDS
+
+No items in this run
+
+## CATALYSTS
+
+### Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets
+- Summary: Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets
+- Date: 2026-12-12 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMikwFBVV95cUxNOFllZ3k2ai1jZi1vQUhiTUI0dG9QU1ktOTV0QllnelhmR2hadGZMVWpFWndLblZVYW5CT0E3UVI5UmhZVi0zeldmOTBhd0tONHNuVGZ4dmc1c04xaEgxcExMTzRsazlFMWhTZ2plcTZvREVNTER1RUg2eHlDMTRWVmZvREROUllLUDBrbDRlOXExeGc?oc=5>
+
+### Visa Raised Its Dividend 16% After Buying Back $20.5 Billion of Stock
+- Summary: Visa Raised Its Dividend 16% After Buying Back $20.5 Billion of Stock
+- Date: 2026-12-13 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTRaUDlkbXo1TG91OTdTTUJJQlhhc3d3elB4NEp6V19xY3djamZxdjVjT2NqZEt1ODVBTHQ2SjFJbjE2M2E5dzN3dkxyaGVpTWNXYTRPSkxaR3V0am5BVXhHNUo4R3VJTjJ6X0JTcUU0dEI0c04xMHh6TjJzbW1QWnlmV1NIRDNSRjNrc3RBSUpnT094N1lnMmJSUWxOZWJ5X2RTQzN5QS1qVUw1TTl0NnpNZw?oc=5>
+
+### Visa (NYSE:V) Stock Edges Up Today as Analyst Target Hikes Back Record Fiscal 2026 Results
+- Summary: Visa (NYSE:V) Stock Edges Up Today as Analyst Target Hikes Back Record Fiscal 2026 Results
+- Date: 2026-12-17 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHRkWVJZRlRzWE53SDRPbTNlUXBwTkRZNGFwb3ExWXZuWXUwR1NoN1NwMGdvU1EzZUdqM1U2ZmNVdGhZZUJwMWVvLXdTUUVTQ1Fud3YxbUdPb3U3RlVjanR1RFQwRm9JRVJPUFN6NkdscGF1LTJFUlJtRjF5MVVxakdEM1psaHY3NDBUdm43WFRHazl5VlhZS1ZhTWxUaGdYdmpUYUhxMTJRV1lDUkFDT3hwMnlwZlBLejBmRnlxbw?oc=5>
+
+### What Visa (V) Got for Roughly $2.4 Billion
+- Summary: Visa acquired a company for about $2.4 billion.
+- Date: 2026-12-18 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGk0cmwxa0lXV2xXQTR1Ri1kSk5RQzkxTUEwWjJ4cElDbWNKNVBwMEdlUlNPYjBTQ3N6Qm5YdHVyNlFYZjlSNUY3TW1NRWFNeDBMU2VFemx6Sk1sOXBXUWpHOUhoOTFEeVlvTDdmZzNMSGctOE9LYjJKZFFuSUVScjNrNHNWaWlhMTBOTUNn?oc=5>
+
+### Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?
+- Summary: Comparison of Visa and Mastercard prospects for 2027.
+- Date: 2026-12-17 | Impact: medium | Horizon: long | Confidence: 0.7
+- Sources: <https://news.google.com/rss/articles/CBMimgFBVV95cUxOUlV1NjA3TnRGYTBBWGpyemlkc2xYcWtXVXZKM1ZOOXNBd3pKcmJDU0I2RDlKLUJuVFNuX3NKWWVZM2xXcjhLaEhzcGpDaFVPWVY2Wml5cngxa1Vhdk0zRE9USkN5SUNnNUpMbEhaVzdrM2lmWnVCRVJqU1o1dnNTdXp2alpEaUNtc0ZMUFBESVFTV2JYSEhETXd3?oc=5>
+
+## RISKS
+
+No items in this run
+
+## PEER COMPARABLES
+
+| ticker | P/E | P/B | EV/EBITDA | Revenue growth (%) | Market cap (listing currency) | 1Y return (%) |
+|---|---:|---:|---:|---:|---:|---:|
+| **V** | **34.76** | **22.34** | **24.93** | **13.20** | **798,311,514,112.00 USD** | **24.73** |
+| MA | 34.26 | 84.57 | 25.36 | 14.00 | 570,446,118,912.00 USD | 16.39 |
+| PYPL | 10.57 | 2.38 | 7.66 | 2.00 | 45,993,549,824.00 USD | -5.80 |
+| AXP | 17.03 | 5.66 | N/A | 11.30 | 202,654,220,288.00 USD | -18.61 |
+
+Peers fetched as_of: 2026-12-19; V reuses existing data (market data as_of: 2026-12-18); fundamentals are yfinance info snapshots. 1Y return uses adjusted daily closes relative to the nearest trading day on or before one year earlier; missing values are not interpolated.
+
+## EARNINGS CALENDAR
+
+- Last reported earnings: 2026-10-27
+- Next expected earnings: 2027-01-26 (yfinance; expected dates may change)
+
+## MACRO (FRED)
+
+Fetched as_of: 2026-12-19
+
+| Metric | series_id | Latest value | Observation date |
+|---|---|---:|---|
+| Unemployment rate (%) | UNRATE | 4.00 | 2026-11-01 |
+| Consumer Price Index (1982–1984=100) | CPIAUCSL | 337.20 | 2026-11-01 |
+| Federal funds rate (%) | FEDFUNDS | 3.88 | 2026-11-01 |
+| ISM Manufacturing PMI | NAPM | N/A | N/A |
+
+## LATEST FILING (EDGAR)
+
+- Form: 10-K
+- Filing date: 2026-11-05
+- Revenue (latest available single quarter): 5,840,000,000.00 USD; period 2019-04-01/2019-06-30; fiscal year/reporting period 2019/Q3
+- Net income (latest available single quarter): 5,628,000,000.00 USD; period 2026-04-01/2026-06-30; fiscal year/reporting period 2026/Q3
+- SEC link: https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm
+
+SEC requests use the configured organization and contact identity; unavailable source data is shown as N/A. Financial values use directly reported periods of approximately three months, without deriving quarters from cumulative values; fiscal year/period labels come from original facts and may refer to later comparative statements.
+
+API documentation: [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), [FRED observations](https://fred.stlouisfed.org/docs/api/fred/series_observations.html).
+
+## SOURCES
+
+- https://news.google.com/rss/articles/CBMiggFBVV95cUxOZG5EeXRIR1NWMFhjcnR5TDY3UTl2YXdDVE4zUk5ZZGRfZE10S3R1Zms3eFVCS1RveFdSZGEwSFF0bFA3RGNzRmJoUWU3cDIzM1lUek40Uk56djR2dzBWVmQ0ckU2UV94MUY2T2lEWkk5MWlkYWZnTnFiNjAybEpNcHJR?oc=5
+- https://news.google.com/rss/articles/CBMikwFBVV95cUxNOFllZ3k2ai1jZi1vQUhiTUI0dG9QU1ktOTV0QllnelhmR2hadGZMVWpFWndLblZVYW5CT0E3UVI5UmhZVi0zeldmOTBhd0tONHNuVGZ4dmc1c04xaEgxcExMTzRsazlFMWhTZ2plcTZvREVNTER1RUg2eHlDMTRWVmZvREROUllLUDBrbDRlOXExeGc?oc=5
+- https://news.google.com/rss/articles/CBMiswFBVV95cUxQLTRaUDlkbXo1TG91OTdTTUJJQlhhc3d3elB4NEp6V19xY3djamZxdjVjT2NqZEt1ODVBTHQ2SjFJbjE2M2E5dzN3dkxyaGVpTWNXYTRPSkxaR3V0am5BVXhHNUo4R3VJTjJ6X0JTcUU0dEI0c04xMHh6TjJzbW1QWnlmV1NIRDNSRjNrc3RBSUpnT094N1lnMmJSUWxOZWJ5X2RTQzN5QS1qVUw1TTl0NnpNZw?oc=5
+- https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHRkWVJZRlRzWE53SDRPbTNlUXBwTkRZNGFwb3ExWXZuWXUwR1NoN1NwMGdvU1EzZUdqM1U2ZmNVdGhZZUJwMWVvLXdTUUVTQ1Fud3YxbUdPb3U3RlVjanR1RFQwRm9JRVJPUFN6NkdscGF1LTJFUlJtRjF5MVVxakdEM1psaHY3NDBUdm43WFRHazl5VlhZS1ZhTWxUaGdYdmpUYUhxMTJRV1lDUkFDT3hwMnlwZlBLejBmRnlxbw?oc=5
+- https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGk0cmwxa0lXV2xXQTR1Ri1kSk5RQzkxTUEwWjJ4cElDbWNKNVBwMEdlUlNPYjBTQ3N6Qm5YdHVyNlFYZjlSNUY3TW1NRWFNeDBMU2VFemx6Sk1sOXBXUWpHOUhoOTFEeVlvTDdmZzNMSGctOE9LYjJKZFFuSUVScjNrNHNWaWlhMTBOTUNn?oc=5
+- https://news.google.com/rss/articles/CBMimgFBVV95cUxOUlV1NjA3TnRGYTBBWGpyemlkc2xYcWtXVXZKM1ZOOXNBd3pKcmJDU0I2RDlKLUJuVFNuX3NKWWVZM2xXcjhLaEhzcGpDaFVPWVY2Wml5cngxa1Vhdk0zRE9USkN5SUNnNUpMbEhaVzdrM2lmWnVCRVJqU1o1dnNTdXp2alpEaUNtc0ZMUFBESVFTV2JYSEhETXd3?oc=5
+
+## Research notes and limitations
+
+- Daily multi-source research; AI items require human spot checks; RSS coverage is not guaranteed.
+- News classifications use source headlines, with rule-based extraction and the configured AI provider when its daily budget is available.
+- Missing market data or fundamentals are marked N/A; no numbers are fabricated. This report is not investment advice.
