@@ -80937,6 +80937,33 @@
         "edgar": "a2b6b5948ec9baa3f382a6b330e8395188b81b0ad4515d5d53a419352ffb4b08",
         "fred": "0a209cc99ae170dc9009288410bfcc2efdfb2fa28d28afdc8c87b8a3e379e43c"
       }
+    },
+    {
+      "report_id": "20261220T033421Z-fda1d68b/DIS",
+      "ticker": "DIS",
+      "generated_at": "2026-12-20T03:55:16.330227+00:00",
+      "as_of": "2026-12-19",
+      "quality": "degraded",
+      "market_as_of": "2026-12-18",
+      "news_as_of": "2026-12-19",
+      "sha256": {
+        "md": "1dd1f93691506ff110585e5854fb75ae213a8bd352d2b771bd2118fe5c82adb6",
+        "json": "6c3943f2582ba74c6d890fbff88f6fc00b4f7c3e694318ad39c7a456bbcd7bf2",
+        "pdf": "79692e37a834df80c8d36e636862ddd06345bd728051cf9b945563458e572c7e"
+      },
+      "md": "archive/20261220T033421Z-fda1d68b/DIS/DIS-intelligence-20261219.md",
+      "json": "archive/20261220T033421Z-fda1d68b/DIS/DIS-intelligence-20261219.json",
+      "pdf": "archive/20261220T033421Z-fda1d68b/DIS/DIS-intelligence-20261219.pdf",
+      "source_sha256": {
+        "quant": "04919f855ce52956107be259721dda20ad41f1123bc7116b3164eb452594e740",
+        "info": "e929b336c33729335b121b9f30b130296085e5145968c37fbbeb96b427f0825b",
+        "ai-intel": "47cd87895433fa28e60ea04c0b40686608ed1bb03011cf0b02f33c987b1b3965",
+        "rss-items": "18cad27bf004fcc14ddde14ffcbf6f87a40314b086e541e43cffb426d49a8782",
+        "comparables": "92fa87087c0e5247ba3174441685dc676da0ee76a7a955972c08b4066161c639",
+        "earnings": "af6f7807b6ef71c4a98a89d5ff49d965688ec23efc8ac7cc8fb3b61511390f45",
+        "edgar": "bef43e52ccc9876ab04c9c08599af8046d19afc3912fbcf2ed3acd311bd31a58",
+        "fred": "0a209cc99ae170dc9009288410bfcc2efdfb2fa28d28afdc8c87b8a3e379e43c"
+      }
     }
   ],
   "refresh_plan": {
@@ -81155,13 +81182,15 @@
       "COST",
       "CP.TO",
       "CSCO",
-      "CSU.TO"
+      "CSU.TO",
+      "DIS"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50576188142",
     "degraded_tickers": [
       "JWEL.TO",
-      "ASML"
+      "ASML",
+      "DIS"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -81596,6 +81625,15 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.566
+      },
+      "DIS": {
+        "quant": 1.116,
+        "ai_extract": 35.463,
+        "comparables": 1.869,
+        "earnings": 1.469,
+        "edgar": 1.918,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.668
       }
     },
     "current_ticker": "DIS",
@@ -81640,7 +81678,8 @@
       "COST": 12,
       "CP.TO": 4,
       "CSCO": 17,
-      "CSU.TO": 2
+      "CSU.TO": 2,
+      "DIS": 23
     }
   },
   "last_complete_refresh": "2026-12-19T03:47:35.538689+00:00",
