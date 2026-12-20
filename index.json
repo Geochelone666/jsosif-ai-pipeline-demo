@@ -79830,6 +79830,33 @@
         "edgar": "83a60fbd7fc7cbb0ebec5389d20330b894de84b4ec4fb7e1f098408af8b08518",
         "fred": "0a209cc99ae170dc9009288410bfcc2efdfb2fa28d28afdc8c87b8a3e379e43c"
       }
+    },
+    {
+      "report_id": "20261220T033421Z-fda1d68b/ASML",
+      "ticker": "ASML",
+      "generated_at": "2026-12-20T03:34:57.233396+00:00",
+      "as_of": "2026-12-19",
+      "quality": "degraded",
+      "market_as_of": "2026-12-18",
+      "news_as_of": "2026-12-19",
+      "sha256": {
+        "md": "3be10213e0d5eae70fbb19aa57488e2fbdf138dfd0f176e7067d52de607f4d45",
+        "json": "71fee8a52f97fd9cb73c440ee4edeb86fc50f9725ca314db0ac64fcf21754b21",
+        "pdf": "223939422d6093510afd457cdbc0925c2aa38c2e28681d7f43530793596e4537"
+      },
+      "md": "archive/20261220T033421Z-fda1d68b/ASML/ASML-intelligence-20261219.md",
+      "json": "archive/20261220T033421Z-fda1d68b/ASML/ASML-intelligence-20261219.json",
+      "pdf": "archive/20261220T033421Z-fda1d68b/ASML/ASML-intelligence-20261219.pdf",
+      "source_sha256": {
+        "quant": "3ea821e61bc237de7b9c8bf25768d632f2d84944396130fd3644b69d0f15a75d",
+        "info": "0940a36c6ef98d1d8d0632d3b114e4c85803bdfdbe9eaa7e07b580f8bad228e1",
+        "ai-intel": "9d67965a6046c106c79d8d5d0cf3a63ebec866e8de8c257e105db88121c6f24a",
+        "rss-items": "463e8f4735c990a195bf75e62bec70a9c85e7b7a572c26a20027b0b799dd53d5",
+        "comparables": "f02c8d3376b522818e4e8d7aca672efbd974ed6a5a8244408633b8180b401c1b",
+        "earnings": "4998ba6d0729c5b58cbdcb57866acdeded8279bff454222b373121c2ad762202",
+        "edgar": "1c379c91a6cfa737d5d731ce6fe954a101161a600ef6bbf75811386c15d4dfed",
+        "fred": "0a209cc99ae170dc9009288410bfcc2efdfb2fa28d28afdc8c87b8a3e379e43c"
+      }
     }
   ],
   "refresh_plan": {
@@ -80007,12 +80034,14 @@
       "XYL"
     ],
     "successful_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "ASML"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50576188142",
     "degraded_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "ASML"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -80078,10 +80107,22 @@
         "edgar": 0.064,
         "regenerate_report": 0.164,
         "report_pdf": 0.769
+      },
+      "ASML": {
+        "quant": 1.267,
+        "ai_extract": 6.981,
+        "comparables": 2.069,
+        "earnings": 1.317,
+        "edgar": 2.52,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.665
       }
     },
     "current_ticker": "ASML",
-    "last_progress_at": "2026-12-20T03:34:39.580863+00:00"
+    "last_progress_at": "2026-12-20T03:34:39.580863+00:00",
+    "news_cache_candidates": {
+      "ASML": 19
+    }
   },
   "last_complete_refresh": "2026-12-19T03:47:35.538689+00:00",
   "last_complete_business_date": "2026-12-18"
