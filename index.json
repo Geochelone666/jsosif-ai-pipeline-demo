@@ -81207,6 +81207,33 @@
         "edgar": "1c379c91a6cfa737d5d731ce6fe954a101161a600ef6bbf75811386c15d4dfed",
         "fred": "b22199bcf7bf3ce81f09bd3f6f49a4468e2c52c6610c66c53b942937d1cc1dea"
       }
+    },
+    {
+      "report_id": "20261221T035307Z-c291ab13/DIS",
+      "ticker": "DIS",
+      "generated_at": "2026-12-21T03:55:56.701284+00:00",
+      "as_of": "2026-12-20",
+      "quality": "ready",
+      "market_as_of": "2026-12-18",
+      "news_as_of": "2026-12-20",
+      "sha256": {
+        "md": "5b966e0579a5fd5271ee453307db5163f1f4ee1c1023b3eb0f50278127402a49",
+        "json": "116c1d3af7e88880c68afa888e3f1105a2e0ffb2a951f6071155534fd22b054a",
+        "pdf": "2e989236d9315186168aed0d43bf0479835ce066aab3fe3284efdf3595850a54"
+      },
+      "md": "archive/20261221T035307Z-c291ab13/DIS/DIS-intelligence-20261220.md",
+      "json": "archive/20261221T035307Z-c291ab13/DIS/DIS-intelligence-20261220.json",
+      "pdf": "archive/20261221T035307Z-c291ab13/DIS/DIS-intelligence-20261220.pdf",
+      "source_sha256": {
+        "quant": "92ec0c52da9f6d6c6314c163112db6ac34e6cbc2a01a3ab27bcfe6f3518be0ae",
+        "info": "57a913a7376f13de9720bd60c2cf360535a7358b05ff4cd2b39a85a98485af60",
+        "ai-intel": "60fe10d07c8471c7efdcb157a835fc9474b7669651472806e6dd0444feff87f9",
+        "rss-items": "29fdb8d71fe3c40f0a8b42899a5e3b8e450a7fdb786f29b07bfdd41748d43e6c",
+        "comparables": "87bab5d91b1191307a0af94a53b4a242936875184b71b509e157bde032f9b4c8",
+        "earnings": "af6f7807b6ef71c4a98a89d5ff49d965688ec23efc8ac7cc8fb3b61511390f45",
+        "edgar": "bef43e52ccc9876ab04c9c08599af8046d19afc3912fbcf2ed3acd311bd31a58",
+        "fred": "b22199bcf7bf3ce81f09bd3f6f49a4468e2c52c6610c66c53b942937d1cc1dea"
+      }
     }
   ],
   "refresh_plan": {
@@ -81385,7 +81412,8 @@
     ],
     "successful_tickers": [
       "JWEL.TO",
-      "ASML"
+      "ASML",
+      "DIS"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50724047755",
@@ -81465,10 +81493,22 @@
         "edgar": 2.52,
         "regenerate_report": 0.165,
         "report_pdf": 0.616
+      },
+      "DIS": {
+        "quant": 1.017,
+        "ai_extract": 68.138,
+        "comparables": 1.467,
+        "earnings": 1.217,
+        "edgar": 2.119,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.616
       }
     },
     "current_ticker": "DIS",
-    "last_progress_at": "2026-12-21T03:54:39.429553+00:00"
+    "last_progress_at": "2026-12-21T03:54:39.429553+00:00",
+    "news_cache_candidates": {
+      "DIS": 23
+    }
   },
   "last_complete_refresh": "2026-12-20T03:34:21.291611+00:00",
   "last_complete_business_date": "2026-12-19"
