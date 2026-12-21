@@ -82206,6 +82206,33 @@
         "edgar": "0fb4ac6501ff5c50449358b8cf60141e388d927d4a3c647ffc89657381083077",
         "fred": "b22199bcf7bf3ce81f09bd3f6f49a4468e2c52c6610c66c53b942937d1cc1dea"
       }
+    },
+    {
+      "report_id": "20261221T035307Z-c291ab13/MSFT",
+      "ticker": "MSFT",
+      "generated_at": "2026-12-21T04:09:41.451707+00:00",
+      "as_of": "2026-12-20",
+      "quality": "degraded",
+      "market_as_of": "2026-12-18",
+      "news_as_of": "2026-12-20",
+      "sha256": {
+        "md": "b4e6a30ab6de83069ee8cacb06532b17e70aa9022063f1cf37b8c041ab092b0b",
+        "json": "981b8fe515ddd060a37d6a51c47a8a2a43b72f38fcc8a3975708620b720d9106",
+        "pdf": "8ee7f1622612da4842f0225703011014cb90fc1469d1ec2582d051f7b526b182"
+      },
+      "md": "archive/20261221T035307Z-c291ab13/MSFT/MSFT-intelligence-20261220.md",
+      "json": "archive/20261221T035307Z-c291ab13/MSFT/MSFT-intelligence-20261220.json",
+      "pdf": "archive/20261221T035307Z-c291ab13/MSFT/MSFT-intelligence-20261220.pdf",
+      "source_sha256": {
+        "quant": "51416ca7bde3554aa8c03611fae2a4f0e8769dc8ec14938b3529f7fa5c401a8a",
+        "info": "1ee4f2851819f3737a63c020809301efe9f050d67e52429f85e9b4c72de0fa5c",
+        "ai-intel": "5394cba82831c659a2cc2b2a23b84b123e1f5556b444029075aeba0057f86265",
+        "rss-items": "b306db9add5d28f750120ffe75da76d8bc96400bd2ef27347f08c14ae18659ee",
+        "comparables": "8212033399518de7afc77b41094978ed4bdb4dc9e38d2288b53cbe3b3d1d53d9",
+        "earnings": "a86f06891b8ddaa44a0f3a3749a9ae61f0b30285c3a60aa346a22ae4d90183f4",
+        "edgar": "3214c434e70d7092ff0accae48dcba2b6f7017f49e7125a7864af940aaa6ccc1",
+        "fred": "b22199bcf7bf3ce81f09bd3f6f49a4468e2c52c6610c66c53b942937d1cc1dea"
+      }
     }
   ],
   "refresh_plan": {
@@ -82421,14 +82448,16 @@
       "MCK",
       "MCO",
       "META",
-      "MG.TO"
+      "MG.TO",
+      "MSFT"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50724047755",
     "degraded_tickers": [
       "JWEL.TO",
       "SYY",
-      "GIS"
+      "GIS",
+      "MSFT"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -82836,6 +82865,15 @@
         "edgar": 2.671,
         "regenerate_report": 0.115,
         "report_pdf": 0.616
+      },
+      "MSFT": {
+        "quant": 0.916,
+        "ai_extract": 32.366,
+        "comparables": 1.468,
+        "earnings": 1.268,
+        "edgar": 2.02,
+        "regenerate_report": 0.165,
+        "report_pdf": 0.717
       }
     },
     "current_ticker": "MSFT",
@@ -82877,7 +82915,8 @@
       "MCK": 13,
       "MCO": 6,
       "META": 22,
-      "MG.TO": 4
+      "MG.TO": 4,
+      "MSFT": 19
     }
   },
   "last_complete_refresh": "2026-12-20T03:34:21.291611+00:00",
