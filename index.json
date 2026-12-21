@@ -81234,6 +81234,33 @@
         "edgar": "bef43e52ccc9876ab04c9c08599af8046d19afc3912fbcf2ed3acd311bd31a58",
         "fred": "b22199bcf7bf3ce81f09bd3f6f49a4468e2c52c6610c66c53b942937d1cc1dea"
       }
+    },
+    {
+      "report_id": "20261221T035307Z-c291ab13/SHOP.TO",
+      "ticker": "SHOP.TO",
+      "generated_at": "2026-12-21T03:56:08.596026+00:00",
+      "as_of": "2026-12-20",
+      "quality": "ready",
+      "market_as_of": "2026-12-18",
+      "news_as_of": "2026-12-20",
+      "sha256": {
+        "md": "369b57821b008716c453ef33f516c87f5704c8267ffb13cfce9886bfd9069f68",
+        "json": "53f7711b20c9ff06562813a769f6d2f4e6e397e5be60ae0270a121ac768779f4",
+        "pdf": "cfc6fefe7e58d689cef2287326d1670533f2031659c3fbd9d8be5c71ebbebc87"
+      },
+      "md": "archive/20261221T035307Z-c291ab13/SHOP.TO/SHOP.TO-intelligence-20261220.md",
+      "json": "archive/20261221T035307Z-c291ab13/SHOP.TO/SHOP.TO-intelligence-20261220.json",
+      "pdf": "archive/20261221T035307Z-c291ab13/SHOP.TO/SHOP.TO-intelligence-20261220.pdf",
+      "source_sha256": {
+        "quant": "8908f1b847793eaf7610d86e143b02832354befa11f25867a09daf0ab7ce4fc4",
+        "info": "e307b1fdf2f0ba854910815c9ffa7659c5be8b7746e893e06503a93870a38a6f",
+        "ai-intel": "73f789742bf9661dc4eb6bf56d2e96bf046ae82da904c77a563f723a22145043",
+        "rss-items": "3f2e7d1cff99c301a3dac31adea27f9dd2f9e1f5f52514f4e20b9f6f9ffefcfa",
+        "comparables": "661f27f96af4041907a953bce44dce0c7b04923d311ae504b3b76704a4099edb",
+        "earnings": "85e781d29dbd7cd335f07316ff5fcc28df86d9cd8feec51b19c754b0879dc2a1",
+        "edgar": "faba50584504083cb9308f36f772d9435b0503602fc066ab502c60842855fd41",
+        "fred": "b22199bcf7bf3ce81f09bd3f6f49a4468e2c52c6610c66c53b942937d1cc1dea"
+      }
     }
   ],
   "refresh_plan": {
@@ -81413,7 +81440,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "ASML",
-      "DIS"
+      "DIS",
+      "SHOP.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50724047755",
@@ -81502,12 +81530,22 @@
         "edgar": 2.119,
         "regenerate_report": 0.114,
         "report_pdf": 0.616
+      },
+      "SHOP.TO": {
+        "quant": 0.966,
+        "ai_extract": 2.269,
+        "comparables": 1.467,
+        "earnings": 1.166,
+        "edgar": 0.064,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.566
       }
     },
     "current_ticker": "SHOP.TO",
     "last_progress_at": "2026-12-21T03:55:59.397781+00:00",
     "news_cache_candidates": {
-      "DIS": 23
+      "DIS": 23,
+      "SHOP.TO": 5
     }
   },
   "last_complete_refresh": "2026-12-20T03:34:21.291611+00:00",
