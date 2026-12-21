@@ -1,0 +1,110 @@
+{
+  "ticker": "OTEX.TO",
+  "as_of": "2026-12-20",
+  "tailwinds": [],
+  "headwinds": [],
+  "catalysts": [
+    {
+      "headline": "Open Text (OTEX) Stock May Be A Bargain As $800 Million Sale Looms",
+      "summary": "OpenText may be sold for $800 million, potentially creating a significant acquisition opportunity.",
+      "impact": "high",
+      "horizon": "short",
+      "confidence": 0.6,
+      "companies": [],
+      "event_type": "acquisition",
+      "sentiment": "unknown",
+      "extraction_method": "ai",
+      "date": "2026-12-19",
+      "source": "Yahoo Finance",
+      "pubDate": "Sat, 19 Dec 2026 15:09:56 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0JiZzliNmNFVHlya1Q1S1RrT2RfMlVrOXR3alNjbFhCQ2hPdmRYeXFKMnhfVzU5Q2FUR1ZUYng2LU0wR1NmUVlPNHNjVTl0LWFRdWRQN1RsRDJUQ0U0NEk3dkM1NlN6MVU0bG1sdmRFb2NYTVVXYzh4YUphTHJlaC1UM2lRb0NLMEhiaGlScGo4TUE?oc=5",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ0JiZzliNmNFVHlya1Q1S1RrT2RfMlVrOXR3alNjbFhCQ2hPdmRYeXFKMnhfVzU5Q2FUR1ZUYng2LU0wR1NmUVlPNHNjVTl0LWFRdWRQN1RsRDJUQ0U0NEk3dkM1NlN6MVU0bG1sdmRFb2NYTVVXYzh4YUphTHJlaC1UM2lRb0NLMEhiaGlScGo4TUE?oc=5"
+      ],
+      "publication_freshness": {
+        "age_days": 1,
+        "label": "current_window",
+        "presentation_window_days": 7
+      }
+    }
+  ],
+  "risks": [],
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "irrelevant": [
+    {
+      "headline": "Open Text Corporation (OTEX.TO) Stock Price, News, Quote & History",
+      "reason": "Generic stock price page, no event."
+    },
+    {
+      "headline": "Open Text Corporation (OTEX) Stock Price, News, Quote & History",
+      "reason": "Generic stock price page, no event."
+    }
+  ],
+  "unclassified": [],
+  "extraction_stats": {
+    "unique_headlines": 3,
+    "rule": 0,
+    "ai": 1,
+    "unknown": 0,
+    "irrelevant": 2
+  },
+  "rss_audit": {
+    "raw_items": 3,
+    "unique_headlines": 3,
+    "duplicates_excluded": 0,
+    "invalid_headline_items": 0,
+    "unique_publishers": 2,
+    "unknown_publisher_headlines": 0,
+    "largest_publisher_share_pct": 66.67,
+    "publisher_hhi": 0.5556,
+    "https_link_headlines": 3,
+    "missing_or_insecure_link_headlines": 0,
+    "invalid_publication_dates": 0,
+    "future_publication_dates": 0,
+    "oldest_publication_date": "2026-12-18",
+    "newest_publication_date": "2026-12-19",
+    "oldest_headline_age_days": 2
+  },
+  "publication_freshness_summary": {
+    "reference_date": "2026-12-20",
+    "rss_window_days": 7,
+    "classified_or_unresolved_counts": {
+      "current_window": 1,
+      "historical_context": 0,
+      "outside_rss_window": 0,
+      "future_dated": 0,
+      "unknown_publication_date": 0
+    },
+    "method": "publication date relative to report business date; labels are editorial and do not certify event materiality"
+  },
+  "decision_audit": {
+    "reviewed_classified_items": 1,
+    "flag_count": 1,
+    "flagged_headlines": 1,
+    "by_reason": {
+      "low_uncalibrated_model_confidence": 1
+    },
+    "flags": [
+      {
+        "headline": "Open Text (OTEX) Stock May Be A Bargain As $800 Million Sale Looms",
+        "category": "catalysts",
+        "reason": "low_uncalibrated_model_confidence",
+        "method": "ai"
+      }
+    ],
+    "note": "Flags are heuristic review priorities only; no category was changed and confidence is not calibrated."
+  },
+  "fetched_at": "2026-12-21T04:13:31.200630+00:00",
+  "model": "openai/gpt-oss-20b",
+  "fetch_status": {
+    "stage": "rss_fetch",
+    "status": "ok",
+    "category": null,
+    "retryable": false,
+    "attempts": 2,
+    "url": "https://news.google.com/rss/search?q=OpenText%20OTEX.TO%20stock&hl=en-US&gl=US&ceid=US:en",
+    "items": 3
+  }
+}
