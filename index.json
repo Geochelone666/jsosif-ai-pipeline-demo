@@ -81936,6 +81936,33 @@
         "edgar": "748e4b58d0461f2a9407df065979e185a9fda127e302722f6c92bd9f1a058025",
         "fred": "b22199bcf7bf3ce81f09bd3f6f49a4468e2c52c6610c66c53b942937d1cc1dea"
       }
+    },
+    {
+      "report_id": "20261221T035307Z-c291ab13/GIS",
+      "ticker": "GIS",
+      "generated_at": "2026-12-21T04:05:38.243666+00:00",
+      "as_of": "2026-12-20",
+      "quality": "degraded",
+      "market_as_of": "2026-12-18",
+      "news_as_of": "2026-12-20",
+      "sha256": {
+        "md": "ef63c18735a2b6dc10becf06529214cbfe04dc6901f56ba74da51eb93f05cfb2",
+        "json": "4ba9476609165c46db8274f44abf153d4bed46d5c29636f86858558f9fc2a066",
+        "pdf": "1bdf9cb535b13befee13516141c1d7f7d3542c6d973d71664c92f7ec9bb4b82d"
+      },
+      "md": "archive/20261221T035307Z-c291ab13/GIS/GIS-intelligence-20261220.md",
+      "json": "archive/20261221T035307Z-c291ab13/GIS/GIS-intelligence-20261220.json",
+      "pdf": "archive/20261221T035307Z-c291ab13/GIS/GIS-intelligence-20261220.pdf",
+      "source_sha256": {
+        "quant": "f2ad6b0efaf460348609afdeceeba288765798eabcdf21fdd29a50bd3a916975",
+        "info": "b4a5d1aeb0b48904fef113dc7bb003a9d4ff823d048e4b91a8769de102006436",
+        "ai-intel": "91f305d907c65408079033da7971abcc68a8dae4290536ea64812b438ca222c8",
+        "rss-items": "6c7e6fd7869e76a16423d22f8e2dbb5b4a10c6e983f4c87b588a48b8c5aa4d51",
+        "comparables": "020d5ffa0ef7c51f90018705eb0efae4a64d621038e44517adc8a29136460cfb",
+        "earnings": "d93f74c121031ec739e40d53908ac9018bac0a8451ea4db65728d2b3dcc7b217",
+        "edgar": "a8bcdb49dc0c145fc5773f8b46007ed99f9e7606000c7fc729ee502094dda338",
+        "fred": "b22199bcf7bf3ce81f09bd3f6f49a4468e2c52c6610c66c53b942937d1cc1dea"
+      }
     }
   ],
   "refresh_plan": {
@@ -82141,13 +82168,15 @@
       "CSCO",
       "CSU.TO",
       "ENB",
-      "EW"
+      "EW",
+      "GIS"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50724047755",
     "degraded_tickers": [
       "JWEL.TO",
-      "SYY"
+      "SYY",
+      "GIS"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -82465,6 +82494,15 @@
         "edgar": 2.772,
         "regenerate_report": 0.165,
         "report_pdf": 0.717
+      },
+      "GIS": {
+        "quant": 1.168,
+        "ai_extract": 4.09,
+        "comparables": 1.669,
+        "earnings": 1.167,
+        "edgar": 2.671,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.666
       }
     },
     "current_ticker": "GIS",
@@ -82496,7 +82534,8 @@
       "CSCO": 20,
       "CSU.TO": 1,
       "ENB": 3,
-      "EW": 3
+      "EW": 3,
+      "GIS": 18
     }
   },
   "last_complete_refresh": "2026-12-20T03:34:21.291611+00:00",
