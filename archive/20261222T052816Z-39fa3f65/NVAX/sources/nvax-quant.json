@@ -1,0 +1,200 @@
+{
+  "ticker": "NVAX",
+  "errors": [
+    "warning: marketCap unavailable (N/A)",
+    "warning: trailingPE unavailable (N/A)",
+    "warning: priceToBook unavailable (N/A)",
+    "warning: enterpriseToEbitda unavailable (N/A)",
+    "warning: revenueGrowth unavailable (N/A)",
+    "warning: P/E (trailing) unavailable (N/A)",
+    "warning: P/B unavailable (N/A)",
+    "warning: EV/EBITDA unavailable (N/A)",
+    "warning: Revenue growth (%) unavailable (N/A)",
+    "warning: Forward P/E (estimate) unavailable (N/A)",
+    "warning: Gross margin (%) unavailable (N/A)",
+    "warning: Operating margin (%) unavailable (N/A)",
+    "warning: Return on equity (%) unavailable (N/A)",
+    "warning: Free cash flow yield (%) unavailable (N/A)"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/NVAX/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/NVAX/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 7.559999942779541,
+    "Return 1D (%)": 5.14603452871345,
+    "Return 1W (%)": 3.278685320900654,
+    "Return 1M (%)": 1.2048213536239194,
+    "Return YTD (%)": 12.500002660921727,
+    "Return 1Y (%)": 13.513515255066366,
+    "Annualized volatility (%)": 74.56422103345938,
+    "Max drawdown (%)": -45.86583289840229,
+    "Sharpe (rf=0)": 0.4856390285508814,
+    "Beta vs SPY": 1.8380546650568905,
+    "MA50": 9.176799993515015,
+    "Close vs MA50 (%)": -17.6183424709923,
+    "MA200": 9.163249990940095,
+    "Close vs MA200 (%)": -17.496521973598036,
+    "RSI (14, Wilder)": 42.86993586404899,
+    "MACD (12,26)": -0.476277058541104,
+    "MACD signal (9)": -0.513734243891271,
+    "MACD histogram": 0.037457185350166955,
+    "Downside deviation (rf=0, %)": 44.70838157647034,
+    "Sortino (rf=0)": 0.8099442339554542,
+    "Historical VaR 95% (1D, %)": 6.087485449721005,
+    "Historical ES 95% (1D, %)": 8.377894757659577,
+    "Correlation vs SPY": 0.39076975644153383,
+    "Tracking error vs SPY (%)": 69.90941862796494,
+    "P/E (trailing)": null,
+    "P/B": null,
+    "EV/EBITDA": null,
+    "Revenue growth (%)": null,
+    "Forward P/E (estimate)": null,
+    "Gross margin (%)": null,
+    "Operating margin (%)": null,
+    "Return on equity (%)": null,
+    "Free cash flow yield (%)": null
+  },
+  "as_of": "2026-12-21",
+  "verification": {
+    "base_date": "2025-12-19",
+    "base_close": 6.659999847412109,
+    "end_close": 7.559999942779541,
+    "manual_1Y_pct": 13.513515255066357,
+    "passed": true
+  },
+  "fetched_at": "2026-12-22T05:39:19.190775+00:00",
+  "requested_as_of": "2026-12-21",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "NVAX",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1797917305.5648394
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {
+    "P/E (trailing)": {
+      "status": "undefined",
+      "reason": "undefined: fundamental value is missing or non-finite"
+    },
+    "P/B": {
+      "status": "undefined",
+      "reason": "undefined: fundamental value is missing or non-finite"
+    },
+    "EV/EBITDA": {
+      "status": "undefined",
+      "reason": "undefined: fundamental value is missing or non-finite"
+    },
+    "Revenue growth (%)": {
+      "status": "undefined",
+      "reason": "undefined: fundamental value is missing or non-finite"
+    },
+    "Forward P/E (estimate)": {
+      "status": "undefined",
+      "reason": "undefined: provider did not supply a finite forwardPE"
+    },
+    "Gross margin (%)": {
+      "status": "undefined",
+      "reason": "undefined: provider did not supply a finite grossMargins"
+    },
+    "Operating margin (%)": {
+      "status": "undefined",
+      "reason": "undefined: provider did not supply a finite operatingMargins"
+    },
+    "Return on equity (%)": {
+      "status": "undefined",
+      "reason": "undefined: provider did not supply a finite returnOnEquity"
+    },
+    "Free cash flow yield (%)": {
+      "status": "undefined",
+      "reason": "undefined: free cash flow and market capitalization currency match is unverified"
+    }
+  },
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": null,
+    "financial_currency": null
+  },
+  "history_count": {
+    "NVAX": 307,
+    "SPY": 307
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 307 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 307. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'NVAX'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-21'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
