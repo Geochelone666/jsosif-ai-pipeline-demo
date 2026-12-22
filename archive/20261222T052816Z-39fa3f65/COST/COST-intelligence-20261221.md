@@ -1,0 +1,203 @@
+# COST Intelligence Report
+
+- ticker: **COST**
+- Report as_of: **2026-12-21**
+- Market data as_of: **2026-12-21**
+- Quant sources: https://finance.yahoo.com/quote/COST/history/, https://finance.yahoo.com/quote/SPY/history/, https://finance.yahoo.com/quote/COST/key-statistics/
+- AI analysis snapshot as_of: **2026-12-21**
+- Snapshot note: report rendering uses saved source snapshots with separate observation dates. The daily price bar may be provisional before the listing market closes. Check source dates and availability.
+- Market data fetched_at (UTC): **2026-12-22T05:31:34.684614+00:00**
+- AI status: **Available**
+- AI model (configured): **openai/gpt-oss-20b** (RSS headlines; rule and AI item counts: {'unique_headlines': 17, 'rule': 5, 'ai': 5, 'unknown': 0, 'irrelevant': 7})
+- AI model(s) actually used: **openai/gpt-oss-20b**
+- Verified recent classification reuse: **6** exact headline/source/date matches; prior report **20261221T035307Z-c291ab13/COST** (reused decisions are not new model calls).
+- News classification review flags (heuristic, not confirmed errors): **0**; {}
+- RSS source audit (metadata only, not article fact-checking): 17 unique headlines; 8 named publishers; 8 exact duplicates; 17 HTTPS source links; largest publisher share 29.41%; oldest publication 2026-12-14
+
+## QUANTITATIVE
+
+| Metric | Value |
+|---|---:|
+| Close | 1030.5601 |
+| Return 1D (%) | -1.0048 |
+| Return 1W (%) | -0.5788 |
+| Return 1M (%) | -3.8687 |
+| Return YTD (%) | 23.5893 |
+| Return 1Y (%) | 24.5599 |
+| Annualized volatility (%) | 20.4109 |
+| Beta vs SPY | -0.0995 |
+| Max drawdown (%) | -18.1993 |
+| Sharpe (rf=0) | 1.2193 |
+| Downside deviation (rf=0, %) | 13.5331 |
+| Sortino (rf=0) | 1.8389 |
+| Historical VaR 95% (1D, %) | 2.0429 |
+| Historical ES 95% (1D, %) | 2.6503 |
+| Correlation vs SPY | -0.0773 |
+| Tracking error vs SPY (%) | 26.7941 |
+| P/E (trailing) | N/A |
+| P/B | N/A |
+| EV/EBITDA | N/A |
+| Revenue growth (%) | N/A |
+| Forward P/E (estimate) | N/A |
+| Gross margin (%) | N/A |
+| Operating margin (%) | N/A |
+| Return on equity (%) | N/A |
+| Free cash flow yield (%) | N/A |
+| MA50 | 1029.5607 |
+| Close vs MA50 (%) | 0.0971 |
+| MA200 | 959.8531 |
+| Close vs MA200 (%) | 7.3664 |
+| RSI (14, Wilder) | 44.3197 |
+| MACD (12,26) | -3.0763 |
+| MACD signal (9) | 6.4814 |
+| MACD histogram | -9.5577 |
+
+Methodology: adjusted daily closes (yfinance auto_adjust=True; Stooq fallback if unavailable). 1Y return uses the last trading day on or before the one-year boundary.
+Market data sample: {'COST': 307, 'SPY': 307}.
+Fundamental context (yfinance company info snapshot): forward P/E is an estimate; gross/operating margins and return on equity are provider-reported fractional ratios converted to percentages. Free cash flow yield is computed only when financial and listing currencies are explicitly equal. Vendor fundamentals can be stale and may use different fiscal periods.
+Additional risk measures use a trailing calendar year of observed daily adjusted closes: downside deviation and Sortino use a zero target and sqrt(252) scaling (minimum 20 daily returns); historical one-day 95% VaR/ES use the empirical 5th percentile and tail average (minimum 100 daily returns); correlation and tracking error align asset/SPY return end dates (minimum 20 pairs). Values are historical, not forecasts. SPY comparisons are in each listing's native currency, without FX conversion.
+
+## HOW TO READ THE QUANTITATIVE SECTION
+
+These rule-based bands are judgment choices for this research report, not investment advice.
+
+- **Close**: The latest adjusted closing price is measured in the quoted currency. This value: 1030.5601 -> Price level only; it does not by itself indicate valuation.
+- **Return 1D (%)**: The adjusted closing price change over one trading day is measured as a percentage. This value: -1.0048 -> Adjusted price fell over this period.
+- **Return 1W (%)**: The adjusted closing price change over one week is measured as a percentage. This value: -0.5788 -> Adjusted price fell over this period.
+- **Return 1M (%)**: The adjusted closing price change over one month is measured as a percentage. This value: -3.8687 -> Adjusted price fell over this period.
+- **Return YTD (%)**: The adjusted closing price change over the year to date is measured as a percentage. This value: 23.5893 -> Adjusted price rose over this period.
+- **Return 1Y (%)**: The adjusted closing price change over one year is measured as a percentage. This value: 24.5599 -> Adjusted price rose over this period.
+- **Annualized volatility (%)**: The variability of daily returns is scaled to one year as a percentage. This value: 20.4109 -> Moderate annualized volatility.
+- **Downside deviation (rf=0, %)**: Root-mean-square downside daily return below zero, annualized with 252 trading days; historical, not predictive. This value: 13.5331 -> No interpretation rule is available for this metric.
+- **Sortino (rf=0)**: Mean daily return divided by zero-target downside deviation, scaled by sqrt(252); undefined when downside deviation is zero. This value: 1.8389 -> No interpretation rule is available for this metric.
+- **Historical VaR 95% (1D, %)**: Observed daily loss at the empirical fifth-percentile return, floored at zero; not a maximum loss. This value: 2.0429 -> No interpretation rule is available for this metric.
+- **Historical ES 95% (1D, %)**: Average observed loss in returns at or below the empirical fifth percentile, floored at zero. This value: 2.6503 -> No interpretation rule is available for this metric.
+- **Correlation vs SPY**: Pearson correlation of date-aligned daily asset/SPY returns in the sample; native-currency returns are not converted. This value: -0.0773 -> No interpretation rule is available for this metric.
+- **Tracking error vs SPY (%)**: Annualized sample standard deviation of date-aligned daily asset-minus-SPY returns, in percentage points. This value: 26.7941 -> No interpretation rule is available for this metric.
+- **Beta vs SPY**: Beta estimates how sensitively returns move with the SPY market benchmark. This value: -0.0995 -> Inverse market sensitivity.
+- **Max drawdown (%)**: The largest peak-to-trough price decline in the sampled history is measured as a percentage. This value: -18.1993 -> Moderate peak-to-trough loss magnitude.
+- **Sharpe (rf=0)**: Sharpe measures annualized return per unit of volatility using a zero risk-free rate. This value: 1.2193 -> Strong risk-adjusted return.
+- **RSI (14, Wilder)**: The 14-period relative strength index compares recent gains with losses on a 0 to 100 scale. This value: 44.3197 -> Neutral momentum reading.
+- **MACD histogram**: The difference between MACD and its signal line measures their momentum gap in price units. This value: -9.5577 -> Negative momentum relative to the MACD signal line.
+- **Close vs MA50 (%)**: The closing price distance from its 50-day moving average is measured as a percentage. This value: 0.0971 -> Slightly above the moving-average trend level.
+- **Close vs MA200 (%)**: The closing price distance from its 200-day moving average is measured as a percentage. This value: 7.3664 -> Clearly above the moving-average trend level.
+
+## TAILWINDS
+
+### Costco's Earnings Jumped 26%. Is the Stock a Buy Before 2027?
+- Summary: Costco's Earnings Jumped 26%. Is the Stock a Buy Before 2027?
+- Date: 2026-12-17 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVk1MmVoMzNtUmctcFBZTGlVaElqZndLMXJHclh2ekZuenhYbzY3TGtvWWFxOU5JUEU1VTRxWG9wcmQwWjRZajlaenVDN2pmVk1QeXFpYzgyUnZaX0JXTmpkUUxyLTg1eEw5ZFJvXzZDb1p4MTlYeHZkdzBuSE1rSDFxck04bnJoQl9nT3RYcVJsdFM5ZTUydlRmUFFOUlNhUUE?oc=5>
+
+### Why Costco Stock Beat McDonald’s, 289% To 69%
+- Summary: Costco’s stock outperformed McDonald’s, rising 289% versus 69%.
+- Date: 2026-12-17 | Impact: medium | Horizon: short | Confidence: 0.7
+- Sources: <https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUkyazFjaHdNUEg3Tlg0dGJTblBHR2ZCb3paekhGbjZhSklUU3JTeG1lcjNNUDIxTWxZN3pHdzdxUlNIVXA0RGRUbEQ0eG9WUGlPdjc4dm14SUkyQ2U4U1VfZW1SNnVUODJnU1N6RmtCa1FrZzJ5aXhvODUxT2o1ay16Z1BYNlhzNEZqeFFtQ3dFbDB4X1BCX2ZYT21hSWdmaUwtT0NR?oc=5>
+
+## HEADWINDS
+
+### Costco Stock Cools as Jefferies Downgrades on Valuation. How to Play COST Here.
+- Summary: Costco Stock Cools as Jefferies Downgrades on Valuation. How to Play COST Here.
+- Date: 2026-12-17 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMipwFBVV95cUxQbG9xY0thMDJtQmRBRlVpUThrRnUxVDg3TDFYbFdoel9UdkFva2czYndOMzlwUmVNOXgtUkRTbHJxR0NWSnNLa29OZWNJaVNkb242Z19iSExIUnJZeTVJSjZVQ3B2cHJ5bUJVaEh3c3p6SFJjbXBkckhZbExlOUQwUHhYaGc4NC1DYkwyTXZvenFZQUJUdzVPVllZdmJ6dHpVR29HTXkyQQ?oc=5>
+
+### Costco Stock Gets a Downgrade. Why Its Rally May Have Run Out of Road.
+- Summary: Costco Stock Gets a Downgrade. Why Its Rally May Have Run Out of Road.
+- Date: 2026-12-14 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMiekFVX3lxTE9yNWFpbGc3OWo1ZGFJUmwydkFUUzNMR1pBZnRydXUwQUJmR2hvY1JXRkwxTGd6RGk5YXpiQWtRX0dTUHB4eW95QWlQUEpmTnlDcXVUUnM5TDZMdHc4OC1wVExtUTNjd1oyUjN6blVFS0stbTdLaGVzdnpn?oc=5>
+
+## CATALYSTS
+
+### Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?
+- Summary: Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?
+- Date: 2026-12-21 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMimgFBVV95cUxPM25XeF9YNmZ0bHVtRk84OXBLTG04V0gyWS1ValQxRGlhU1lVOEpqTkdfR0ZRVW5hekhZeC1EdzRoS1BPTnlJSHZYdGpLUnhmbGlDbkhSVURnTW15XzMydG96RmVrU0hGWW5rbVRva19QSW9CVEVpbDFFYUsyV1VCbEI1eVRqTmlQMkJfUHA1U2tjUnRfU3NSNFFB?oc=5>
+
+### Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.
+- Summary: Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.
+- Date: 2026-12-18 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa1pGWklHOThtSzZjVTRfajFFdXY2dVpyVFI1RnZ6b2JURmMzMWJWdFZ5TXhRTW53RENNSERrMWN6QVY1Rzc2SDRYdDgwNHhFWkdfbWxoRktTX2Z5VmllSWYwNmUwQjNpaHJIemktZGFmT0huRW9tNzR0QzQtLVlxNk12Xy1pVkRJV2xfVkFfTWJvOUFEd1hlbmlaQW5VX0hCWVQ1SFVNMHNBd3BDT1RQOGxwWUowZ0g2NzJvT3c3bVpVN3NjUHItSU9iTkh5bFF6QzRCb1l5SnpRQQ?oc=5>
+
+### How Investors Should Play Costco Stock After Its Q1 Earnings Report
+- Summary: Q1 earnings release provides new financial data that could influence investment decisions.
+- Date: 2026-12-16 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTNsZENHVXJkTG9pdjdYUmdMeVV3Rmg4UmdRelU4MndSZVBPRFk4eWlUdGtfMHppVEFoZnQwS0FDX3V4SlFZTU9BUmlKOHJDUUdReW9UY3dnMlo5Y1lmYWNobVU2OS1FRDhUWXJjUkRJZkVONTRzdHZqZDNkS2l2QW1vQnNmZ2N6Zm5Pb25yeGtLbDhUOXVKQlJJSW5aX3lL?oc=5>
+
+### Is Costco (COST)’s Premium Price Tag Still Worth Paying?
+- Summary: Questions the value of Costco’s premium pricing strategy and its impact on investor perception.
+- Date: 2026-12-15 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMimgFBVV95cUxNSFlzZDh3d3ZHNC04UFlONVZsOUFqS1BFVW9MUVdGbW9HYUpLWDNzNm5GcVlEbGp2c2hVcXVPam5SWEtHM0Ftd2NyYzdiazRodVFUbk5hejAwWWpzLVdFVlBkY0stcFJzVk9kRHZDN280MlF0aXpReUd6LUFCdkZVeUc4T09NX09Gc1hSbkFBVGtFYjkteDNMN3VR?oc=5>
+
+### Costco Is Outlining a New Growth Plan. What That Means for COST Stock Investors Here.
+- Summary: Details Costco’s new growth strategy and its potential benefits for shareholders.
+- Date: 2026-12-15 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMixgFBVV95cUxQZzVyckkwUzdaUFF1eDUxOHpEY0wyRllrdHNIakZZQkJIWF9DT3c3eGVpXzNRRDFlWFhCZndTTHlnZWVDbEdTdDlxX3dSWnZPS2Q2a3JCVlJIY2Z4OG5XdmtnTDVPbDI5WC12UGF2MEltYy1JaU4zU1cyVzBBSzdlNkV6Y0lJcDlTUUpJXzF4WEhOMm1PNVJkWnVUejltQ1N1UWptZExyWDg2R1N1cWNIMG9ubVJ6eDg0cGdwUFhyZlczMUlpUVE?oc=5>
+
+### Earnings Beat Tests The Costco Stock Case
+- Summary: Costco reported earnings that exceeded expectations, prompting a positive market reaction.
+- Date: 2026-12-18 | Impact: high | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMingFBVV95cUxNd01jOV92cXJLWlU5REVKYXZDOGdzVF9OckxLRnh5MkdvOVVPNDM1YXNmMkpFUG9tYjI3S2ppck9oT2FEQWJCZ1ZOd1NWT09OYzJJTlhZb0JfWE1aWXYwcklnQnJidEI4TUNlSG13SWNLRm1BUHFKSG05RjlhVTFTT2NxaTV3WHVEbVBvYTFZSHJ6eV9EWDBfRmthazZGQQ?oc=5>
+
+## RISKS
+
+No items in this run
+
+## PEER COMPARABLES
+
+| ticker | P/E | P/B | EV/EBITDA | Revenue growth (%) | Market cap (listing currency) | 1Y return (%) |
+|---|---:|---:|---:|---:|---:|---:|
+| **COST** | **N/A** | **N/A** | **N/A** | **N/A** | **N/A unknown currency** | **24.56** |
+| WMT | N/A | N/A | N/A | N/A | N/A unknown currency | 7.27 |
+| TGT | N/A | N/A | N/A | N/A | N/A unknown currency | 68.07 |
+| BJ | N/A | N/A | N/A | N/A | N/A unknown currency | -1.18 |
+
+Peers fetched as_of: 2026-12-21; COST reuses existing data (market data as_of: 2026-12-21); fundamentals are yfinance info snapshots. 1Y return uses adjusted daily closes relative to the nearest trading day on or before one year earlier; missing values are not interpolated.
+
+## EARNINGS CALENDAR
+
+- Last reported earnings: 2026-12-10
+- Next expected earnings: 2027-03-04 (yfinance; expected dates may change)
+
+## MACRO (FRED)
+
+Fetched as_of: 2026-12-21
+
+| Metric | series_id | Latest value | Observation date |
+|---|---|---:|---|
+| Unemployment rate (%) | UNRATE | 4.00 | 2026-11-01 |
+| Consumer Price Index (1982–1984=100) | CPIAUCSL | 337.20 | 2026-11-01 |
+| Federal funds rate (%) | FEDFUNDS | 3.88 | 2026-11-01 |
+| ISM Manufacturing PMI | NAPM | N/A | N/A |
+
+## LATEST FILING (EDGAR)
+
+- Form: 10-Q
+- Filing date: 2026-12-16
+- Revenue (latest available single quarter): 69,597,000,000.00 USD; period 2025-11-24/2026-02-15; fiscal year/reporting period 2026/Q2
+- Net income (latest available single quarter): 2,514,000,000.00 USD; period 2026-08-31/2026-11-22; fiscal year/reporting period 2027/Q1
+- SEC link: https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm
+
+SEC requests use the configured organization and contact identity; unavailable source data is shown as N/A. Financial values use directly reported periods of approximately three months, without deriving quarters from cumulative values; fiscal year/period labels come from original facts and may refer to later comparative statements.
+
+API documentation: [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), [FRED observations](https://fred.stlouisfed.org/docs/api/fred/series_observations.html).
+
+## SOURCES
+
+- https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVk1MmVoMzNtUmctcFBZTGlVaElqZndLMXJHclh2ekZuenhYbzY3TGtvWWFxOU5JUEU1VTRxWG9wcmQwWjRZajlaenVDN2pmVk1QeXFpYzgyUnZaX0JXTmpkUUxyLTg1eEw5ZFJvXzZDb1p4MTlYeHZkdzBuSE1rSDFxck04bnJoQl9nT3RYcVJsdFM5ZTUydlRmUFFOUlNhUUE?oc=5
+- https://news.google.com/rss/articles/CBMingFBVV95cUxNQzVxdDR5Uk1WZ2JDTmxEcnZtYm52WVcwQklwYWFBQk5BQVZwVzR6My1EbjBNdkhjY2daRlJoLTlRQlpGY29iOVFoZlhSRmNlTXBKc1prTTFNWXJkMnB2MlloRS1EYnVpVi1Kb0tsUjlIemx2MjUySEQ0N0VDMUNUeXZZcnVVY0JMN2tIZml0VzRyNnVDT3hpOWFlR1k0UQ?oc=5
+- https://news.google.com/rss/articles/CBMipgFBVV95cUxOTUkyazFjaHdNUEg3Tlg0dGJTblBHR2ZCb3paekhGbjZhSklUU3JTeG1lcjNNUDIxTWxZN3pHdzdxUlNIVXA0RGRUbEQ0eG9WUGlPdjc4dm14SUkyQ2U4U1VfZW1SNnVUODJnU1N6RmtCa1FrZzJ5aXhvODUxT2o1ay16Z1BYNlhzNEZqeFFtQ3dFbDB4X1BCX2ZYT21hSWdmaUwtT0NR?oc=5
+- https://news.google.com/rss/articles/CBMipwFBVV95cUxQbG9xY0thMDJtQmRBRlVpUThrRnUxVDg3TDFYbFdoel9UdkFva2czYndOMzlwUmVNOXgtUkRTbHJxR0NWSnNLa29OZWNJaVNkb242Z19iSExIUnJZeTVJSjZVQ3B2cHJ5bUJVaEh3c3p6SFJjbXBkckhZbExlOUQwUHhYaGc4NC1DYkwyTXZvenFZQUJUdzVPVllZdmJ6dHpVR29HTXkyQQ?oc=5
+- https://news.google.com/rss/articles/CBMiekFVX3lxTE9yNWFpbGc3OWo1ZGFJUmwydkFUUzNMR1pBZnRydXUwQUJmR2hvY1JXRkwxTGd6RGk5YXpiQWtRX0dTUHB4eW95QWlQUEpmTnlDcXVUUnM5TDZMdHc4OC1wVExtUTNjd1oyUjN6blVFS0stbTdLaGVzdnpn?oc=5
+- https://news.google.com/rss/articles/CBMimgFBVV95cUxPM25XeF9YNmZ0bHVtRk84OXBLTG04V0gyWS1ValQxRGlhU1lVOEpqTkdfR0ZRVW5hekhZeC1EdzRoS1BPTnlJSHZYdGpLUnhmbGlDbkhSVURnTW15XzMydG96RmVrU0hGWW5rbVRva19QSW9CVEVpbDFFYUsyV1VCbEI1eVRqTmlQMkJfUHA1U2tjUnRfU3NSNFFB?oc=5
+- https://news.google.com/rss/articles/CBMirAFBVV95cUxNbVNFWl9sY212ckZMdF96NV9Ob2JIUVB3RG9lb0dqUVFHQV9LSkthc1VXZFhkcTdNM3hCelk5ODdxMUtmRGdEbTF6NnluUV96OGJ4S2w3OTRzWWJpVF9CZ1UyWlpVTXZiNDluTkI1aVJuMUt1WEJNZDgtUnd2aHpreVIzNTIyY1hEQUxTWjRpc24wTnlLYnhMLU44Nk5TLWQzVDdDbDNiTGtRRmtt?oc=5
+- https://news.google.com/rss/articles/CBMi2gFBVV95cUxQa1pGWklHOThtSzZjVTRfajFFdXY2dVpyVFI1RnZ6b2JURmMzMWJWdFZ5TXhRTW53RENNSERrMWN6QVY1Rzc2SDRYdDgwNHhFWkdfbWxoRktTX2Z5VmllSWYwNmUwQjNpaHJIemktZGFmT0huRW9tNzR0QzQtLVlxNk12Xy1pVkRJV2xfVkFfTWJvOUFEd1hlbmlaQW5VX0hCWVQ1SFVNMHNBd3BDT1RQOGxwWUowZ0g2NzJvT3c3bVpVN3NjUHItSU9iTkh5bFF6QzRCb1l5SnpRQQ?oc=5
+- https://news.google.com/rss/articles/CBMioAFBVV95cUxQOTNsZENHVXJkTG9pdjdYUmdMeVV3Rmg4UmdRelU4MndSZVBPRFk4eWlUdGtfMHppVEFoZnQwS0FDX3V4SlFZTU9BUmlKOHJDUUdReW9UY3dnMlo5Y1lmYWNobVU2OS1FRDhUWXJjUkRJZkVONTRzdHZqZDNkS2l2QW1vQnNmZ2N6Zm5Pb25yeGtLbDhUOXVKQlJJSW5aX3lL?oc=5
+- https://news.google.com/rss/articles/CBMimgFBVV95cUxNSFlzZDh3d3ZHNC04UFlONVZsOUFqS1BFVW9MUVdGbW9HYUpLWDNzNm5GcVlEbGp2c2hVcXVPam5SWEtHM0Ftd2NyYzdiazRodVFUbk5hejAwWWpzLVdFVlBkY0stcFJzVk9kRHZDN280MlF0aXpReUd6LUFCdkZVeUc4T09NX09Gc1hSbkFBVGtFYjkteDNMN3VR?oc=5
+- https://news.google.com/rss/articles/CBMixgFBVV95cUxQZzVyckkwUzdaUFF1eDUxOHpEY0wyRllrdHNIakZZQkJIWF9DT3c3eGVpXzNRRDFlWFhCZndTTHlnZWVDbEdTdDlxX3dSWnZPS2Q2a3JCVlJIY2Z4OG5XdmtnTDVPbDI5WC12UGF2MEltYy1JaU4zU1cyVzBBSzdlNkV6Y0lJcDlTUUpJXzF4WEhOMm1PNVJkWnVUejltQ1N1UWptZExyWDg2R1N1cWNIMG9ubVJ6eDg0cGdwUFhyZlczMUlpUVE?oc=5
+- https://news.google.com/rss/articles/CBMingFBVV95cUxNd01jOV92cXJLWlU5REVKYXZDOGdzVF9OckxLRnh5MkdvOVVPNDM1YXNmMkpFUG9tYjI3S2ppck9oT2FEQWJCZ1ZOd1NWT09OYzJJTlhZb0JfWE1aWXYwcklnQnJidEI4TUNlSG13SWNLRm1BUHFKSG05RjlhVTFTT2NxaTV3WHVEbVBvYTFZSHJ6eV9EWDBfRmthazZGQQ?oc=5
+
+## Research notes and limitations
+
+- Daily multi-source research; AI items require human spot checks; RSS coverage is not guaranteed.
+- News classifications use source headlines, with rule-based extraction and the configured AI provider when its daily budget is available.
+- Missing market data or fundamentals are marked N/A; no numbers are fabricated. This report is not investment advice.
