@@ -82584,6 +82584,33 @@
         "edgar": "3214c434e70d7092ff0accae48dcba2b6f7017f49e7125a7864af940aaa6ccc1",
         "fred": "cf9e5f794dd08be7f4f57a8f7a86bb68c6f77d86653c4d7f4e66706e66b4e368"
       }
+    },
+    {
+      "report_id": "20261222T052816Z-39fa3f65/SYY",
+      "ticker": "SYY",
+      "generated_at": "2026-12-22T05:29:59.618986+00:00",
+      "as_of": "2026-12-21",
+      "quality": "ready",
+      "market_as_of": "2026-12-21",
+      "news_as_of": "2026-12-21",
+      "sha256": {
+        "md": "24045407ebc9234c263a15068160101891cf58a3c88034d2232bcd9ef17eed68",
+        "json": "8d68516c2e5629849c555376a7e1e4ce69c0894c0fd164e02c6b6ccbdd164083",
+        "pdf": "ed8d2816f8a855387aa048496468b49a4e81d78e6aa32f3ba5accf1062aab2b9"
+      },
+      "md": "archive/20261222T052816Z-39fa3f65/SYY/SYY-intelligence-20261221.md",
+      "json": "archive/20261222T052816Z-39fa3f65/SYY/SYY-intelligence-20261221.json",
+      "pdf": "archive/20261222T052816Z-39fa3f65/SYY/SYY-intelligence-20261221.pdf",
+      "source_sha256": {
+        "quant": "9804da4519180ad24e1900ebd84ce8c36d0ad494e24c7ab5c16b2960c98a41c6",
+        "info": "461abad311f3f364e717745bfa70659380a3104d7406b1db75de2749b436b3da",
+        "ai-intel": "89cbd7ed7e77e823c5a517f4db366d2c341dd5d2cece579625e8a6f494d30873",
+        "rss-items": "d7e03ae174d9f1e4e79dff00e575f435c2661469a6876e13955a67333e15838e",
+        "comparables": "f18f4860dfb3c2959238fd9f45d9501560d57d565a82870bcd703d7e3d30510a",
+        "earnings": "aa191a438fbfecc260599ec4993de0918fe32c9adf3d25c953213fc7b0d410db",
+        "edgar": "f7859c3eba08049a6d15d513d698bad7394e144d52f9ec4faad582b237139aa0",
+        "fred": "cf9e5f794dd08be7f4f57a8f7a86bb68c6f77d86653c4d7f4e66706e66b4e368"
+      }
     }
   ],
   "refresh_plan": {
@@ -82763,7 +82790,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "GIS",
-      "MSFT"
+      "MSFT",
+      "SYY"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50981040270",
@@ -82852,13 +82880,23 @@
         "edgar": 2.021,
         "regenerate_report": 0.114,
         "report_pdf": 0.466
+      },
+      "SYY": {
+        "quant": 0.967,
+        "ai_extract": 4.587,
+        "comparables": 1.772,
+        "earnings": 0.917,
+        "edgar": 2.523,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.466
       }
     },
     "current_ticker": "SYY",
     "last_progress_at": "2026-12-22T05:29:45.698837+00:00",
     "news_cache_candidates": {
       "GIS": 18,
-      "MSFT": 19
+      "MSFT": 19,
+      "SYY": 13
     }
   },
   "last_complete_refresh": "2026-12-21T03:53:07.230165+00:00",
