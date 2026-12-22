@@ -82908,6 +82908,33 @@
         "edgar": "748e4b58d0461f2a9407df065979e185a9fda127e302722f6c92bd9f1a058025",
         "fred": "cf9e5f794dd08be7f4f57a8f7a86bb68c6f77d86653c4d7f4e66706e66b4e368"
       }
+    },
+    {
+      "report_id": "20261222T052816Z-39fa3f65/GOOGL",
+      "ticker": "GOOGL",
+      "generated_at": "2026-12-22T05:34:29.101252+00:00",
+      "as_of": "2026-12-21",
+      "quality": "ready",
+      "market_as_of": "2026-12-21",
+      "news_as_of": "2026-12-21",
+      "sha256": {
+        "md": "82bf5da44b73377d3f0ac48ae380e0e90b256f370fe6aa551d4cb80cd281edd4",
+        "json": "e1408bbb30853156934c9405513b1997a1f6c601d9d24c0d7c66411af0ccc6f2",
+        "pdf": "e69b6790115d6355404fa2d03828bd51f746f57869f8166baa5f577c5adb2760"
+      },
+      "md": "archive/20261222T052816Z-39fa3f65/GOOGL/GOOGL-intelligence-20261221.md",
+      "json": "archive/20261222T052816Z-39fa3f65/GOOGL/GOOGL-intelligence-20261221.json",
+      "pdf": "archive/20261222T052816Z-39fa3f65/GOOGL/GOOGL-intelligence-20261221.pdf",
+      "source_sha256": {
+        "quant": "a2fb04555c4b6b966da1b15728f0fd9f9bfd0f4d5d4b0f49d1abeebeac50e437",
+        "info": "461abad311f3f364e717745bfa70659380a3104d7406b1db75de2749b436b3da",
+        "ai-intel": "404adaad6e3037911a791bd10f60fdac2cc0be0e2a6db76e56ef76cef01befbe",
+        "rss-items": "25e2d89d110b29cf805d9b15f5af1ed93c3ae2c6fb121d46aa1190170ea7a4ea",
+        "comparables": "9fab1e5a2bc425bb342810fd209bb6bb30cb7f8463d2289a09615eb8f900060a",
+        "earnings": "edf6b46bd03e14cceea2b6f20a2b369ed3cab16df3dedcdad11fc88528ee24b2",
+        "edgar": "d07a86b21e04a792b7e86f5ceb8024014c65bfb1e0d5a097eb427142ed4bed6e",
+        "fred": "cf9e5f794dd08be7f4f57a8f7a86bb68c6f77d86653c4d7f4e66706e66b4e368"
+      }
     }
   ],
   "refresh_plan": {
@@ -83099,7 +83126,8 @@
       "CSU.TO",
       "DIS",
       "ENB",
-      "EW"
+      "EW",
+      "GOOGL"
     ],
     "reused_tickers": [],
     "workflow_run_id": "50981040270",
@@ -83296,6 +83324,15 @@
         "edgar": 2.523,
         "regenerate_report": 0.114,
         "report_pdf": 0.466
+      },
+      "GOOGL": {
+        "quant": 0.917,
+        "ai_extract": 19.441,
+        "comparables": 1.671,
+        "earnings": 1.017,
+        "edgar": 1.971,
+        "regenerate_report": 0.115,
+        "report_pdf": 0.516
       }
     },
     "current_ticker": "GOOGL",
@@ -83314,7 +83351,8 @@
       "CSU.TO": 2,
       "DIS": 24,
       "ENB": 4,
-      "EW": 5
+      "EW": 5,
+      "GOOGL": 23
     }
   },
   "last_complete_refresh": "2026-12-21T03:53:07.230165+00:00",
