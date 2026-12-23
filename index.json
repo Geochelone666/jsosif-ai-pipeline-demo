@@ -83880,6 +83880,33 @@
         "edgar": "83a60fbd7fc7cbb0ebec5389d20330b894de84b4ec4fb7e1f098408af8b08518",
         "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
       }
+    },
+    {
+      "report_id": "20261223T044258Z-fd96427e/MC.PA",
+      "ticker": "MC.PA",
+      "generated_at": "2026-12-23T04:43:22.040239+00:00",
+      "as_of": "2026-12-22",
+      "quality": "ready",
+      "market_as_of": "2026-12-21",
+      "news_as_of": "2026-12-22",
+      "sha256": {
+        "md": "6491e1fee0d3429f912763d16781076617d8f7ff8de078edf01909546654db04",
+        "json": "5cdfda26f1f93993a7c19306139c5d8ba7c6c0c8e5abafd8ae6d31857d7665a9",
+        "pdf": "42aa7ab28f4b9d87a760baddafbc0551543b00df80d6975558d6f0f1b0e286dc"
+      },
+      "md": "archive/20261223T044258Z-fd96427e/MC.PA/MC.PA-intelligence-20261222.md",
+      "json": "archive/20261223T044258Z-fd96427e/MC.PA/MC.PA-intelligence-20261222.json",
+      "pdf": "archive/20261223T044258Z-fd96427e/MC.PA/MC.PA-intelligence-20261222.pdf",
+      "source_sha256": {
+        "quant": "e4912a0286f70107ca1be27f942c707f8e25f8b09cd7ca097773a7000e3effc2",
+        "info": "a936ebadbfbb9e902fff62084f69d6ea99e3c6acec0d37bfd0010d63aa9f1650",
+        "ai-intel": "9dc789e440d15d2cc1458668ccd9a8d7491a9ea96e26e1416b7eeec1112c9534",
+        "rss-items": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "comparables": "1d44c5937dac4cc0e305cd615fa923bb6991e95c06a3634cffdd57572e6015f9",
+        "earnings": "68ecd8122358bf8fb36e8b24abd7780171728f2738dbbdf237ee43450b0f09e6",
+        "edgar": "c3adc003a1afa8354b44bd5c85d3fd7e6871888fe607729ec456f248ace5a5db",
+        "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
+      }
     }
   ],
   "refresh_plan": {
@@ -84057,7 +84084,8 @@
       "XYL"
     ],
     "successful_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "MC.PA"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51249261435",
@@ -84128,10 +84156,22 @@
         "edgar": 0.064,
         "regenerate_report": 0.164,
         "report_pdf": 0.716
+      },
+      "MC.PA": {
+        "quant": 0.966,
+        "ai_extract": 0.615,
+        "comparables": 1.367,
+        "earnings": 1.067,
+        "edgar": 0.064,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.568
       }
     },
     "current_ticker": "MC.PA",
-    "last_progress_at": "2026-12-23T04:43:14.802263+00:00"
+    "last_progress_at": "2026-12-23T04:43:14.802263+00:00",
+    "news_cache_candidates": {
+      "MC.PA": 4
+    }
   },
   "last_complete_refresh": "2026-12-22T05:28:16.122684+00:00",
   "last_complete_business_date": "2026-12-21"
