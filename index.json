@@ -83907,6 +83907,33 @@
         "edgar": "c3adc003a1afa8354b44bd5c85d3fd7e6871888fe607729ec456f248ace5a5db",
         "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
       }
+    },
+    {
+      "report_id": "20261223T044258Z-fd96427e/MCK",
+      "ticker": "MCK",
+      "generated_at": "2026-12-23T04:43:39.890201+00:00",
+      "as_of": "2026-12-22",
+      "quality": "ready",
+      "market_as_of": "2026-12-21",
+      "news_as_of": "2026-12-22",
+      "sha256": {
+        "md": "0bf40f4f8e0e70388f77dc34716fdcda62e6bea61cf608a10d29e3c6088ee4c5",
+        "json": "efbde095aeef65eeacff073bc6c7ecca47a82e49e1970afef8832634e2e11653",
+        "pdf": "9511b4298222f7d4b405f4b0f03600f15725fe544bba4f888610e5cdf058b6ba"
+      },
+      "md": "archive/20261223T044258Z-fd96427e/MCK/MCK-intelligence-20261222.md",
+      "json": "archive/20261223T044258Z-fd96427e/MCK/MCK-intelligence-20261222.json",
+      "pdf": "archive/20261223T044258Z-fd96427e/MCK/MCK-intelligence-20261222.pdf",
+      "source_sha256": {
+        "quant": "eac85c37c99c6f3471dc69306719c622951e746de607b44a1065bd1811da23b4",
+        "info": "cfdee38f02cf6ea7cc843203be7f53bc1a3c01e2e1360c595d8aa632197c5966",
+        "ai-intel": "ecb0edfc822c5cab0dd5fe79dde817823791365cba0ea4a8a4fe4460d36a8bf3",
+        "rss-items": "50bb1c41e08229c71ba14d967d941733877e65c98e9a0f0c7d41de347fd7941b",
+        "comparables": "1b79d2a103383cbe66f3f67b6d2f9db3794e2b2eb5fb05dec53bf07cf01d473e",
+        "earnings": "fb750ca6d7ed6514d8a01080bd2fe4d4a5697a01ac8b963334ec5456fd40e193",
+        "edgar": "69c52771b3db3ac2a77b85a74d975f1ae55850988b49f5a6acfa19af4a65f35a",
+        "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
+      }
     }
   ],
   "refresh_plan": {
@@ -84085,7 +84112,8 @@
     ],
     "successful_tickers": [
       "JWEL.TO",
-      "MC.PA"
+      "MC.PA",
+      "MCK"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51249261435",
@@ -84165,12 +84193,22 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.568
+      },
+      "MCK": {
+        "quant": 0.966,
+        "ai_extract": 6.293,
+        "comparables": 1.368,
+        "earnings": 1.118,
+        "edgar": 2.119,
+        "regenerate_report": 0.115,
+        "report_pdf": 0.616
       }
     },
     "current_ticker": "MCK",
     "last_progress_at": "2026-12-23T04:43:24.716590+00:00",
     "news_cache_candidates": {
-      "MC.PA": 4
+      "MC.PA": 4,
+      "MCK": 10
     }
   },
   "last_complete_refresh": "2026-12-22T05:28:16.122684+00:00",
