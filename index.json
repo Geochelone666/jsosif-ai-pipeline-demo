@@ -84987,6 +84987,33 @@
         "edgar": "a2b6b5948ec9baa3f382a6b330e8395188b81b0ad4515d5d53a419352ffb4b08",
         "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
       }
+    },
+    {
+      "report_id": "20261223T044258Z-fd96427e/DIS",
+      "ticker": "DIS",
+      "generated_at": "2026-12-23T05:06:34.964345+00:00",
+      "as_of": "2026-12-22",
+      "quality": "ready",
+      "market_as_of": "2026-12-21",
+      "news_as_of": "2026-12-22",
+      "sha256": {
+        "md": "b0ec0e19ed4d147b55c5c4d95d6c3ccd4985226de66eebc3ee0d53b9b2532f15",
+        "json": "831ccd0ff462a98624af90dbe19feeebe99aa0d2d0a94ccf847a07ad8f0c60a3",
+        "pdf": "19fde9de33af942bfac6d95ae28b1ef142e72f68ee12396d58276de2bce735c1"
+      },
+      "md": "archive/20261223T044258Z-fd96427e/DIS/DIS-intelligence-20261222.md",
+      "json": "archive/20261223T044258Z-fd96427e/DIS/DIS-intelligence-20261222.json",
+      "pdf": "archive/20261223T044258Z-fd96427e/DIS/DIS-intelligence-20261222.pdf",
+      "source_sha256": {
+        "quant": "829ccd3524ce63d263df4803730fdc52a457bc6d8e99d1654e383858d3bf1029",
+        "info": "d2151866060d6d7154560f939757bb8a2667750ea61a0798f39f672b7f393952",
+        "ai-intel": "f8a03d4674cc0fc90606a19234fcd76099c877b977e55e626c940cc04ad709ef",
+        "rss-items": "70768fa551542f7bb5509e21242f91dd658821828a18647787180d0e09cc0bea",
+        "comparables": "210a37f40f6c710776c993ea7b940a3f9e94a25d547a84f5323f733e1cf69190",
+        "earnings": "af6f7807b6ef71c4a98a89d5ff49d965688ec23efc8ac7cc8fb3b61511390f45",
+        "edgar": "bef43e52ccc9876ab04c9c08599af8046d19afc3912fbcf2ed3acd311bd31a58",
+        "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
+      }
     }
   ],
   "refresh_plan": {
@@ -85205,7 +85232,8 @@
       "COST",
       "CP.TO",
       "CSCO",
-      "CSU.TO"
+      "CSU.TO",
+      "DIS"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51249261435",
@@ -85645,6 +85673,15 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.615
+      },
+      "DIS": {
+        "quant": 0.916,
+        "ai_extract": 37.886,
+        "comparables": 1.167,
+        "earnings": 1.167,
+        "edgar": 2.92,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.667
       }
     },
     "current_ticker": "DIS",
@@ -85690,7 +85727,8 @@
       "COST": 10,
       "CP.TO": 6,
       "CSCO": 18,
-      "CSU.TO": 1
+      "CSU.TO": 1,
+      "DIS": 22
     }
   },
   "last_complete_refresh": "2026-12-22T05:28:16.122684+00:00",
