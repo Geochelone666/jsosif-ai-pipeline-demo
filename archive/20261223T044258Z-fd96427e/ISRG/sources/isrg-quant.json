@@ -1,0 +1,151 @@
+{
+  "ticker": "ISRG",
+  "errors": [
+    "warning: ISRG invalid/missing prices skipped",
+    "warning: SPY invalid/missing prices skipped"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/ISRG/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/ISRG/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 429.8999938964844,
+    "Return 1D (%)": 2.9725272347589815,
+    "Return 1W (%)": 4.764222615373148,
+    "Return 1M (%)": 7.73086256038702,
+    "Return YTD (%)": -24.09421480763192,
+    "Return 1Y (%)": -24.90435902367627,
+    "Annualized volatility (%)": 36.53619621490752,
+    "Max drawdown (%)": -43.99595130529892,
+    "Sharpe (rf=0)": -0.6408793430119968,
+    "Beta vs SPY": 0.8486309650489305,
+    "MA50": 430.14840026855467,
+    "Close vs MA50 (%)": -0.057748993583428554,
+    "MA200": 419.81544921875,
+    "Close vs MA200 (%)": 2.402137581287467,
+    "RSI (14, Wilder)": 55.247286677918304,
+    "MACD (12,26)": -3.886059181933774,
+    "MACD signal (9)": -5.378524087325909,
+    "MACD histogram": 1.4924649053921346,
+    "Downside deviation (rf=0, %)": 27.133060934119136,
+    "Sortino (rf=0)": -0.8629801659024467,
+    "Historical VaR 95% (1D, %)": 3.3750816717858783,
+    "Historical ES 95% (1D, %)": 5.1883284981685325,
+    "Correlation vs SPY": 0.36820414501854887,
+    "Tracking error vs SPY (%)": 34.05398983915251,
+    "P/E (trailing)": 52.20314,
+    "P/B": 9.3601885,
+    "EV/EBITDA": 32.599,
+    "Revenue growth (%)": 21.7,
+    "Forward P/E (estimate)": 34.62588,
+    "Gross margin (%)": 66.642,
+    "Operating margin (%)": 31.702,
+    "Return on equity (%)": 17.932000000000002,
+    "Free cash flow yield (%)": 2.295175817070458
+  },
+  "as_of": "2026-12-21",
+  "verification": {
+    "base_date": "2025-12-19",
+    "base_close": 572.469970703125,
+    "end_close": 429.8999938964844,
+    "manual_1Y_pct": -24.904359023676275,
+    "passed": true
+  },
+  "fetched_at": "2026-12-23T05:08:26.429461+00:00",
+  "requested_as_of": "2026-12-22",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "ISRG",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully; warning: ISRG invalid/missing prices skipped"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully; warning: SPY invalid/missing prices skipped",
+      "cache_hit": true,
+      "observed_at": 1798000987.235105
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "ISRG": 307,
+    "SPY": 307
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 307 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 307. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'ISRG'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-22'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
