@@ -84879,6 +84879,33 @@
         "edgar": "07f143abec44c450fc88ab202c31516890299522e6f1b7b7e2bc867a5d295a7b",
         "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
       }
+    },
+    {
+      "report_id": "20261223T044258Z-fd96427e/COST",
+      "ticker": "COST",
+      "generated_at": "2026-12-23T05:03:38.496263+00:00",
+      "as_of": "2026-12-22",
+      "quality": "ready",
+      "market_as_of": "2026-12-21",
+      "news_as_of": "2026-12-22",
+      "sha256": {
+        "md": "e156a0728324c2fcb6e97e8e6bdcb5a1a34ed6b1f01601c0b4af6bd3f4fc3994",
+        "json": "af774eebb7abebac5f8904b9877d6ef3c5aa63a47a5f109e5a1fbd983b43d66a",
+        "pdf": "b8e682aa121895ff40f7ade0c8cddbb2265601fee726488ea34ac9baa7c94c90"
+      },
+      "md": "archive/20261223T044258Z-fd96427e/COST/COST-intelligence-20261222.md",
+      "json": "archive/20261223T044258Z-fd96427e/COST/COST-intelligence-20261222.json",
+      "pdf": "archive/20261223T044258Z-fd96427e/COST/COST-intelligence-20261222.pdf",
+      "source_sha256": {
+        "quant": "e706c3c5af1871c54de319e101b34f495dab59dd20bb80d83d2f30e3d63de8fb",
+        "info": "3e5419da9a60b62ad517c8654a61612d724a25f5f10d099adfd5f0cebb60164e",
+        "ai-intel": "58df03200554971dbb06d53a1f6994ff77c6cf637c907c7e86638c7dceb05d35",
+        "rss-items": "a241e72ad8f489007f5e15d2666b224c798e10bcc285d133fbcf60fe21bffbd8",
+        "comparables": "09c6c7551e6589f246a34a201c8ae8e9ffdf61a19a809f48c4ef026820435657",
+        "earnings": "8cf7d6edadccda4fd71a152b95014c21932f576f897f9a92013e25881918bc3d",
+        "edgar": "6b8d0975cfa27a9ab6464f15618111c32a81134a4308445a3f5ba4d786198e2a",
+        "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
+      }
     }
   ],
   "refresh_plan": {
@@ -85093,7 +85120,8 @@
       "BMO.TO",
       "BRK-B",
       "CAT",
-      "CNQ.TO"
+      "CNQ.TO",
+      "COST"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51249261435",
@@ -85497,6 +85525,15 @@
         "edgar": 2.923,
         "regenerate_report": 0.115,
         "report_pdf": 0.666
+      },
+      "COST": {
+        "quant": 1.016,
+        "ai_extract": 68.472,
+        "comparables": 1.318,
+        "earnings": 1.117,
+        "edgar": 2.62,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.616
       }
     },
     "current_ticker": "COST",
@@ -85538,7 +85575,8 @@
       "BMO.TO": 6,
       "BRK-B": 15,
       "CAT": 8,
-      "CNQ.TO": 2
+      "CNQ.TO": 2,
+      "COST": 10
     }
   },
   "last_complete_refresh": "2026-12-22T05:28:16.122684+00:00",
