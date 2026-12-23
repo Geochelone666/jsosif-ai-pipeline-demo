@@ -1,0 +1,163 @@
+{
+  "ticker": "SCHW",
+  "errors": [
+    "warning: SCHW invalid/missing prices skipped",
+    "warning: SPY invalid/missing prices skipped",
+    "warning: enterpriseToEbitda unavailable (N/A)",
+    "warning: EV/EBITDA unavailable (N/A)",
+    "warning: Free cash flow yield (%) unavailable (N/A)"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/SCHW/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/SCHW/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 94.04000091552734,
+    "Return 1D (%)": 1.3580536244969466,
+    "Return 1W (%)": 3.295254799902292,
+    "Return 1M (%)": 4.303457293501167,
+    "Return YTD (%)": -4.60936191025657,
+    "Return 1Y (%)": -3.5571843730541897,
+    "Annualized volatility (%)": 26.196076536132963,
+    "Max drawdown (%)": -22.525294285149766,
+    "Sharpe (rf=0)": -0.10715955769828073,
+    "Beta vs SPY": 0.42405930084919363,
+    "MA50": 91.79841583251954,
+    "Close vs MA50 (%)": 2.4418559543526674,
+    "MA200": 95.79880569458008,
+    "Close vs MA200 (%)": -1.8359360185136842,
+    "RSI (14, Wilder)": 56.07039725755057,
+    "MACD (12,26)": -0.15101712099297515,
+    "MACD signal (9)": -0.3441875049266522,
+    "MACD histogram": 0.19317038393367703,
+    "Downside deviation (rf=0, %)": 19.812435316243295,
+    "Sortino (rf=0)": -0.1416867704668723,
+    "Historical VaR 95% (1D, %)": 2.5288636068564867,
+    "Historical ES 95% (1D, %)": 3.9437525261231774,
+    "Correlation vs SPY": 0.2566158469878057,
+    "Tracking error vs SPY (%)": 26.914711104771104,
+    "P/E (trailing)": 16.086588,
+    "P/B": 3.614343,
+    "EV/EBITDA": null,
+    "Revenue growth (%)": 16.900000000000002,
+    "Forward P/E (estimate)": 12.258596,
+    "Gross margin (%)": 97.506,
+    "Operating margin (%)": 51.107,
+    "Return on equity (%)": 21.113001,
+    "Free cash flow yield (%)": null
+  },
+  "as_of": "2026-12-21",
+  "verification": {
+    "base_date": "2025-12-19",
+    "base_close": 97.50856018066406,
+    "end_close": 94.04000091552734,
+    "manual_1Y_pct": -3.557184373054186,
+    "passed": true
+  },
+  "fetched_at": "2026-12-23T04:50:46.454143+00:00",
+  "requested_as_of": "2026-12-22",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "SCHW",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully; warning: SCHW invalid/missing prices skipped"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully; warning: SPY invalid/missing prices skipped",
+      "cache_hit": true,
+      "observed_at": 1798000987.235105
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {
+    "EV/EBITDA": {
+      "status": "undefined",
+      "reason": "undefined: fundamental value is missing or non-finite"
+    },
+    "Free cash flow yield (%)": {
+      "status": "undefined",
+      "reason": "undefined: finite free cash flow and positive market capitalization are required"
+    }
+  },
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "SCHW": 307,
+    "SPY": 307
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 307 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 307. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'SCHW'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-22'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
