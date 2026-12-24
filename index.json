@@ -85203,6 +85203,33 @@
         "edgar": "03ef020248d59ce665e95e6aae8f048cdfe42b0a4406bb5ae1c91074ba5591fb",
         "fred": "c41cd9cecade689f53e29b3a47783c21ed1db516911930c6c22b9d9c689764bb"
       }
+    },
+    {
+      "report_id": "20261224T044910Z-2ea5d964/JWEL.TO",
+      "ticker": "JWEL.TO",
+      "generated_at": "2026-12-24T04:49:21.795433+00:00",
+      "as_of": "2026-12-23",
+      "quality": "degraded",
+      "market_as_of": "2026-12-01",
+      "news_as_of": "2026-12-23",
+      "sha256": {
+        "md": "87059adcb50b6d058445872acc6e8dab5bea7f3e5909f99c1caef87c2d0c5ba5",
+        "json": "7dcebc37b8bd11b88874a9a588a36443fc547dadc188c8896c3b26ceef56c1ba",
+        "pdf": "d895fcb97d8aa301a97107edbf38f28b68e9eadb17c02fb8077d0dbe909f3b44"
+      },
+      "md": "archive/20261224T044910Z-2ea5d964/JWEL.TO/JWEL.TO-intelligence-20261223.md",
+      "json": "archive/20261224T044910Z-2ea5d964/JWEL.TO/JWEL.TO-intelligence-20261223.json",
+      "pdf": "archive/20261224T044910Z-2ea5d964/JWEL.TO/JWEL.TO-intelligence-20261223.pdf",
+      "source_sha256": {
+        "quant": "b48b1c62f16be9af259be0146aea67fed0d060a4dabaeb6634e9bf22fab9f591",
+        "info": "df21587436b7e3916888b28706403ba7ce8c231c4fc5b571127d18fd138b76d3",
+        "ai-intel": "fa691cb1c3e2684e66ea2bc71b3523d7b03526f653cabfbb958035de70f2083f",
+        "rss-items": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "comparables": "f1d8e8acfededf120d998ea6db8df3236ef4bb4b9dddc5ac8ad6d18a0031072b",
+        "earnings": "259a3081cc04e5ab03b2202ac704e86569956c29ab189dfda0862eaf2abdde85",
+        "edgar": "83a60fbd7fc7cbb0ebec5389d20330b894de84b4ec4fb7e1f098408af8b08518",
+        "fred": "4c0d6e836f7e11cc4497e22c8b4e3855f4083d19294b6f9ff854f93ed4766675"
+      }
     }
   ],
   "refresh_plan": {
@@ -85379,10 +85406,14 @@
       "VRTX",
       "XYL"
     ],
-    "successful_tickers": [],
+    "successful_tickers": [
+      "JWEL.TO"
+    ],
     "reused_tickers": [],
     "workflow_run_id": "51512098758",
-    "degraded_tickers": [],
+    "degraded_tickers": [
+      "JWEL.TO"
+    ],
     "failed_tickers": [],
     "failures": [],
     "ai_selected_tickers": [
@@ -85438,7 +85469,17 @@
       "XYL"
     ],
     "ai_deferred_tickers": [],
-    "stage_seconds": {},
+    "stage_seconds": {
+      "JWEL.TO": {
+        "quant": 1.518,
+        "ai_extract": 0.315,
+        "comparables": 1.117,
+        "earnings": 0.866,
+        "edgar": 0.064,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.467
+      }
+    },
     "current_ticker": "JWEL.TO",
     "last_progress_at": "2026-12-24T04:49:14.911203+00:00"
   },
