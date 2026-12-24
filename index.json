@@ -85365,6 +85365,33 @@
         "edgar": "689306436168e86e84392119b214df06db301e2421275806492282f9b449bacc",
         "fred": "4c0d6e836f7e11cc4497e22c8b4e3855f4083d19294b6f9ff854f93ed4766675"
       }
+    },
+    {
+      "report_id": "20261224T044910Z-2ea5d964/TD.TO",
+      "ticker": "TD.TO",
+      "generated_at": "2026-12-24T04:53:46.181129+00:00",
+      "as_of": "2026-12-23",
+      "quality": "ready",
+      "market_as_of": "2026-12-23",
+      "news_as_of": "2026-12-23",
+      "sha256": {
+        "md": "af35e3298e0c8d217bf0312125c2ff7e6a6804865f5b5b2871a4d8fb4d7784c4",
+        "json": "1b8ed5a03eb6b6f71f61cb7fb0e26595813e3b8110c4a0b8ffec6154e6ac195c",
+        "pdf": "45f69b641539fcb042f0c383013074cb5529fc6f3cde822f1cf3fcff13fe28c8"
+      },
+      "md": "archive/20261224T044910Z-2ea5d964/TD.TO/TD.TO-intelligence-20261223.md",
+      "json": "archive/20261224T044910Z-2ea5d964/TD.TO/TD.TO-intelligence-20261223.json",
+      "pdf": "archive/20261224T044910Z-2ea5d964/TD.TO/TD.TO-intelligence-20261223.pdf",
+      "source_sha256": {
+        "quant": "ce5af1259d8b162e6e7f7f4053ac8022d47c93a80e9071a92e8a4758677483a2",
+        "info": "10262193dd4043f5f7108cfb9e111867cd05e086e882da16416a55bf8ba7d1b2",
+        "ai-intel": "08725ace3a52155f0a8b65987926eb671944587748466713306f887ea1053953",
+        "rss-items": "3d471962e0346110f54e1b2ed66f6262b19605715fc13633524a26e3d40c3406",
+        "comparables": "7cc22f980a3fba0d725ab187ea6c176fa381c518be1b1439f428edc30486dd92",
+        "earnings": "1b24b53c5c82ba676982a92c36135715e1416b21b6e67e1f7fb9271b46f444db",
+        "edgar": "fdbad70495d3a20d04a817374040f426c7cc410d49f9120b667b4fa6d7d01276",
+        "fred": "4c0d6e836f7e11cc4497e22c8b4e3855f4083d19294b6f9ff854f93ed4766675"
+      }
     }
   ],
   "refresh_plan": {
@@ -85547,7 +85574,8 @@
       "JPM",
       "SPGI",
       "SYY",
-      "T"
+      "T",
+      "TD.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51512098758",
@@ -85663,6 +85691,15 @@
         "edgar": 2.171,
         "regenerate_report": 0.114,
         "report_pdf": 0.468
+      },
+      "TD.TO": {
+        "quant": 0.816,
+        "ai_extract": 2.22,
+        "comparables": 1.168,
+        "earnings": 0.866,
+        "edgar": 0.064,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
       }
     },
     "current_ticker": "TD.TO",
@@ -85672,7 +85709,8 @@
       "JPM": 22,
       "SPGI": 9,
       "SYY": 14,
-      "T": 21
+      "T": 21,
+      "TD.TO": 3
     }
   },
   "last_complete_refresh": "2026-12-23T04:42:58.275648+00:00",
