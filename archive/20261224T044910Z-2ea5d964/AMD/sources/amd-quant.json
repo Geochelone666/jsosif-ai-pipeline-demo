@@ -1,0 +1,148 @@
+{
+  "ticker": "AMD",
+  "errors": [],
+  "sources": [
+    "https://finance.yahoo.com/quote/AMD/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/AMD/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 487.6199951171875,
+    "Return 1D (%)": 2.5187074467661885,
+    "Return 1W (%)": 7.298928819270256,
+    "Return 1M (%)": 7.533190205489926,
+    "Return YTD (%)": 127.68957171224615,
+    "Return 1Y (%)": 126.9055416316439,
+    "Annualized volatility (%)": 78.34689601425207,
+    "Max drawdown (%)": -37.7290498385494,
+    "Sharpe (rf=0)": 1.4423601002532758,
+    "Beta vs SPY": 3.267859389184428,
+    "MA50": 487.2388006591797,
+    "Close vs MA50 (%)": 0.07823565313191949,
+    "MA200": 456.6966005706787,
+    "Close vs MA200 (%)": 6.771102414133923,
+    "RSI (14, Wilder)": 53.108397664084144,
+    "MACD (12,26)": 0.4806563748063013,
+    "MACD signal (9)": -9.716226558693283,
+    "MACD histogram": 10.196882933499584,
+    "Downside deviation (rf=0, %)": 51.43811750860524,
+    "Sortino (rf=0)": 2.1969007083267527,
+    "Historical VaR 95% (1D, %)": 7.39723245461369,
+    "Historical ES 95% (1D, %)": 10.321445820283508,
+    "Correlation vs SPY": 0.6606235489990945,
+    "Tracking error vs SPY (%)": 68.91709746331165,
+    "P/E (trailing)": 104.192314,
+    "P/B": 11.693245,
+    "EV/EBITDA": 71.181,
+    "Revenue growth (%)": 44.7,
+    "Forward P/E (estimate)": 27.641853,
+    "Gross margin (%)": 56.00000000000001,
+    "Operating margin (%)": 17.820999,
+    "Return on equity (%)": 11.959999999999999,
+    "Free cash flow yield (%)": 0.9116149280319948
+  },
+  "as_of": "2026-12-23",
+  "verification": {
+    "base_date": "2025-12-23",
+    "base_close": 214.89999389648438,
+    "end_close": 487.6199951171875,
+    "manual_1Y_pct": 126.90554163164387,
+    "passed": true
+  },
+  "fetched_at": "2026-12-24T04:56:33.799500+00:00",
+  "requested_as_of": "2026-12-23",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "AMD",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1798087758.6572225
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 251,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "AMD": 309,
+    "SPY": 309
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 309 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 309. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'AMD'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-23'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
