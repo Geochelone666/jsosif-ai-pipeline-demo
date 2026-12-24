@@ -1,0 +1,252 @@
+# ASML Intelligence Report
+
+- ticker: **ASML**
+- Report as_of: **2026-12-23**
+- Market data as_of: **2026-12-23**
+- Quant sources: https://finance.yahoo.com/quote/ASML/history/, https://finance.yahoo.com/quote/SPY/history/, https://finance.yahoo.com/quote/ASML/key-statistics/
+- AI analysis snapshot as_of: **2026-12-23**
+- Snapshot note: report rendering uses saved source snapshots with separate observation dates. The daily price bar may be provisional before the listing market closes. Check source dates and availability.
+- Market data fetched_at (UTC): **2026-12-24T04:58:09.081323+00:00**
+- AI status: **Available**
+- AI model (configured): **openai/gpt-oss-20b** (RSS headlines; rule and AI item counts: {'unique_headlines': 24, 'rule': 3, 'ai': 15, 'unknown': 0, 'irrelevant': 6})
+- AI model(s) actually used: **openai/gpt-oss-20b**
+- Verified recent classification reuse: **12** exact headline/source/date matches; prior report **20261223T044258Z-fd96427e/ASML** (reused decisions are not new model calls).
+- News classification review flags (heuristic, not confirmed errors): **3**; {'directional_claim_without_event_type': 2, 'short_term_price_move_in_structural_risks': 1}
+- RSS source audit (metadata only, not article fact-checking): 24 unique headlines; 15 named publishers; 1 exact duplicates; 24 HTTPS source links; largest publisher share 16.67%; oldest publication 2026-12-16
+
+## QUANTITATIVE
+
+| Metric | Value |
+|---|---:|
+| Close | 1365.0100 |
+| Return 1D (%) | 1.1119 |
+| Return 1W (%) | 2.6740 |
+| Return 1M (%) | -1.3564 |
+| Return YTD (%) | 28.3698 |
+| Return 1Y (%) | 29.3394 |
+| Annualized volatility (%) | 50.8153 |
+| Beta vs SPY | 2.1371 |
+| Max drawdown (%) | -37.1547 |
+| Sharpe (rf=0) | 0.7611 |
+| Downside deviation (rf=0, %) | 34.1180 |
+| Sortino (rf=0) | 1.1336 |
+| Historical VaR 95% (1D, %) | 4.7703 |
+| Historical ES 95% (1D, %) | 6.5918 |
+| Correlation vs SPY | 0.6661 |
+| Tracking error vs SPY (%) | 41.9626 |
+| P/E (trailing) | 33.69 |
+| P/B | 1172.06 |
+| EV/EBITDA | 1794.77 |
+| Revenue growth (%) | 55.20 |
+| Forward P/E (estimate) | 21.32 |
+| Gross margin (%) | 54.34 |
+| Operating margin (%) | 38.55 |
+| Return on equity (%) | 65.64 |
+| Free cash flow yield (%) | N/A |
+| MA50 | 1444.3816 |
+| Close vs MA50 (%) | -5.4952 |
+| MA200 | 1588.4660 |
+| Close vs MA200 (%) | -14.0674 |
+| RSI (14, Wilder) | 49.0750 |
+| MACD (12,26) | -17.7848 |
+| MACD signal (9) | -35.4853 |
+| MACD histogram | 17.7005 |
+
+Methodology: adjusted daily closes (yfinance auto_adjust=True; Stooq fallback if unavailable). 1Y return uses the last trading day on or before the one-year boundary.
+Market data sample: {'ASML': 309, 'SPY': 309}.
+Fundamental context (yfinance company info snapshot): forward P/E is an estimate; gross/operating margins and return on equity are provider-reported fractional ratios converted to percentages. Free cash flow yield is computed only when financial and listing currencies are explicitly equal. Vendor fundamentals can be stale and may use different fiscal periods.
+Additional risk measures use a trailing calendar year of observed daily adjusted closes: downside deviation and Sortino use a zero target and sqrt(252) scaling (minimum 20 daily returns); historical one-day 95% VaR/ES use the empirical 5th percentile and tail average (minimum 100 daily returns); correlation and tracking error align asset/SPY return end dates (minimum 20 pairs). Values are historical, not forecasts. SPY comparisons are in each listing's native currency, without FX conversion.
+
+## HOW TO READ THE QUANTITATIVE SECTION
+
+These rule-based bands are judgment choices for this research report, not investment advice.
+
+- **Close**: The latest adjusted closing price is measured in the quoted currency. This value: 1365.0100 -> Price level only; it does not by itself indicate valuation.
+- **Return 1D (%)**: The adjusted closing price change over one trading day is measured as a percentage. This value: 1.1119 -> Adjusted price rose over this period.
+- **Return 1W (%)**: The adjusted closing price change over one week is measured as a percentage. This value: 2.6740 -> Adjusted price rose over this period.
+- **Return 1M (%)**: The adjusted closing price change over one month is measured as a percentage. This value: -1.3564 -> Adjusted price fell over this period.
+- **Return YTD (%)**: The adjusted closing price change over the year to date is measured as a percentage. This value: 28.3698 -> Adjusted price rose over this period.
+- **Return 1Y (%)**: The adjusted closing price change over one year is measured as a percentage. This value: 29.3394 -> Adjusted price rose over this period.
+- **Annualized volatility (%)**: The variability of daily returns is scaled to one year as a percentage. This value: 50.8153 -> High annualized volatility.
+- **Downside deviation (rf=0, %)**: Root-mean-square downside daily return below zero, annualized with 252 trading days; historical, not predictive. This value: 34.1180 -> No interpretation rule is available for this metric.
+- **Sortino (rf=0)**: Mean daily return divided by zero-target downside deviation, scaled by sqrt(252); undefined when downside deviation is zero. This value: 1.1336 -> No interpretation rule is available for this metric.
+- **Historical VaR 95% (1D, %)**: Observed daily loss at the empirical fifth-percentile return, floored at zero; not a maximum loss. This value: 4.7703 -> No interpretation rule is available for this metric.
+- **Historical ES 95% (1D, %)**: Average observed loss in returns at or below the empirical fifth percentile, floored at zero. This value: 6.5918 -> No interpretation rule is available for this metric.
+- **Correlation vs SPY**: Pearson correlation of date-aligned daily asset/SPY returns in the sample; native-currency returns are not converted. This value: 0.6661 -> No interpretation rule is available for this metric.
+- **Tracking error vs SPY (%)**: Annualized sample standard deviation of date-aligned daily asset-minus-SPY returns, in percentage points. This value: 41.9626 -> No interpretation rule is available for this metric.
+- **Beta vs SPY**: Beta estimates how sensitively returns move with the SPY market benchmark. This value: 2.1371 -> Amplified market sensitivity.
+- **Max drawdown (%)**: The largest peak-to-trough price decline in the sampled history is measured as a percentage. This value: -37.1547 -> Deep peak-to-trough loss magnitude.
+- **Sharpe (rf=0)**: Sharpe measures annualized return per unit of volatility using a zero risk-free rate. This value: 0.7611 -> Modest risk-adjusted return.
+- **Forward P/E (estimate)**: Vendor estimate of price relative to expected future earnings; estimates can change. This value: 21.3235 -> No interpretation rule is available for this metric.
+- **Gross margin (%)**: Gross profit divided by revenue, using the vendor-provided ratio; periods may differ. This value: 54.3370 -> No interpretation rule is available for this metric.
+- **Operating margin (%)**: Operating income divided by revenue, using the vendor-provided ratio. This value: 38.5520 -> No interpretation rule is available for this metric.
+- **Return on equity (%)**: Vendor-reported profit relative to shareholder equity; leverage can affect the ratio. This value: 65.6360 -> Adjusted price rose over this period.
+- **P/E (trailing)**: The share price is divided by trailing earnings per share. This value: 33.6873 -> High trailing earnings multiple under the research bands.
+- **RSI (14, Wilder)**: The 14-period relative strength index compares recent gains with losses on a 0 to 100 scale. This value: 49.0750 -> Neutral momentum reading.
+- **MACD histogram**: The difference between MACD and its signal line measures their momentum gap in price units. This value: 17.7005 -> Positive momentum relative to the MACD signal line.
+- **Close vs MA50 (%)**: The closing price distance from its 50-day moving average is measured as a percentage. This value: -5.4952 -> Clearly below the moving-average trend level.
+- **Close vs MA200 (%)**: The closing price distance from its 200-day moving average is measured as a percentage. This value: -14.0674 -> Clearly below the moving-average trend level.
+
+## TAILWINDS
+
+### ASML Stock Edges Higher; Customers in China Took 23% of Its System Sales
+- Summary: ASML Stock Edges Higher; Customers in China Took 23% of Its System Sales
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMiygFBVV95cUxQNGlJV0thTGFKRXVHSjhIcXJGTmEyUmdrZWRocFhCLUdtZmhDTGNjTzNaNXFzRlZSd2xjRXBVUHdWN1l1UDRWRWc3LW1lVTRNVWFBeGVyWjJFYVBFT0o4SE1LbldJTmRXN0p5dVc2OWNhVGJveHVpSVMwdmRFeERyNlFZZ1REWXZpa1Z4cnF0LXFPZC05X05iWUhqRTBBOXc0eFhWcWRYemtLcjNudWRvQjlwMlo4ckc0a0VSaEstcVZlNkhEbWpyenhB?oc=5>
+
+## HEADWINDS
+
+### ASML Stock Falls 2.7% as House Weighs Curbs on Its China DUV Sales
+- Summary: ASML Stock Falls 2.7% as House Weighs Curbs on Its China DUV Sales
+- Date: 2026-12-21 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjYyRkFfOVhhUURIVFJwazNWSHUwbmxJd2ttTTdiTVRaYTdWeFNvSWVGb05zZ3h3UllYRlNnT2dPbXpDRVZoTXBjVnVoYUF3RjdNRmZtV0VzeGVRNElMUFBjNXVObkRrcDJQWF9JeUpIWGxhVExoVktIR3oyZnRXWGJqOFhINGd5X01NcXhNUU1BWUhnbTA4LWszZnF4czlJWHpDVXJsWFJsQU56WENnczMyWklRQWJ4eG5wS3FwdE1rQkk?oc=5>
+
+### Why Is ASML Stock Falling Tuesday? - ASML Holding (NASDAQ:ASML)
+- Summary: ASML shares decline due to market volatility and investor concerns about earnings outlook.
+- Date: 2026-12-22 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSk9Gd1BjZjZxRnFvVWlhQjRWay1JdFpvakVXUkQ0djJ5dXZnNzNYelcwUVpXZGNOdmNJWWtZVWwyeEh4Y2pYdFlOcHowWGpOWDJpQVhBMmpuQVZFQzJULTNmREF2a1RmX3lid3pzbkI0R0JZV204cHRtd19QOWtSM3AtTkRlTm9XWVk5OG1mSk9VWHNwak9jX2N1anpQSlhuNWpMZmJSdU91eWZPWUNvcXFtS3VOTG1rQjB1UEpYUzNhNkliaml4eXZvTUNEcUJTQlA0cA?oc=5>
+
+### Why is ASML stock sliding today?
+- Summary: ASML shares drop amid broader tech selloff and uncertainty over future demand.
+- Date: 2026-12-22 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMimAFBVV95cUxPODM5X2JpLUlwWTd0Q01IczBfYUhHTjUtWDFKb3FNUGliZ1ltcHVKWGZ3Z3J0WjR3SDQ0Mlg4MVFPek45NWpMWTFONVRkdjN6ZWc1YUh3ekRSbXNLY2gtMkJiM3ZyNUZXUjdiTlNjZlB3VlpJVk0tWncxeTJpbE4xQVdXMDdhTW9wdHNhbG5WelJmU0ZYVlI0MQ?oc=5>
+
+### ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs
+- Summary: Valuation concerns due to China sales restrictions.
+- Date: 2026-12-17 | Impact: medium | Horizon: short | Confidence: 0.7
+- Sources: <https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzZsOTBIbFpKT2ctMHkyaUhuQWJ4VVFjOUhUWjBjc0Rha2hEcEFnVW0talVQMWlsTVM3TnoxR3ZuX3NtazlSdXlaQ3VJUy1PQW8tck9LOXBTTFZ6NXhWVkdvZmwtYVB2ZG1PT1Vnb3lxem9YdlNyZ1pPYThMZHR6aktXRjA2SmRwZ2NGNm9Zc3BRcllxWFU2Z25Paw?oc=5>
+
+### ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia
+- Summary: ASML is lobbying against a U.S. AI chip bill that targeted Nvidia, potentially impacting its regulatory environment.
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5>
+
+### ASML Stock Alert: Why the Match Act Could Be Bad News for ASML and Its Peers
+- Summary: The Match Act is viewed as negative for ASML and peers, posing regulatory challenges.
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.85
+- Sources: <https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVNJekZfcjVJN3Rvck54UFhvUVBmdHhLUl8ydjBNQk9pdVBWNFQ1NWZvLTZCRXpVVjF6azBHWFAtNTVQcHZNNnVJODBMaE51d29XNEMwUWc3ejdxSFI1R3hVekUxUG9EZFduNHFZTHkxelU4Y25oZk0wVFZHZ0pBNkpPczBfSDZUM1RyZWhSNldKTjJjaWRqeG1KRGs1VjZfeDY3emZFZVVPSFdmTmhneTMwbG9Dd0Q2cm84?oc=5>
+
+## CATALYSTS
+
+### ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?
+- Summary: ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUJjNmRLZ05Xb0lYTkMwZ2NTeHAwTDU5SkJzTjR3aS11QUJVRTJnQ0RKdnZMWF91TXJCakxWV2ZFZHVLYlRsNzhueUJka0dpaGJZT2xhUGpJSGluR25uV19zdlFwZ3dnMUFIOS1NeDQ1MGlsZ25TQmdlQWtIeE5CbXNIbkN6VHFlN1BxVDBwLUhhZDdiaDkwSXFB?oc=5>
+
+### What Could Metrology Growth Mean For ASML Holding (ENXTAM:ASML)?
+- Summary: Explores potential growth from metrology advancements for ASML.
+- Date: 2026-12-22 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMimAFBVV95cUxOOE1JVktuQ1RRUkNXWTJsMy1lZTRrZmxkRXAyY29sRWYzczV4SnZ1S0lsZTZZNFk5VGVqempnQzFwQ1FZT1dtWVVlS3JxbEF0djZRSmNuaHRtUFdOVllQQ2lhM2V5cU5LN09KWnBSNVRDUGFLclh5Q3VLd2lLUXoxLUFfU0pqa1QtVEpwZ0NoMDJDcnI2d09mdA?oc=5>
+
+## RISKS
+
+### Why ASML Holding Stock Popped Today
+- Summary: ASML stock surged due to positive market sentiment and strong earnings outlook.
+- Date: 2026-12-16 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMihAFBVV95cUxOR2ltNFF1Y3NVZHgtZUtJLUZwak5RSk8tNVQwTy11SlpuenZxdW9LZ2pNY0tXLU5XLUJtNjhpV3Aybk92ZUhoXzhOUDhES2lUd21ucTlGZUx3Y0RKMFE2UWRFNzRpcnVsOTR5cVFSSjZ0RzZIUmwtZzU0M25XcGRPZUpVUU4?oc=5>
+
+### Nvidia and ASML Stock Fall After Congress Passes the Match Act. Why Beijing May Hold Its Fire.
+- Summary: Congress passed the Match Act, causing ASML shares to drop due to potential export restrictions.
+- Date: 2026-12-22 | Impact: high | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUMyQXQ3SEVEVl9RWXFJQ2lHWWtySkNjS0x6eDJLUTU0M1VRTHVPTFFwbTFabVZVcmFrRTRZZnZsMDJnX01keTZRbUV6MC1TQ05GTVhzdWEwNzFVY0l0THNPQjl2LVhZUi0tVkhacHpoeFRYd3FRdlQ1eU1xamtmOS11bnVQSGRNMzFMaXpBeVBuaW5iMi1Wa1hyYUFPeDBPZktLNA?oc=5>
+
+### ASML warns new U.S. export curbs could deepen chip shortages
+- Summary: ASML cautions that U.S. export curbs could worsen chip shortages.
+- Date: 2026-12-22 | Impact: medium | Horizon: short | Confidence: 0.85
+- Sources: <https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUhjZEJyTXJoaGJvSkdZQ0swN2tncDZ0OG5QSWRKbThsdllPRktDYVY5b05uT2N4ckRUVDIwQnN2QUVCWEtFdklGYmJPc1lzUWhtSDdWWG5rUXRtU25DbWxLZWdoTGJDaTRzZ0pTZ1ZfSjVmWDlFOE9iMk96UTlQNEFSNlQ4SnZsc0N4c1R6WjFlbDF6elNqT3pqSk8?oc=5>
+
+### ASML Says MATCH Act Could Disrupt Chip Supply Chains As Shares Fall After House Vote
+- Summary: ASML warns the Match Act may disrupt supply chains, leading to share decline.
+- Date: 2026-12-22 | Impact: high | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmR5MmhiVGpTYkpjRVhmMXN5RjBvWVVHYV80engtdmNYLU02d3Y0UmFZMFcyWFQyVmJOXy1SVHQ4YTFmb2FDbnJmeXZ6WHkxUEt4SW9KX2s0WEkwc3VUaDlpa2JkQWNKUGNZeWJ4a3BVY3ZHSlQtbXFKVGxnc1pwSmx3VVA0NnpUQVJSdlAyLXFXR1M4ZmxVQm1hTC13MkhIWGlLUGVTVVBmeGZ5bXhJT1FoV0dTRDZzZEJ5Qnd3dm85azJSSHZ0ZzZlWW92YVdlN3RycWxJb0REdmdRNWc?oc=5>
+
+### ASML pushes back against bundled US chip export bill: report
+- Summary: ASML opposes a U.S. export bill bundling its equipment, citing potential restrictions on sales to China and other markets.
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMingFBVV95cUxNaEZwOXVBeDVqWHdIeGFLbVNCS3dMSnF0NWdqU1JHa0RqS2s4cTNMVHlGS25HMDBlWWVVQ3R5cGREd3Z0cmtKRlZkbVdVWlJoZE1JVlVZWTVtOUlEYUZtX25Ea2FmaEItTTRFakRZQVZvRlNSTmxrTjlsZlNVTEIyY1V6RHFpR3F1V0lNSXlVVEJKd01lOE9rN2tNYW95QQ?oc=5>
+
+### Chip equipment stocks face biggest risk from tighter China export curbs (ASML)
+- Summary: Stricter Chinese export controls threaten ASML’s sales, potentially reducing revenue from key markets and impacting future growth.
+- Date: 2026-12-23 | Impact: high | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMirgFBVV95cUxNakhyTHhiWk9XNmJFRUxNc2JNTTA1TjgybERKRUdsYlhmbHpFcGxGQXVuQUVSZGk1Z3ctQ0ZvU0xPZkliLURESVZMNHJwM2Y2X05kU3k0cXdscGlrRF9Uc2xwXzhUZUZDQWx1M1E3aDlJV0JSWTQ1Sml6ck1sclJqNmg3M214SnZkMndBNWhFNlJXSWpHYy1Id0NWODF4OFMzbjI5RmdfMjRSa25ySUE?oc=5>
+
+### ASML sends blunt warning as Congress targets its China business
+- Summary: ASML warns of regulatory pressure on its China operations, signaling potential compliance challenges.
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMihgFBVV95cUxON0FLU1hBNVZBaXJWZUx3RGRiSk1FbWs0ZTBPQi1YU043dFA3czRwMFpoUUpFOENVdHZSRk1MTXlQMHBncEJEaEF0cGdfUTYyTHRid2NPZFBkUEFjNXdhTjB2S0ZJN28xOWV2eEhsNDFoQnpVSGRfMXJHM2UyZzZJVW1CMkhaQQ?oc=5>
+
+### ASML Falls 3.2% as the MATCH Act Clears Congress: Take Profits, or Buy More?
+- Summary: ASML shares dropped 3.2% after MATCH Act passed, reflecting market reaction to regulatory changes.
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMinwFBVV95cUxNSk1FY3BkSmF0WVJ5V1ByNjV5YU10ZldNeWpPTnhkYTlpSVp4cUs2VkFvZEFXMko3UGFsaXlXRXB4alpOSjFRR19VZTczRmQ5UUhRN1ozZW5HSDNkakNCSVdhVzRaX2xZM0dQeGtqRkhCYVI0bnVrYWRSSjhqSTBrR0gycGlmQU00LVZqQXBub3BEUy1KOXo0UVZXN3JhV1k?oc=5>
+
+### ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes
+- Summary: ASML is lobbying to mitigate enforcement of the MATCH Act, aiming to reduce regulatory impact.
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5>
+
+## PEER COMPARABLES
+
+| ticker | P/E | P/B | EV/EBITDA | Revenue growth (%) | Market cap (listing currency) | 1Y return (%) |
+|---|---:|---:|---:|---:|---:|---:|
+| **ASML** | **33.69** | **1,172.06** | **1,794.77** | **55.20** | **526,099,054,592.00 USD** | **29.34** |
+| AMAT | 25.37 | 9.14 | 19.78 | 53.10 | 237,806,977,024.00 USD | 16.69 |
+| LRCX | 27.02 | 16.28 | 22.02 | 54.40 | 226,449,702,912.00 USD | 3.97 |
+| KLAC | 34.88 | 28.09 | 28.03 | 28.90 | 183,157,440,512.00 USD | 11.37 |
+
+Peers fetched as_of: 2026-12-23; ASML reuses existing data (market data as_of: 2026-12-23); fundamentals are yfinance info snapshots. 1Y return uses adjusted daily closes relative to the nearest trading day on or before one year earlier; missing values are not interpolated.
+
+## EARNINGS CALENDAR
+
+- Last reported earnings: 2026-10-14
+- Next expected earnings: 2027-01-27 (yfinance; expected dates may change)
+
+## MACRO (FRED)
+
+Fetched as_of: 2026-12-23
+
+| Metric | series_id | Latest value | Observation date |
+|---|---|---:|---|
+| Unemployment rate (%) | UNRATE | 4.00 | 2026-11-01 |
+| Consumer Price Index (1982–1984=100) | CPIAUCSL | 337.20 | 2026-11-01 |
+| Federal funds rate (%) | FEDFUNDS | 3.88 | 2026-11-01 |
+| ISM Manufacturing PMI | NAPM | N/A | N/A |
+
+## LATEST FILING (EDGAR)
+
+- Form: N/A
+- Filing date: N/A
+- Revenue (latest available single quarter): N/A
+- Net income (latest available single quarter): N/A
+- SEC link: N/A
+
+SEC requests use the configured organization and contact identity; unavailable source data is shown as N/A. Financial values use directly reported periods of approximately three months, without deriving quarters from cumulative values; fiscal year/period labels come from original facts and may refer to later comparative statements.
+
+API documentation: [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), [FRED observations](https://fred.stlouisfed.org/docs/api/fred/series_observations.html).
+
+## SOURCES
+
+- https://news.google.com/rss/articles/CBMiygFBVV95cUxQNGlJV0thTGFKRXVHSjhIcXJGTmEyUmdrZWRocFhCLUdtZmhDTGNjTzNaNXFzRlZSd2xjRXBVUHdWN1l1UDRWRWc3LW1lVTRNVWFBeGVyWjJFYVBFT0o4SE1LbldJTmRXN0p5dVc2OWNhVGJveHVpSVMwdmRFeERyNlFZZ1REWXZpa1Z4cnF0LXFPZC05X05iWUhqRTBBOXc0eFhWcWRYemtLcjNudWRvQjlwMlo4ckc0a0VSaEstcVZlNkhEbWpyenhB?oc=5
+- https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTjYyRkFfOVhhUURIVFJwazNWSHUwbmxJd2ttTTdiTVRaYTdWeFNvSWVGb05zZ3h3UllYRlNnT2dPbXpDRVZoTXBjVnVoYUF3RjdNRmZtV0VzeGVRNElMUFBjNXVObkRrcDJQWF9JeUpIWGxhVExoVktIR3oyZnRXWGJqOFhINGd5X01NcXhNUU1BWUhnbTA4LWszZnF4czlJWHpDVXJsWFJsQU56WENnczMyWklRQWJ4eG5wS3FwdE1rQkk?oc=5
+- https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSk9Gd1BjZjZxRnFvVWlhQjRWay1JdFpvakVXUkQ0djJ5dXZnNzNYelcwUVpXZGNOdmNJWWtZVWwyeEh4Y2pYdFlOcHowWGpOWDJpQVhBMmpuQVZFQzJULTNmREF2a1RmX3lid3pzbkI0R0JZV204cHRtd19QOWtSM3AtTkRlTm9XWVk5OG1mSk9VWHNwak9jX2N1anpQSlhuNWpMZmJSdU91eWZPWUNvcXFtS3VOTG1rQjB1UEpYUzNhNkliaml4eXZvTUNEcUJTQlA0cA?oc=5
+- https://news.google.com/rss/articles/CBMimAFBVV95cUxPODM5X2JpLUlwWTd0Q01IczBfYUhHTjUtWDFKb3FNUGliZ1ltcHVKWGZ3Z3J0WjR3SDQ0Mlg4MVFPek45NWpMWTFONVRkdjN6ZWc1YUh3ekRSbXNLY2gtMkJiM3ZyNUZXUjdiTlNjZlB3VlpJVk0tWncxeTJpbE4xQVdXMDdhTW9wdHNhbG5WelJmU0ZYVlI0MQ?oc=5
+- https://news.google.com/rss/articles/CBMimwFBVV95cUxOYzZsOTBIbFpKT2ctMHkyaUhuQWJ4VVFjOUhUWjBjc0Rha2hEcEFnVW0talVQMWlsTVM3TnoxR3ZuX3NtazlSdXlaQ3VJUy1PQW8tck9LOXBTTFZ6NXhWVkdvZmwtYVB2ZG1PT1Vnb3lxem9YdlNyZ1pPYThMZHR6aktXRjA2SmRwZ2NGNm9Zc3BRcllxWFU2Z25Paw?oc=5
+- https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5
+- https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbVNJekZfcjVJN3Rvck54UFhvUVBmdHhLUl8ydjBNQk9pdVBWNFQ1NWZvLTZCRXpVVjF6azBHWFAtNTVQcHZNNnVJODBMaE51d29XNEMwUWc3ejdxSFI1R3hVekUxUG9EZFduNHFZTHkxelU4Y25oZk0wVFZHZ0pBNkpPczBfSDZUM1RyZWhSNldKTjJjaWRqeG1KRGs1VjZfeDY3emZFZVVPSFdmTmhneTMwbG9Dd0Q2cm84?oc=5
+- https://news.google.com/rss/articles/CBMimgFBVV95cUxNQUJjNmRLZ05Xb0lYTkMwZ2NTeHAwTDU5SkJzTjR3aS11QUJVRTJnQ0RKdnZMWF91TXJCakxWV2ZFZHVLYlRsNzhueUJka0dpaGJZT2xhUGpJSGluR25uV19zdlFwZ3dnMUFIOS1NeDQ1MGlsZ25TQmdlQWtIeE5CbXNIbkN6VHFlN1BxVDBwLUhhZDdiaDkwSXFB?oc=5
+- https://news.google.com/rss/articles/CBMimAFBVV95cUxOOE1JVktuQ1RRUkNXWTJsMy1lZTRrZmxkRXAyY29sRWYzczV4SnZ1S0lsZTZZNFk5VGVqempnQzFwQ1FZT1dtWVVlS3JxbEF0djZRSmNuaHRtUFdOVllQQ2lhM2V5cU5LN09KWnBSNVRDUGFLclh5Q3VLd2lLUXoxLUFfU0pqa1QtVEpwZ0NoMDJDcnI2d09mdA?oc=5
+- https://news.google.com/rss/articles/CBMihAFBVV95cUxOR2ltNFF1Y3NVZHgtZUtJLUZwak5RSk8tNVQwTy11SlpuenZxdW9LZ2pNY0tXLU5XLUJtNjhpV3Aybk92ZUhoXzhOUDhES2lUd21ucTlGZUx3Y0RKMFE2UWRFNzRpcnVsOTR5cVFSSjZ0RzZIUmwtZzU0M25XcGRPZUpVUU4?oc=5
+- https://news.google.com/rss/articles/CBMipAFBVV95cUxQbUMyQXQ3SEVEVl9RWXFJQ2lHWWtySkNjS0x6eDJLUTU0M1VRTHVPTFFwbTFabVZVcmFrRTRZZnZsMDJnX01keTZRbUV6MC1TQ05GTVhzdWEwNzFVY0l0THNPQjl2LVhZUi0tVkhacHpoeFRYd3FRdlQ1eU1xamtmOS11bnVQSGRNMzFMaXpBeVBuaW5iMi1Wa1hyYUFPeDBPZktLNA?oc=5
+- https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUhjZEJyTXJoaGJvSkdZQ0swN2tncDZ0OG5QSWRKbThsdllPRktDYVY5b05uT2N4ckRUVDIwQnN2QUVCWEtFdklGYmJPc1lzUWhtSDdWWG5rUXRtU25DbWxLZWdoTGJDaTRzZ0pTZ1ZfSjVmWDlFOE9iMk96UTlQNEFSNlQ4SnZsc0N4c1R6WjFlbDF6elNqT3pqSk8?oc=5
+- https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTmR5MmhiVGpTYkpjRVhmMXN5RjBvWVVHYV80engtdmNYLU02d3Y0UmFZMFcyWFQyVmJOXy1SVHQ4YTFmb2FDbnJmeXZ6WHkxUEt4SW9KX2s0WEkwc3VUaDlpa2JkQWNKUGNZeWJ4a3BVY3ZHSlQtbXFKVGxnc1pwSmx3VVA0NnpUQVJSdlAyLXFXR1M4ZmxVQm1hTC13MkhIWGlLUGVTVVBmeGZ5bXhJT1FoV0dTRDZzZEJ5Qnd3dm85azJSSHZ0ZzZlWW92YVdlN3RycWxJb0REdmdRNWc?oc=5
+- https://news.google.com/rss/articles/CBMingFBVV95cUxNaEZwOXVBeDVqWHdIeGFLbVNCS3dMSnF0NWdqU1JHa0RqS2s4cTNMVHlGS25HMDBlWWVVQ3R5cGREd3Z0cmtKRlZkbVdVWlJoZE1JVlVZWTVtOUlEYUZtX25Ea2FmaEItTTRFakRZQVZvRlNSTmxrTjlsZlNVTEIyY1V6RHFpR3F1V0lNSXlVVEJKd01lOE9rN2tNYW95QQ?oc=5
+- https://news.google.com/rss/articles/CBMirgFBVV95cUxNakhyTHhiWk9XNmJFRUxNc2JNTTA1TjgybERKRUdsYlhmbHpFcGxGQXVuQUVSZGk1Z3ctQ0ZvU0xPZkliLURESVZMNHJwM2Y2X05kU3k0cXdscGlrRF9Uc2xwXzhUZUZDQWx1M1E3aDlJV0JSWTQ1Sml6ck1sclJqNmg3M214SnZkMndBNWhFNlJXSWpHYy1Id0NWODF4OFMzbjI5RmdfMjRSa25ySUE?oc=5
+- https://news.google.com/rss/articles/CBMihgFBVV95cUxON0FLU1hBNVZBaXJWZUx3RGRiSk1FbWs0ZTBPQi1YU043dFA3czRwMFpoUUpFOENVdHZSRk1MTXlQMHBncEJEaEF0cGdfUTYyTHRid2NPZFBkUEFjNXdhTjB2S0ZJN28xOWV2eEhsNDFoQnpVSGRfMXJHM2UyZzZJVW1CMkhaQQ?oc=5
+- https://news.google.com/rss/articles/CBMinwFBVV95cUxNSk1FY3BkSmF0WVJ5V1ByNjV5YU10ZldNeWpPTnhkYTlpSVp4cUs2VkFvZEFXMko3UGFsaXlXRXB4alpOSjFRR19VZTczRmQ5UUhRN1ozZW5HSDNkakNCSVdhVzRaX2xZM0dQeGtqRkhCYVI0bnVrYWRSSjhqSTBrR0gycGlmQU00LVZqQXBub3BEUy1KOXo0UVZXN3JhV1k?oc=5
+- https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa2pIcFI2U3RfcHlwcUhUeDVOajlKOXRaa1NMNVpqNkRhVEpKTlV3T21DWlB0SjFrYk54b0pGSWdIdnhjTDcwYzdqeUozZ0EtZ1lCc2ZhYUxPMm5tT3B6eUJucWZRQ2pydWZQd1JhcG9DVEx6alB6OGxIdE5SbFNYQXI5YnJDWTFKMnRmQXg4cmZqQkJVMjdaZDBkaEU3dGw4UWw3MWo4T3pZcWh6Undtdk10cTZRa3VLZGVvX0psc2tlNzZLbzZSbjFZekpDNWE3Zjdxd0psTGtfMHVtV0gzNEVraGlCOE0?oc=5
+
+## Research notes and limitations
+
+- Daily multi-source research; AI items require human spot checks; RSS coverage is not guaranteed.
+- News classifications use source headlines, with rule-based extraction and the configured AI provider when its daily budget is available.
+- Missing market data or fundamentals are marked N/A; no numbers are fabricated. This report is not investment advice.
