@@ -1,0 +1,156 @@
+{
+  "ticker": "GIS",
+  "errors": [
+    "warning: trailingPE unavailable (N/A)",
+    "warning: P/E (trailing) unavailable (N/A)"
+  ],
+  "sources": [
+    "https://finance.yahoo.com/quote/GIS/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/GIS/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 30.25,
+    "Return 1D (%)": -0.23086970820836994,
+    "Return 1W (%)": -0.13205980296566722,
+    "Return 1M (%)": -13.743939939456496,
+    "Return YTD (%)": -30.458019866215636,
+    "Return 1Y (%)": -30.666767855970313,
+    "Annualized volatility (%)": 31.581687489805947,
+    "Max drawdown (%)": -35.624215299177884,
+    "Sharpe (rf=0)": -1.006862360730129,
+    "Beta vs SPY": -0.3501294988140178,
+    "MA50": 33.46880001068115,
+    "Close vs MA50 (%)": -9.617315259746118,
+    "MA200": 34.47605278015137,
+    "Close vs MA200 (%)": -12.257936855765584,
+    "RSI (14, Wilder)": 33.34261837057056,
+    "MACD (12,26)": -1.1152544834512774,
+    "MACD signal (9)": -0.9108112974837898,
+    "MACD histogram": -0.20444318596748767,
+    "Downside deviation (rf=0, %)": 22.377866234899894,
+    "Sortino (rf=0)": -1.4209760701954364,
+    "Historical VaR 95% (1D, %)": 3.03494641851888,
+    "Historical ES 95% (1D, %)": 3.9672804419391396,
+    "Correlation vs SPY": -0.17559245664758583,
+    "Tracking error vs SPY (%)": 37.73491252697087,
+    "P/E (trailing)": null,
+    "P/B": 1.9174696,
+    "EV/EBITDA": 9.02,
+    "Revenue growth (%)": -4.1000000000000005,
+    "Forward P/E (estimate)": 9.945684,
+    "Gross margin (%)": 32.824,
+    "Operating margin (%)": 14.503,
+    "Return on equity (%)": -5.2010003,
+    "Free cash flow yield (%)": 4.992683861228994
+  },
+  "as_of": "2026-12-23",
+  "verification": {
+    "base_date": "2025-12-23",
+    "base_close": 43.6298713684082,
+    "end_close": 30.25,
+    "manual_1Y_pct": -30.666767855970317,
+    "passed": true
+  },
+  "fetched_at": "2026-12-24T05:04:54.367369+00:00",
+  "requested_as_of": "2026-12-23",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "GIS",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1798087758.6572225
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 251,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {
+    "P/E (trailing)": {
+      "status": "undefined",
+      "reason": "undefined: fundamental value is missing or non-finite"
+    }
+  },
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "GIS": 309,
+    "SPY": 309
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 309 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 309. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'GIS'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-23'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
