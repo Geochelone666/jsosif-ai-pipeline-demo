@@ -85392,6 +85392,33 @@
         "edgar": "fdbad70495d3a20d04a817374040f426c7cc410d49f9120b667b4fa6d7d01276",
         "fred": "4c0d6e836f7e11cc4497e22c8b4e3855f4083d19294b6f9ff854f93ed4766675"
       }
+    },
+    {
+      "report_id": "20261224T044910Z-2ea5d964/TMC",
+      "ticker": "TMC",
+      "generated_at": "2026-12-24T04:54:04.699750+00:00",
+      "as_of": "2026-12-23",
+      "quality": "ready",
+      "market_as_of": "2026-12-22",
+      "news_as_of": "2026-12-23",
+      "sha256": {
+        "md": "2fa315721257a3d7a4fe7e050e7a849eb2fd217d7358fb25cf4e8838dc300e21",
+        "json": "c6a844ed08e3a3113c7c6419ef7e91e10652e3c05923590a00a174a405846e4f",
+        "pdf": "d7fad42374505c3d0001f4707d0928aeb50464b784a3de568e19f2a968d7e0e6"
+      },
+      "md": "archive/20261224T044910Z-2ea5d964/TMC/TMC-intelligence-20261223.md",
+      "json": "archive/20261224T044910Z-2ea5d964/TMC/TMC-intelligence-20261223.json",
+      "pdf": "archive/20261224T044910Z-2ea5d964/TMC/TMC-intelligence-20261223.pdf",
+      "source_sha256": {
+        "quant": "5294c8fd4de70612fdac46b7fcabe56c23863df7fed8ce4fa6b02e8fd77e147f",
+        "info": "63e9025c73a129b3352e9f3126e0b41d4bf0697d4d2aa23187dc8998316f9fac",
+        "ai-intel": "888e2be795885c073115d16562f68f54e3f172ea2229a1a738d023021cfa29d6",
+        "rss-items": "c9f83362eade16dea0116348ec9eb8f94f3c490eb4647f79b342986ac5703827",
+        "comparables": "bd5dd7d6a007d93e2a9260bca32aeaaafe0894f6f87026e8a0c2b2b89c292a15",
+        "earnings": "17ba7774cffa95123cbc4d1f134c00dacd23830d30281c5d123a284bba320f04",
+        "edgar": "42a3cb93fc6de3760afac99c1c28e3a57374ebfca491329c46a5f52659fa7dd9",
+        "fred": "4c0d6e836f7e11cc4497e22c8b4e3855f4083d19294b6f9ff854f93ed4766675"
+      }
     }
   ],
   "refresh_plan": {
@@ -85575,7 +85602,8 @@
       "SPGI",
       "SYY",
       "T",
-      "TD.TO"
+      "TD.TO",
+      "TMC"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51512098758",
@@ -85700,6 +85728,15 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
+      },
+      "TMC": {
+        "quant": 0.715,
+        "ai_extract": 7.838,
+        "comparables": 1.117,
+        "earnings": 0.916,
+        "edgar": 2.321,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.466
       }
     },
     "current_ticker": "TMC",
@@ -85710,7 +85747,8 @@
       "SPGI": 9,
       "SYY": 14,
       "T": 21,
-      "TD.TO": 3
+      "TD.TO": 3,
+      "TMC": 16
     }
   },
   "last_complete_refresh": "2026-12-23T04:42:58.275648+00:00",
