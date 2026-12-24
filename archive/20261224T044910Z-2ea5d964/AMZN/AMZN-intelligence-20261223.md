@@ -1,0 +1,225 @@
+# AMZN Intelligence Report
+
+- ticker: **AMZN**
+- Report as_of: **2026-12-23**
+- Market data as_of: **2026-12-23**
+- Quant sources: https://finance.yahoo.com/quote/AMZN/history/, https://finance.yahoo.com/quote/SPY/history/, https://finance.yahoo.com/quote/AMZN/key-statistics/
+- AI analysis snapshot as_of: **2026-12-23**
+- Snapshot note: report rendering uses saved source snapshots with separate observation dates. The daily price bar may be provisional before the listing market closes. Check source dates and availability.
+- Market data fetched_at (UTC): **2026-12-24T04:57:47.198805+00:00**
+- AI status: **Available**
+- AI model (configured): **openai/gpt-oss-20b** (RSS headlines; rule and AI item counts: {'unique_headlines': 24, 'rule': 2, 'ai': 11, 'unknown': 0, 'irrelevant': 11})
+- AI model(s) actually used: **openai/gpt-oss-20b**
+- Verified recent classification reuse: **14** exact headline/source/date matches; prior report **20261223T044258Z-fd96427e/AMZN** (reused decisions are not new model calls).
+- News classification review flags (heuristic, not confirmed errors): **4**; {'low_uncalibrated_model_confidence': 4}
+- RSS source audit (metadata only, not article fact-checking): 24 unique headlines; 13 named publishers; 1 exact duplicates; 24 HTTPS source links; largest publisher share 25.0%; oldest publication 2026-12-17
+
+## QUANTITATIVE
+
+| Metric | Value |
+|---|---:|
+| Close | 273.2400 |
+| Return 1D (%) | 0.1503 |
+| Return 1W (%) | 9.1694 |
+| Return 1M (%) | 6.9893 |
+| Return YTD (%) | 18.3779 |
+| Return 1Y (%) | 17.7048 |
+| Annualized volatility (%) | 35.0121 |
+| Beta vs SPY | 1.2192 |
+| Max drawdown (%) | -19.6419 |
+| Sharpe (rf=0) | 0.6388 |
+| Downside deviation (rf=0, %) | 21.5563 |
+| Sortino (rf=0) | 1.0376 |
+| Historical VaR 95% (1D, %) | 3.2284 |
+| Historical ES 95% (1D, %) | 4.1300 |
+| Correlation vs SPY | 0.5515 |
+| Tracking error vs SPY (%) | 29.4110 |
+| P/E (trailing) | 22.09 |
+| P/B | 4.81 |
+| EV/EBITDA | 17.12 |
+| Revenue growth (%) | 12.10 |
+| Forward P/E (estimate) | 25.00 |
+| Gross margin (%) | 51.37 |
+| Operating margin (%) | 13.09 |
+| Return on equity (%) | 27.42 |
+| Free cash flow yield (%) | -1.18 |
+| MA50 | 257.2956 |
+| Close vs MA50 (%) | 6.1969 |
+| MA200 | 250.5805 |
+| Close vs MA200 (%) | 9.0428 |
+| RSI (14, Wilder) | 63.0281 |
+| MACD (12,26) | 2.9667 |
+| MACD signal (9) | 0.7832 |
+| MACD histogram | 2.1836 |
+
+Methodology: adjusted daily closes (yfinance auto_adjust=True; Stooq fallback if unavailable). 1Y return uses the last trading day on or before the one-year boundary.
+Market data sample: {'AMZN': 309, 'SPY': 309}.
+Fundamental context (yfinance company info snapshot): forward P/E is an estimate; gross/operating margins and return on equity are provider-reported fractional ratios converted to percentages. Free cash flow yield is computed only when financial and listing currencies are explicitly equal. Vendor fundamentals can be stale and may use different fiscal periods.
+Additional risk measures use a trailing calendar year of observed daily adjusted closes: downside deviation and Sortino use a zero target and sqrt(252) scaling (minimum 20 daily returns); historical one-day 95% VaR/ES use the empirical 5th percentile and tail average (minimum 100 daily returns); correlation and tracking error align asset/SPY return end dates (minimum 20 pairs). Values are historical, not forecasts. SPY comparisons are in each listing's native currency, without FX conversion.
+
+## HOW TO READ THE QUANTITATIVE SECTION
+
+These rule-based bands are judgment choices for this research report, not investment advice.
+
+- **Close**: The latest adjusted closing price is measured in the quoted currency. This value: 273.2400 -> Price level only; it does not by itself indicate valuation.
+- **Return 1D (%)**: The adjusted closing price change over one trading day is measured as a percentage. This value: 0.1503 -> Adjusted price rose over this period.
+- **Return 1W (%)**: The adjusted closing price change over one week is measured as a percentage. This value: 9.1694 -> Adjusted price rose over this period.
+- **Return 1M (%)**: The adjusted closing price change over one month is measured as a percentage. This value: 6.9893 -> Adjusted price rose over this period.
+- **Return YTD (%)**: The adjusted closing price change over the year to date is measured as a percentage. This value: 18.3779 -> Adjusted price rose over this period.
+- **Return 1Y (%)**: The adjusted closing price change over one year is measured as a percentage. This value: 17.7048 -> Adjusted price rose over this period.
+- **Annualized volatility (%)**: The variability of daily returns is scaled to one year as a percentage. This value: 35.0121 -> Moderate annualized volatility.
+- **Downside deviation (rf=0, %)**: Root-mean-square downside daily return below zero, annualized with 252 trading days; historical, not predictive. This value: 21.5563 -> No interpretation rule is available for this metric.
+- **Sortino (rf=0)**: Mean daily return divided by zero-target downside deviation, scaled by sqrt(252); undefined when downside deviation is zero. This value: 1.0376 -> No interpretation rule is available for this metric.
+- **Historical VaR 95% (1D, %)**: Observed daily loss at the empirical fifth-percentile return, floored at zero; not a maximum loss. This value: 3.2284 -> No interpretation rule is available for this metric.
+- **Historical ES 95% (1D, %)**: Average observed loss in returns at or below the empirical fifth percentile, floored at zero. This value: 4.1300 -> No interpretation rule is available for this metric.
+- **Correlation vs SPY**: Pearson correlation of date-aligned daily asset/SPY returns in the sample; native-currency returns are not converted. This value: 0.5515 -> No interpretation rule is available for this metric.
+- **Tracking error vs SPY (%)**: Annualized sample standard deviation of date-aligned daily asset-minus-SPY returns, in percentage points. This value: 29.4110 -> No interpretation rule is available for this metric.
+- **Beta vs SPY**: Beta estimates how sensitively returns move with the SPY market benchmark. This value: 1.2192 -> Broadly tracks market sensitivity.
+- **Max drawdown (%)**: The largest peak-to-trough price decline in the sampled history is measured as a percentage. This value: -19.6419 -> Moderate peak-to-trough loss magnitude.
+- **Sharpe (rf=0)**: Sharpe measures annualized return per unit of volatility using a zero risk-free rate. This value: 0.6388 -> Modest risk-adjusted return.
+- **Forward P/E (estimate)**: Vendor estimate of price relative to expected future earnings; estimates can change. This value: 24.9960 -> No interpretation rule is available for this metric.
+- **Gross margin (%)**: Gross profit divided by revenue, using the vendor-provided ratio; periods may differ. This value: 51.3740 -> No interpretation rule is available for this metric.
+- **Operating margin (%)**: Operating income divided by revenue, using the vendor-provided ratio. This value: 13.0870 -> No interpretation rule is available for this metric.
+- **Return on equity (%)**: Vendor-reported profit relative to shareholder equity; leverage can affect the ratio. This value: 27.4160 -> Adjusted price rose over this period.
+- **Free cash flow yield (%)**: Free cash flow divided by market capitalization, only when both reported currencies match. This value: -1.1755 -> No interpretation rule is available for this metric.
+- **P/E (trailing)**: The share price is divided by trailing earnings per share. This value: 22.0889 -> Moderate trailing earnings multiple under the research bands.
+- **RSI (14, Wilder)**: The 14-period relative strength index compares recent gains with losses on a 0 to 100 scale. This value: 63.0281 -> Neutral momentum reading.
+- **MACD histogram**: The difference between MACD and its signal line measures their momentum gap in price units. This value: 2.1836 -> Positive momentum relative to the MACD signal line.
+- **Close vs MA50 (%)**: The closing price distance from its 50-day moving average is measured as a percentage. This value: 6.1969 -> Clearly above the moving-average trend level.
+- **Close vs MA200 (%)**: The closing price distance from its 200-day moving average is measured as a percentage. This value: 9.0428 -> Clearly above the moving-average trend level.
+
+## TAILWINDS
+
+### Amazon Stock Edges Higher Tuesday: What's Going On?
+- Summary: Amazon Stock Edges Higher Tuesday: What's Going On?
+- Date: 2026-12-22 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnVpOUVVRk1vUl9MMFJ3QTRweWlOVENqbzV5MXJabmF5cTJGWlk3ckpXVDlwOTFLcUtxRWNqTldYVXl2RGRkWjdHUHNpLThqRndEVTh0TE1FNFZYU1kyM3dKWUpJVEpDb0drc3l4cmVBa1p0Z1l3LXFfaEZ4a0tYajNZSW92ZWhrM3o0M0htWDB5VGtTcG9ZbGVuRGdValJOamp1N1h3Rm9kSUVZbWc?oc=5>
+
+### Amazon Stock Just Flashed a Rare Signal That Typically Signals a Big Move Higher
+- Summary: Amazon Stock Just Flashed a Rare Signal That Typically Signals a Big Move Higher
+- Date: 2026-12-18 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjFNSkxXYzFibGxFTTV3WlJwcmFlVDdEMlVvem00ZGowV2VKekhDd3JqdjJiWTZocjNSZkM3ZHExNnpidGgyZEoyZTI5ZTFrcHpGMHM5RnRKVjZCNEIxX0RhQ1FiU2dDSEpHTVdYTnduTGZ3MVBjQ2NjR0k4cDFVLW9IV3REUGs4UlZTTFo0cDdLLXdSTlpaVF9Law?oc=5>
+
+### Amazon.com (AMZN), Why Is It Getting Fresh Attention Today?
+- Summary: Amazon receives increased media focus, potentially boosting investor interest.
+- Date: 2026-12-22 | Impact: medium | Horizon: short | Confidence: 0.6
+- Sources: <https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3hrSHl6NVFXbUd6UThiMm53dkxmdmk5MFp0Ym1tLUNvRWJ1VVg1UmdicHNvcjlhbEdsSmphLTM1RVlOaklLRk5lbnl5UC1oa01VYkplcV84NUFwaVZKdHFqMUo2NHFLa2lWb2ZsZXM5QW1ybTVWVjN3WDFjSG9EV3N1Y1Zzam9iNTU1QUJMd0dVQTFCVDMw?oc=5>
+
+### Amazon ends ban on outside AI shopping bots with Instinct (AMZN)
+- Summary: Amazon lifts ban on third‑party AI shopping bots, enabling Instinct integration.
+- Date: 2026-12-21 | Impact: medium | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMimwFBVV95cUxQREh4RGk4bWNlNVdQeVM1VzVOU2RaamdQYkZtbUU4Q1M5bDA3eUZVREV4ZlUwY0gwY3ZpZXVic1VfUWtLa3Vpb3ZoRXdQekw1cXk1SVdRUGtjZ0xuNGg2aGl6dHRXOWtpbmJRM3RCa2RMck8yRmhVTUJ0dS1SOTFtYVlYNXh2eVAxNm5Uck1WRXNEenAydFp1N0VZVQ?oc=5>
+
+### Amazon: Getting Ready To Steal Nvidia's Thunder (AMZN)
+- Summary: Amazon signals intent to launch AI product competing with Nvidia.
+- Date: 2026-12-20 | Impact: medium | Horizon: short | Confidence: 0.6
+- Sources: <https://news.google.com/rss/articles/CBMijwFBVV95cUxPNU92SlhmZ0ZpeExPQXJGaTNyclNGQXdRTDZaX2NPMEx2b1VlMGJRcW4yY1lYUUlZbnZ5bG9udUF3RF9Pa3ByeWxRUHpwQUo0TUZsRVZ0RzU3eEdWMzJ0eU5za2IxMUs5OUpWc1VkNmlLVVNyeFlHMVc1MVRQZU96VGtpS2taZzBLa3lvYTh3cw?oc=5>
+
+### AMZN: Amazon Locks 1,872 MW in 20-Year Vistra Nuclear Deal
+- Summary: Amazon secures 1,872 MW of nuclear capacity via a 20‑year Vistra agreement.
+- Date: 2026-12-21 | Impact: medium | Horizon: long | Confidence: 0.85
+- Sources: <https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkJ5U2RBRlRVX1JNWXhXdUptcVF0cTZMdmRvZzJBeU8wZTliZWtmcEZwd3hjT1Z4OC1pMmRPMG9tRDhNaHFfLTJTR1RnQ2Y2SHQ5Mk43bVBrNkpaMVhxRW9BQnQtTVdONUFWMzRKZkNqTlVLYmpGcUt0c3JUaVVVTHRsdw?oc=5>
+
+### How Nuclear Power Plans Will Impact Amazon (AMZN) Stock
+- Summary: Nuclear power plans could boost Amazon’s operations and reduce costs, potentially benefiting its stock.
+- Date: 2026-12-23 | Impact: medium | Horizon: medium | Confidence: 0.6
+- Sources: <https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmpvcm9VTGdTNDRZc2F6a210cHNIWVVSenU1N3JuQTFNSXpjekYycm5rdXYyVU8xSzhKWE9XRnYteEt1UmN1dXVXUDBVUmt4eVNvQi1FRlhTeS1FWFBWNnp5X0ZnWldrTG5iNHhsc3JrTm1pV2cwSVF0VUZqYi1yLTlrNUdRdlF0eGQ2X3JValN2YzAxYVNZSUNFcUZFZWFtbEh3dHB1YmVSdDBUZFZZYzZ4eUJHdHJSTHhB?oc=5>
+
+### Why Is Amazon Stock Up? AMZN Rises 1.2% to $272.83 (Dec 22)
+- Summary: Amazon shares increased 1.2% to $272.83 on Dec 22, reflecting a short‑term positive market move.
+- Date: 2026-12-23 | Impact: low | Horizon: short | Confidence: 0.9
+- Sources: <https://news.google.com/rss/articles/CBMigAFBVV95cUxOcFdTOWVfQ01tZ21Kc3ZRRzkzSnlOOHJsTl94aUNrVjYtUTc4elpNTC1BdHd4MHdoV2l3bnRiZGxmSDdWNU9iOHVDOUtvUEFvT2pDOEh5MTVfcF9sZnl5MVZ2ZktyZW1DZlZMSTRJZTlHSVN4RjBYVlVFVU1FSU9paw?oc=5>
+
+## HEADWINDS
+
+### Jim Cramer Says AMZN Stock Is Ready To ‘Break Out’ Even As Amazon's NYC Delivery Model Faces Major Shake-Up
+- Summary: Delivery model shake-up may hinder growth, despite bullish outlook.
+- Date: 2026-12-18 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRrcEhCTHROTFprbXlYcFM3SUFYY0dLV3JaZnpGVEhjNlJrbWk4Z3hRRkVNcVBxOXUtTlpiUzJvbUlNbl96RkNUMWJXdjlZZzhtU3hMcEV2ekRtd1pCTk04MDdHeldoZU5kX1RMeXFLMlg4bmRtLURpT2x1TVpNMDhkZ2JrcC1QcnU3NE1WVzJXdlJFY0E?oc=5>
+
+### Amazon $AMZN Confronts NYC Delivery Law as Other Cities Look On
+- Summary: NYC delivery law poses regulatory challenges for Amazon.
+- Date: 2026-12-22 | Impact: medium | Horizon: short | Confidence: 0.8
+- Sources: <https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWTdfRWZfRW1Hd2JPTXV6bk1HOFJZdEk2ejRPRDd2N251NHJYRzV1UEVHd19hMU5fSGxTcTdtd0ZmSV9yYlNGQ2ptc3dHbHpDWm1qRW5BVEphODBFT1UyZTNtajZYNTNEVU9JSlJodUtWRDl4RFEtX0h4aDRYaEVjREdCUDdCYmdtUUc5SHY2OVp1TU1KbXVuanc1aU9BaDRYVHVZTjJiakh5ZTdxUlpEZG9zLW4wWmlRUGRzUmhuWnFaTkJyRjNOQkxMeFBCTlJqTDE3Uw?oc=5>
+
+## CATALYSTS
+
+### Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036
+- Summary: Long‑term forecast projects significant growth for Amazon, suggesting a strong future value for investors.
+- Date: 2026-12-23 | Impact: high | Horizon: long | Confidence: 0.7
+- Sources: <https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHFYXzRJNHpPNE5DRzhHVURVd3hneF9VSGhXT1RyZEVqT2FINU5MVnp4YjlrWGN1cjFKU21EOUF6QjJYV3ZMNUNWdDFVYnZqOEM5NWV2bnpLcU9tcTVFS2xYdFFQajdhaGRrV0w2cU5RR1FoVXF2TGotQWlhZVE4THJ6bmZoWlI4VFVwLTB6MVo0QlVrNWNOYzFza2ZuZUVtRHlHdU9vMHJmVHJwdVh2QUFYMWJKUQ?oc=5>
+
+### Is Now a Good Time to Buy Amazon Stock?
+- Summary: Questioning current valuation, this headline reflects uncertainty about immediate buying opportunities.
+- Date: 2026-12-23 | Impact: medium | Horizon: short | Confidence: 0.6
+- Sources: <https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkNfNTJicmg0UDBES0RmNVdqTjQ4SXZyczF0SENzNnRiRGJJLWE5QUZpZi1xRzlFY01fZkNqSGROcmtIV1VqbzgxY2JGYWlhQUtTeUw1NGx5OGtNR2RkVzhtZHNRbnFZTlBXdHE4MFBWM1VRQ2xCM2xZLXdtbUFzazA5b3h3ZkEzTXA3Sy11bjlSa00?oc=5>
+
+### Amazon Stock Forecast: Could Nuclear Energy Help AMZN Reach $350 in 2027?
+- Summary: Forecast links nuclear energy adoption to a potential $350 price target by 2027.
+- Date: 2026-12-23 | Impact: medium | Horizon: medium | Confidence: 0.7
+- Sources: <https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUF6eXp3VHJxOHI2R1F2RTNIWXBHWW1iQjNrTzRoRDNqb3ZPUDA4MUt6U3djd3c5QTROLUxfQmszS3NSNDNiUG9ObkJxVC1NNFNHVk13cjZ0MTVwNFBHLUdZaDlwRUdxdGQ0aTZUcDdlbDJXMlVFbV9NT0p1VmtYTU1JZ0xEbmU4bG10R0RocUYyd3ZDWHRsWHoxSFoxbnM?oc=5>
+
+## RISKS
+
+No items in this run
+
+## PEER COMPARABLES
+
+| ticker | P/E | P/B | EV/EBITDA | Revenue growth (%) | Market cap (listing currency) | 1Y return (%) |
+|---|---:|---:|---:|---:|---:|---:|
+| **AMZN** | **22.09** | **4.81** | **17.12** | **12.10** | **2,954,581,770,240.00 USD** | **17.70** |
+| WMT | 46.90 | 9.75 | 22.95 | 5.20 | 976,743,301,120.00 USD | 12.16 |
+| MSFT | 24.02 | 7.26 | 16.95 | 18.80 | 3,417,608,814,592.00 USD | -4.69 |
+| GOOGL | 15.13 | 5.39 | 18.66 | 24.70 | 3,558,129,532,928.00 USD | -7.68 |
+
+Peers fetched as_of: 2026-12-23; AMZN reuses existing data (market data as_of: 2026-12-23); fundamentals are yfinance info snapshots. 1Y return uses adjusted daily closes relative to the nearest trading day on or before one year earlier; missing values are not interpolated.
+
+## EARNINGS CALENDAR
+
+- Last reported earnings: 2026-10-29
+- Next expected earnings: 2027-02-04 (yfinance; expected dates may change)
+
+## MACRO (FRED)
+
+Fetched as_of: 2026-12-23
+
+| Metric | series_id | Latest value | Observation date |
+|---|---|---:|---|
+| Unemployment rate (%) | UNRATE | 4.00 | 2026-11-01 |
+| Consumer Price Index (1982–1984=100) | CPIAUCSL | 337.20 | 2026-11-01 |
+| Federal funds rate (%) | FEDFUNDS | 3.88 | 2026-11-01 |
+| ISM Manufacturing PMI | NAPM | N/A | N/A |
+
+## LATEST FILING (EDGAR)
+
+- Form: 10-Q
+- Filing date: 2026-10-30
+- Revenue (latest available single quarter): 201,944,000,000.00 USD; period 2026-07-01/2026-09-30; fiscal year/reporting period 2026/Q3
+- Net income (latest available single quarter): 20,685,000,000.00 USD; period 2026-07-01/2026-09-30; fiscal year/reporting period 2026/Q3
+- SEC link: https://www.sec.gov/Archives/edgar/data/1018724/000101872426000040/amzn-20260930.htm
+
+SEC requests use the configured organization and contact identity; unavailable source data is shown as N/A. Financial values use directly reported periods of approximately three months, without deriving quarters from cumulative values; fiscal year/period labels come from original facts and may refer to later comparative statements.
+
+API documentation: [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), [FRED observations](https://fred.stlouisfed.org/docs/api/fred/series_observations.html).
+
+## SOURCES
+
+- https://news.google.com/rss/articles/CBMirgFBVV95cUxNMnVpOUVVRk1vUl9MMFJ3QTRweWlOVENqbzV5MXJabmF5cTJGWlk3ckpXVDlwOTFLcUtxRWNqTldYVXl2RGRkWjdHUHNpLThqRndEVTh0TE1FNFZYU1kyM3dKWUpJVEpDb0drc3l4cmVBa1p0Z1l3LXFfaEZ4a0tYajNZSW92ZWhrM3o0M0htWDB5VGtTcG9ZbGVuRGdValJOamp1N1h3Rm9kSUVZbWc?oc=5
+- https://news.google.com/rss/articles/CBMimwFBVV95cUxQdjFNSkxXYzFibGxFTTV3WlJwcmFlVDdEMlVvem00ZGowV2VKekhDd3JqdjJiWTZocjNSZkM3ZHExNnpidGgyZEoyZTI5ZTFrcHpGMHM5RnRKVjZCNEIxX0RhQ1FiU2dDSEpHTVdYTnduTGZ3MVBjQ2NjR0k4cDFVLW9IV3REUGs4UlZTTFo0cDdLLXdSTlpaVF9Law?oc=5
+- https://news.google.com/rss/articles/CBMilwFBVV95cUxQX3hrSHl6NVFXbUd6UThiMm53dkxmdmk5MFp0Ym1tLUNvRWJ1VVg1UmdicHNvcjlhbEdsSmphLTM1RVlOaklLRk5lbnl5UC1oa01VYkplcV84NUFwaVZKdHFqMUo2NHFLa2lWb2ZsZXM5QW1ybTVWVjN3WDFjSG9EV3N1Y1Zzam9iNTU1QUJMd0dVQTFCVDMw?oc=5
+- https://news.google.com/rss/articles/CBMimwFBVV95cUxQREh4RGk4bWNlNVdQeVM1VzVOU2RaamdQYkZtbUU4Q1M5bDA3eUZVREV4ZlUwY0gwY3ZpZXVic1VfUWtLa3Vpb3ZoRXdQekw1cXk1SVdRUGtjZ0xuNGg2aGl6dHRXOWtpbmJRM3RCa2RMck8yRmhVTUJ0dS1SOTFtYVlYNXh2eVAxNm5Uck1WRXNEenAydFp1N0VZVQ?oc=5
+- https://news.google.com/rss/articles/CBMijwFBVV95cUxPNU92SlhmZ0ZpeExPQXJGaTNyclNGQXdRTDZaX2NPMEx2b1VlMGJRcW4yY1lYUUlZbnZ5bG9udUF3RF9Pa3ByeWxRUHpwQUo0TUZsRVZ0RzU3eEdWMzJ0eU5za2IxMUs5OUpWc1VkNmlLVVNyeFlHMVc1MVRQZU96VGtpS2taZzBLa3lvYTh3cw?oc=5
+- https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkJ5U2RBRlRVX1JNWXhXdUptcVF0cTZMdmRvZzJBeU8wZTliZWtmcEZwd3hjT1Z4OC1pMmRPMG9tRDhNaHFfLTJTR1RnQ2Y2SHQ5Mk43bVBrNkpaMVhxRW9BQnQtTVdONUFWMzRKZkNqTlVLYmpGcUt0c3JUaVVVTHRsdw?oc=5
+- https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmpvcm9VTGdTNDRZc2F6a210cHNIWVVSenU1N3JuQTFNSXpjekYycm5rdXYyVU8xSzhKWE9XRnYteEt1UmN1dXVXUDBVUmt4eVNvQi1FRlhTeS1FWFBWNnp5X0ZnWldrTG5iNHhsc3JrTm1pV2cwSVF0VUZqYi1yLTlrNUdRdlF0eGQ2X3JValN2YzAxYVNZSUNFcUZFZWFtbEh3dHB1YmVSdDBUZFZZYzZ4eUJHdHJSTHhB?oc=5
+- https://news.google.com/rss/articles/CBMigAFBVV95cUxOcFdTOWVfQ01tZ21Kc3ZRRzkzSnlOOHJsTl94aUNrVjYtUTc4elpNTC1BdHd4MHdoV2l3bnRiZGxmSDdWNU9iOHVDOUtvUEFvT2pDOEh5MTVfcF9sZnl5MVZ2ZktyZW1DZlZMSTRJZTlHSVN4RjBYVlVFVU1FSU9paw?oc=5
+- https://news.google.com/rss/articles/CBMilgFBVV95cUxNUTRrcEhCTHROTFprbXlYcFM3SUFYY0dLV3JaZnpGVEhjNlJrbWk4Z3hRRkVNcVBxOXUtTlpiUzJvbUlNbl96RkNUMWJXdjlZZzhtU3hMcEV2ekRtd1pCTk04MDdHeldoZU5kX1RMeXFLMlg4bmRtLURpT2x1TVpNMDhkZ2JrcC1QcnU3NE1WVzJXdlJFY0E?oc=5
+- https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWTdfRWZfRW1Hd2JPTXV6bk1HOFJZdEk2ejRPRDd2N251NHJYRzV1UEVHd19hMU5fSGxTcTdtd0ZmSV9yYlNGQ2ptc3dHbHpDWm1qRW5BVEphODBFT1UyZTNtajZYNTNEVU9JSlJodUtWRDl4RFEtX0h4aDRYaEVjREdCUDdCYmdtUUc5SHY2OVp1TU1KbXVuanc1aU9BaDRYVHVZTjJiakh5ZTdxUlpEZG9zLW4wWmlRUGRzUmhuWnFaTkJyRjNOQkxMeFBCTlJqTDE3Uw?oc=5
+- https://news.google.com/rss/articles/CBMitgFBVV95cUxNWHFYXzRJNHpPNE5DRzhHVURVd3hneF9VSGhXT1RyZEVqT2FINU5MVnp4YjlrWGN1cjFKU21EOUF6QjJYV3ZMNUNWdDFVYnZqOEM5NWV2bnpLcU9tcTVFS2xYdFFQajdhaGRrV0w2cU5RR1FoVXF2TGotQWlhZVE4THJ6bmZoWlI4VFVwLTB6MVo0QlVrNWNOYzFza2ZuZUVtRHlHdU9vMHJmVHJwdVh2QUFYMWJKUQ?oc=5
+- https://news.google.com/rss/articles/CBMikwFBVV95cUxNZkNfNTJicmg0UDBES0RmNVdqTjQ4SXZyczF0SENzNnRiRGJJLWE5QUZpZi1xRzlFY01fZkNqSGROcmtIV1VqbzgxY2JGYWlhQUtTeUw1NGx5OGtNR2RkVzhtZHNRbnFZTlBXdHE4MFBWM1VRQ2xCM2xZLXdtbUFzazA5b3h3ZkEzTXA3Sy11bjlSa00?oc=5
+- https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUF6eXp3VHJxOHI2R1F2RTNIWXBHWW1iQjNrTzRoRDNqb3ZPUDA4MUt6U3djd3c5QTROLUxfQmszS3NSNDNiUG9ObkJxVC1NNFNHVk13cjZ0MTVwNFBHLUdZaDlwRUdxdGQ0aTZUcDdlbDJXMlVFbV9NT0p1VmtYTU1JZ0xEbmU4bG10R0RocUYyd3ZDWHRsWHoxSFoxbnM?oc=5
+
+## Research notes and limitations
+
+- Daily multi-source research; AI items require human spot checks; RSS coverage is not guaranteed.
+- News classifications use source headlines, with rule-based extraction and the configured AI provider when its daily budget is available.
+- Missing market data or fundamentals are marked N/A; no numbers are fabricated. This report is not investment advice.
