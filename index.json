@@ -85311,6 +85311,33 @@
         "edgar": "a9703ee13671ef676ee843003bece362a7413b4cfa08c136e010b8d2bf561a79",
         "fred": "4c0d6e836f7e11cc4497e22c8b4e3855f4083d19294b6f9ff854f93ed4766675"
       }
+    },
+    {
+      "report_id": "20261224T044910Z-2ea5d964/SYY",
+      "ticker": "SYY",
+      "generated_at": "2026-12-24T04:53:06.548637+00:00",
+      "as_of": "2026-12-23",
+      "quality": "ready",
+      "market_as_of": "2026-12-23",
+      "news_as_of": "2026-12-23",
+      "sha256": {
+        "md": "539b473f0838944418a0a02ba2750a51461a0306f95a0781b095e71e8cd6c632",
+        "json": "84fa552ef09cd58f0553b78993ccc1a9941753218a56e8c88bbe63356295fd49",
+        "pdf": "88d28b69392e6c0ea09c5849efcf01697930b43407bc630c483b967dbd1bf352"
+      },
+      "md": "archive/20261224T044910Z-2ea5d964/SYY/SYY-intelligence-20261223.md",
+      "json": "archive/20261224T044910Z-2ea5d964/SYY/SYY-intelligence-20261223.json",
+      "pdf": "archive/20261224T044910Z-2ea5d964/SYY/SYY-intelligence-20261223.pdf",
+      "source_sha256": {
+        "quant": "1b35929679745e13e32929f6b20c7f9e14acce8390a1d405064ebabc0575f984",
+        "info": "ae5aa9135c5ef7a7f83fdf29ecedc102c84f4e839d9810b1d59896a0b2143725",
+        "ai-intel": "73147ee3aaa8dbfbd496abad08446b1fd063664a991c99e148938c83cadbdf42",
+        "rss-items": "3bc4a7fa0123eaea2515d8dd09dff01bc4cd027f3b5f16a72b0efbcdc1c3f069",
+        "comparables": "913f73878bac53a9c7deb2141df2d51abd2d5fc1fcbe9a645192fe78ff8e702d",
+        "earnings": "aa191a438fbfecc260599ec4993de0918fe32c9adf3d25c953213fc7b0d410db",
+        "edgar": "f7859c3eba08049a6d15d513d698bad7394e144d52f9ec4faad582b237139aa0",
+        "fred": "4c0d6e836f7e11cc4497e22c8b4e3855f4083d19294b6f9ff854f93ed4766675"
+      }
     }
   ],
   "refresh_plan": {
@@ -85491,7 +85518,8 @@
       "JWEL.TO",
       "GOOGL",
       "JPM",
-      "SPGI"
+      "SPGI",
+      "SYY"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51512098758",
@@ -85589,6 +85617,15 @@
         "edgar": 2.22,
         "regenerate_report": 0.114,
         "report_pdf": 0.465
+      },
+      "SYY": {
+        "quant": 0.816,
+        "ai_extract": 3.978,
+        "comparables": 1.117,
+        "earnings": 0.866,
+        "edgar": 2.872,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.465
       }
     },
     "current_ticker": "SYY",
@@ -85596,7 +85633,8 @@
     "news_cache_candidates": {
       "GOOGL": 16,
       "JPM": 22,
-      "SPGI": 9
+      "SPGI": 9,
+      "SYY": 14
     }
   },
   "last_complete_refresh": "2026-12-23T04:42:58.275648+00:00",
