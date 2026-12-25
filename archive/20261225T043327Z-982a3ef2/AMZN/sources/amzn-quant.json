@@ -1,0 +1,148 @@
+{
+  "ticker": "AMZN",
+  "errors": [],
+  "sources": [
+    "https://finance.yahoo.com/quote/AMZN/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/AMZN/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 274.2099914550781,
+    "Return 1D (%)": 0.3549997274817196,
+    "Return 1W (%)": 5.697104882459736,
+    "Return 1M (%)": 8.68841363204005,
+    "Return YTD (%)": 18.798190258226665,
+    "Return 1Y (%)": 18.00068237082626,
+    "Annualized volatility (%)": 35.01308938167005,
+    "Max drawdown (%)": -19.64185085197063,
+    "Sharpe (rf=0)": 0.6459969663066631,
+    "Beta vs SPY": 1.21771907417005,
+    "MA50": 257.6981985473633,
+    "Close vs MA50 (%)": 6.40741495314725,
+    "MA200": 250.88834953308105,
+    "Close vs MA200 (%)": 9.295625709762966,
+    "RSI (14, Wilder)": 63.69270794857349,
+    "MACD (12,26)": 3.6807089959128234,
+    "MACD signal (9)": 1.3626654266398261,
+    "MACD histogram": 2.318043569272997,
+    "Downside deviation (rf=0, %)": 21.556255697192437,
+    "Sortino (rf=0)": 1.0492707935603485,
+    "Historical VaR 95% (1D, %)": 3.228398775173819,
+    "Historical ES 95% (1D, %)": 4.129971828155677,
+    "Correlation vs SPY": 0.5513603866424935,
+    "Tracking error vs SPY (%)": 29.41348687841565,
+    "P/E (trailing)": 22.203238,
+    "P/B": 4.8312984,
+    "EV/EBITDA": 17.177,
+    "Revenue growth (%)": 12.1,
+    "Forward P/E (estimate)": 25.084734,
+    "Gross margin (%)": 51.373999999999995,
+    "Operating margin (%)": 13.086999999999998,
+    "Return on equity (%)": 27.416,
+    "Free cash flow yield (%)": -1.1713633920486584
+  },
+  "as_of": "2026-12-24",
+  "verification": {
+    "base_date": "2025-12-24",
+    "base_close": 232.3800048828125,
+    "end_close": 274.2099914550781,
+    "manual_1Y_pct": 18.000682370826258,
+    "passed": true
+  },
+  "fetched_at": "2026-12-25T04:53:28.499498+00:00",
+  "requested_as_of": "2026-12-24",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "AMZN",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1798173217.1153948
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 251,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "AMZN": 310,
+    "SPY": 310
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 310 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 310. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'AMZN'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-24'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
