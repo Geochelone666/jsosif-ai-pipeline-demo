@@ -87012,6 +87012,33 @@
         "edgar": "62c16e3841f3cf2ea0dd44572c876251f5676d7aebcd47cde9cc056458de3412",
         "fred": "b8335f918f62bbe58a0b6135a4e5a300304b1c27d14100a2cba182ffc6eaee37"
       }
+    },
+    {
+      "report_id": "20261225T043327Z-982a3ef2/J",
+      "ticker": "J",
+      "generated_at": "2026-12-25T04:42:32.920579+00:00",
+      "as_of": "2026-12-24",
+      "quality": "degraded",
+      "market_as_of": "2026-12-24",
+      "news_as_of": "2026-12-24",
+      "sha256": {
+        "md": "ef6a15231edccf927e0b239b8b0771dad6cad7b736156ada736bfd4d7b71ab1f",
+        "json": "2a4990710c66a750c9ae592e5022adfb3f54f5677897c7f685715c97baabaa1b",
+        "pdf": "cb516038d31754fd217db17c31e96b9af41eabd82688af4938f56c68834e0d23"
+      },
+      "md": "archive/20261225T043327Z-982a3ef2/J/J-intelligence-20261224.md",
+      "json": "archive/20261225T043327Z-982a3ef2/J/J-intelligence-20261224.json",
+      "pdf": "archive/20261225T043327Z-982a3ef2/J/J-intelligence-20261224.pdf",
+      "source_sha256": {
+        "quant": "8d6ccc34393081335e78b446c56d3fb34e4299f55afdbe7e7a6ae75609066b7b",
+        "info": "eabcfae7ed1eb518bf766b760a0e5aab15b47df4d66c6120b64b57f0ffced583",
+        "ai-intel": "a4f9c0ed9f2e04106108316c517f70bcc089a654789cc4d84170fb9965ca6278",
+        "rss-items": "6c1d34023e677f3eaef48baa7ff857faa80d8d6027276a0bd8d868fb83f93247",
+        "comparables": "b2656dedfa852f280f5a7aa1fb6a1ea9248bc49836892942a4d9fc334849e145",
+        "earnings": "a10c0aab7a82a0b100c8e37c8011757c6a215269b2d939bd9218d107cc7d745a",
+        "edgar": "11d9c92ae3aa22be88346212ba85a272b0292566c0c822e3c0e68d8d6750c983",
+        "fred": "b8335f918f62bbe58a0b6135a4e5a300304b1c27d14100a2cba182ffc6eaee37"
+      }
     }
   ],
   "refresh_plan": {
@@ -87205,13 +87232,15 @@
       "EW",
       "GIS",
       "GOOGL",
-      "ISRG"
+      "ISRG",
+      "J"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51725086253",
     "degraded_tickers": [
       "JWEL.TO",
-      "GIS"
+      "GIS",
+      "J"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -87421,6 +87450,15 @@
         "edgar": 2.72,
         "regenerate_report": 0.114,
         "report_pdf": 0.515
+      },
+      "J": {
+        "quant": 1.27,
+        "ai_extract": 11.786,
+        "comparables": 2.269,
+        "earnings": 1.117,
+        "edgar": 2.119,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.516
       }
     },
     "current_ticker": "J",
@@ -87441,7 +87479,8 @@
       "EW": 3,
       "GIS": 13,
       "GOOGL": 23,
-      "ISRG": 11
+      "ISRG": 11,
+      "J": 6
     }
   },
   "last_complete_refresh": "2026-12-24T04:49:10.552962+00:00",
