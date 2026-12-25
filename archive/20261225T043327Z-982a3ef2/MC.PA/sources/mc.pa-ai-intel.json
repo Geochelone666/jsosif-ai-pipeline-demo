@@ -1,0 +1,139 @@
+{
+  "ticker": "MC.PA",
+  "as_of": "2026-12-24",
+  "tailwinds": [],
+  "headwinds": [],
+  "catalysts": [],
+  "risks": [
+    {
+      "headline": "Has LVMH Moët Hennessy - Louis Vuitton Société Européenne (ENXTPA:MC) Fallen Too Far For Its Cash Flow?",
+      "summary": "Speculation that LVMH's cash flow may be insufficient to support current valuation.",
+      "impact": "medium",
+      "horizon": "short",
+      "confidence": 0.6,
+      "companies": [
+        "MC.PA"
+      ],
+      "event_type": "risk",
+      "sentiment": "unknown",
+      "extraction_method": "ai",
+      "date": "2026-12-24",
+      "source": "Yahoo Finance",
+      "pubDate": "Thu, 24 Dec 2026 23:14:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORmlqbXpHOHpJTm5KdDBxaEZBRDNPc29aVi03ejJtZHNObmZNeVhNWTRoX0hMdHUzeUM0WXhBODNmdGVtSFF5VlRlMk1YTnBoTnJzS25vZWpTLWRNcjAya3I0bDU5cG5hOEgzdU8zckZ3N1BsU01nTHliXzdZakZpUTRETExYUldvN3RSQ3J6SDNfOWM?oc=5",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMikwFBVV95cUxORmlqbXpHOHpJTm5KdDBxaEZBRDNPc29aVi03ejJtZHNObmZNeVhNWTRoX0hMdHUzeUM0WXhBODNmdGVtSFF5VlRlMk1YTnBoTnJzS25vZWpTLWRNcjAya3I0bDU5cG5hOEgzdU8zckZ3N1BsU01nTHliXzdZakZpUTRETExYUldvN3RSQ3J6SDNfOWM?oc=5"
+      ],
+      "publication_freshness": {
+        "age_days": 0,
+        "label": "current_window",
+        "presentation_window_days": 7
+      }
+    },
+    {
+      "headline": "Lvmh Moët Hennessy - Louis Vuitton Société Européenne Stock Price Forecast. Should You Buy MC.PA?",
+      "summary": "Analyst forecast questioning the attractiveness of LVMH shares.",
+      "impact": "medium",
+      "horizon": "short",
+      "confidence": 0.6,
+      "companies": [
+        "MC.PA"
+      ],
+      "event_type": "risk",
+      "sentiment": "unknown",
+      "extraction_method": "ai",
+      "date": "2026-12-22",
+      "source": "StockInvest.us",
+      "pubDate": "Tue, 22 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fSlg1V2N5bi1SanBQeWw0bDdnTllvanZZbUpwNnR2UkVSNl95YWlKTDR5UWpTTXVicG5BS1FhUTFvYXZXWE14cmxR?oc=5",
+      "sources": [
+        "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fSlg1V2N5bi1SanBQeWw0bDdnTllvanZZbUpwNnR2UkVSNl95YWlKTDR5UWpTTXVicG5BS1FhUTFvYXZXWE14cmxR?oc=5"
+      ],
+      "publication_freshness": {
+        "age_days": 2,
+        "label": "current_window",
+        "presentation_window_days": 7
+      }
+    }
+  ],
+  "models_used": [
+    "openai/gpt-oss-20b"
+  ],
+  "irrelevant": [
+    {
+      "headline": "L'Oréal S.A. (OR.PA) Stock Price, News, Quote & History",
+      "reason": "Competitor, not target company"
+    }
+  ],
+  "unclassified": [],
+  "extraction_stats": {
+    "unique_headlines": 3,
+    "rule": 0,
+    "ai": 2,
+    "unknown": 0,
+    "irrelevant": 1
+  },
+  "rss_audit": {
+    "raw_items": 3,
+    "unique_headlines": 3,
+    "duplicates_excluded": 0,
+    "invalid_headline_items": 0,
+    "unique_publishers": 3,
+    "unknown_publisher_headlines": 0,
+    "largest_publisher_share_pct": 33.33,
+    "publisher_hhi": 0.3333,
+    "https_link_headlines": 3,
+    "missing_or_insecure_link_headlines": 0,
+    "invalid_publication_dates": 0,
+    "future_publication_dates": 0,
+    "oldest_publication_date": "2026-12-22",
+    "newest_publication_date": "2026-12-24",
+    "oldest_headline_age_days": 2
+  },
+  "publication_freshness_summary": {
+    "reference_date": "2026-12-24",
+    "rss_window_days": 7,
+    "classified_or_unresolved_counts": {
+      "current_window": 2,
+      "historical_context": 0,
+      "outside_rss_window": 0,
+      "future_dated": 0,
+      "unknown_publication_date": 0
+    },
+    "method": "publication date relative to report business date; labels are editorial and do not certify event materiality"
+  },
+  "decision_audit": {
+    "reviewed_classified_items": 2,
+    "flag_count": 2,
+    "flagged_headlines": 2,
+    "by_reason": {
+      "low_uncalibrated_model_confidence": 2
+    },
+    "flags": [
+      {
+        "headline": "Has LVMH Moët Hennessy - Louis Vuitton Société Européenne (ENXTPA:MC) Fallen Too Far For Its Cash Flow?",
+        "category": "risks",
+        "reason": "low_uncalibrated_model_confidence",
+        "method": "ai"
+      },
+      {
+        "headline": "Lvmh Moët Hennessy - Louis Vuitton Société Européenne Stock Price Forecast. Should You Buy MC.PA?",
+        "category": "risks",
+        "reason": "low_uncalibrated_model_confidence",
+        "method": "ai"
+      }
+    ],
+    "note": "Flags are heuristic review priorities only; no category was changed and confidence is not calibrated."
+  },
+  "fetched_at": "2026-12-25T04:43:01.995361+00:00",
+  "model": "openai/gpt-oss-20b",
+  "fetch_status": {
+    "stage": "rss_fetch",
+    "status": "ok",
+    "category": null,
+    "retryable": false,
+    "attempts": 1,
+    "url": "https://news.google.com/rss/search?q=LVMH%20MC.PA%20stock&hl=en-US&gl=US&ceid=US:en",
+    "items": 3
+  }
+}
