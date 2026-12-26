@@ -87957,6 +87957,33 @@
         "edgar": "a9703ee13671ef676ee843003bece362a7413b4cfa08c136e010b8d2bf561a79",
         "fred": "08629d3c578f3a983af6d4b4789c631bbb500d2cd60cc74947f46cb736e1dcf5"
       }
+    },
+    {
+      "report_id": "20261226T043053Z-d5633168/AMD",
+      "ticker": "AMD",
+      "generated_at": "2026-12-26T04:32:21.697743+00:00",
+      "as_of": "2026-12-25",
+      "quality": "ready",
+      "market_as_of": "2026-12-24",
+      "news_as_of": "2026-12-25",
+      "sha256": {
+        "md": "3c3f350d04d3b02616bed860c5cde8d9f0c2fe679231436ed666d9ae0dc8a3dd",
+        "json": "7c081bc7deec49ff4fd5969b73ec5171617988018d56b3cd4e422234dde19ffb",
+        "pdf": "2db9815ff637d74c14abf00a1167e53ae1017421e22721f1831b2dc0f425e286"
+      },
+      "md": "archive/20261226T043053Z-d5633168/AMD/AMD-intelligence-20261225.md",
+      "json": "archive/20261226T043053Z-d5633168/AMD/AMD-intelligence-20261225.json",
+      "pdf": "archive/20261226T043053Z-d5633168/AMD/AMD-intelligence-20261225.pdf",
+      "source_sha256": {
+        "quant": "5e683cb39d780d7e9dd4e9aef90f701687c4f9d334b162372937219e1af0a366",
+        "info": "98843734ebcbe057d62cd56d1e54c35b685c64d91cea767f2a76f9a69a8808c5",
+        "ai-intel": "38674190a3411119c3834b5967e0b32038433032c4099d5b19133e4f2c52eade",
+        "rss-items": "f04bbd4b311acc33ca0dd7a60d6176f7ff7ea7ff9ca33ed15ab6fa1187d2fc1d",
+        "comparables": "9c760d07a54fe63f22a2cbaacf18797681b63413d09681ccb6b60c03cf0b2026",
+        "earnings": "6057722eff29f6bc1d301423f105f3f3fa3ca64d81e8d2907d731b55b3254984",
+        "edgar": "1b55a6f30ac762b47056dffb3e9b785406619202abd132e01e77ccd84dcc095c",
+        "fred": "08629d3c578f3a983af6d4b4789c631bbb500d2cd60cc74947f46cb736e1dcf5"
+      }
     }
   ],
   "refresh_plan": {
@@ -88135,7 +88162,8 @@
     ],
     "successful_tickers": [
       "JWEL.TO",
-      "SPGI"
+      "SPGI",
+      "AMD"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51896903139",
@@ -88215,12 +88243,22 @@
         "edgar": 2.019,
         "regenerate_report": 0.114,
         "report_pdf": 0.616
+      },
+      "AMD": {
+        "quant": 0.92,
+        "ai_extract": 48.634,
+        "comparables": 1.418,
+        "earnings": 1.017,
+        "edgar": 2.169,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.668
       }
     },
     "current_ticker": "AMD",
     "last_progress_at": "2026-12-26T04:31:24.311023+00:00",
     "news_cache_candidates": {
-      "SPGI": 11
+      "SPGI": 11,
+      "AMD": 19
     }
   },
   "last_complete_refresh": "2026-12-25T04:33:27.315991+00:00",
