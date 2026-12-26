@@ -87984,6 +87984,33 @@
         "edgar": "1b55a6f30ac762b47056dffb3e9b785406619202abd132e01e77ccd84dcc095c",
         "fred": "08629d3c578f3a983af6d4b4789c631bbb500d2cd60cc74947f46cb736e1dcf5"
       }
+    },
+    {
+      "report_id": "20261226T043053Z-d5633168/GIS",
+      "ticker": "GIS",
+      "generated_at": "2026-12-26T04:32:36.982779+00:00",
+      "as_of": "2026-12-25",
+      "quality": "ready",
+      "market_as_of": "2026-12-24",
+      "news_as_of": "2026-12-25",
+      "sha256": {
+        "md": "2018a118e28b2dcc0617c8f63005dd97d4faa9b30490a2f57d8f38008f984d0a",
+        "json": "9abc2a68e9c8ca86167bf28d942b387494dc00824636e5ef665e3c7ec704ab48",
+        "pdf": "90d98d100a0e98f193043744c2c0154f6635cf176a99bbed3e57619fa88e6b33"
+      },
+      "md": "archive/20261226T043053Z-d5633168/GIS/GIS-intelligence-20261225.md",
+      "json": "archive/20261226T043053Z-d5633168/GIS/GIS-intelligence-20261225.json",
+      "pdf": "archive/20261226T043053Z-d5633168/GIS/GIS-intelligence-20261225.pdf",
+      "source_sha256": {
+        "quant": "7cc93a227e17701db489593d19f8e35dc656f1252e9347a7afe032d91b8d2c11",
+        "info": "801c914025cd6288463f7b55278b4d361a23d8347618a6c2ff5a7749d8c1da1c",
+        "ai-intel": "bf6f762d2051dc38eee55815a836edc4b9429ca1197f14c4ad86a6fde0a809da",
+        "rss-items": "256465d66cb205fb99248da1976d5812c5a30fb9a68d8a6affc8b825bc5f4643",
+        "comparables": "0a14ba96f55adb6854c30cfa2e330157cd4418ae34870f9f7a10cfb48b4a0dcd",
+        "earnings": "d93f74c121031ec739e40d53908ac9018bac0a8451ea4db65728d2b3dcc7b217",
+        "edgar": "a8bcdb49dc0c145fc5773f8b46007ed99f9e7606000c7fc729ee502094dda338",
+        "fred": "08629d3c578f3a983af6d4b4789c631bbb500d2cd60cc74947f46cb736e1dcf5"
+      }
     }
   ],
   "refresh_plan": {
@@ -88163,7 +88190,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "SPGI",
-      "AMD"
+      "AMD",
+      "GIS"
     ],
     "reused_tickers": [],
     "workflow_run_id": "51896903139",
@@ -88252,13 +88280,23 @@
         "edgar": 2.169,
         "regenerate_report": 0.114,
         "report_pdf": 0.668
+      },
+      "GIS": {
+        "quant": 0.966,
+        "ai_extract": 3.021,
+        "comparables": 1.367,
+        "earnings": 1.067,
+        "edgar": 2.72,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.616
       }
     },
     "current_ticker": "GIS",
     "last_progress_at": "2026-12-26T04:32:24.534789+00:00",
     "news_cache_candidates": {
       "SPGI": 11,
-      "AMD": 19
+      "AMD": 19,
+      "GIS": 13
     }
   },
   "last_complete_refresh": "2026-12-25T04:33:27.315991+00:00",
