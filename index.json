@@ -90630,6 +90630,33 @@
         "edgar": "83a60fbd7fc7cbb0ebec5389d20330b894de84b4ec4fb7e1f098408af8b08518",
         "fred": "1daddfb35c4d3413178008801d187c71df5a002236cb118e27af22fb0a4dd510"
       }
+    },
+    {
+      "report_id": "20261228T044133Z-a31ac896/CAT",
+      "ticker": "CAT",
+      "generated_at": "2026-12-28T04:41:56.655273+00:00",
+      "as_of": "2026-12-27",
+      "quality": "ready",
+      "market_as_of": "2026-12-24",
+      "news_as_of": "2026-12-27",
+      "sha256": {
+        "md": "e86c9d687fa4b325e14c461a0cd750de0c3ad64507d997a8129e54befe9178ef",
+        "json": "d026973f99a4f2aec6a500edc5e56c7b8040e10fae087928a586f5520f9a4557",
+        "pdf": "a0e76c9acaa046c7c73e25fad3e0a62db5631132ce9720815420ee0aaec66017"
+      },
+      "md": "archive/20261228T044133Z-a31ac896/CAT/CAT-intelligence-20261227.md",
+      "json": "archive/20261228T044133Z-a31ac896/CAT/CAT-intelligence-20261227.json",
+      "pdf": "archive/20261228T044133Z-a31ac896/CAT/CAT-intelligence-20261227.pdf",
+      "source_sha256": {
+        "quant": "923719931fef38cf4c53880608ff228dc79fe3571ac7d57e18c0f9a5cf416ee6",
+        "info": "08cf107710147c905c904bebd50a165d04706901e0af329c38f5a7183b57ed54",
+        "ai-intel": "81efcf3622b0137d18276fba5828288231d7c39bc73151776a988266b3f75bc9",
+        "rss-items": "7e955bdff9fb7fccee53efada65799bb8b896859cb8b470906e90f4459560866",
+        "comparables": "8058d4386da4596ee5e5c10a26eafc777655c955382828ba732565ac6df864d5",
+        "earnings": "a54aecbce48a10c1c0c51dc3a3d62383d97f5588cb94a6764668adbedca16b25",
+        "edgar": "22c0be1fa71f64bd216d99364d28dfa704ffccbe9a3a9244d72075ac80465062",
+        "fred": "1daddfb35c4d3413178008801d187c71df5a002236cb118e27af22fb0a4dd510"
+      }
     }
   ],
   "refresh_plan": {
@@ -90807,7 +90834,8 @@
       "XYL"
     ],
     "successful_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "CAT"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52225834604",
@@ -90878,10 +90906,22 @@
         "edgar": 0.064,
         "regenerate_report": 0.114,
         "report_pdf": 0.565
+      },
+      "CAT": {
+        "quant": 0.816,
+        "ai_extract": 0.415,
+        "comparables": 1.267,
+        "earnings": 0.916,
+        "edgar": 2.318,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.414
       }
     },
     "current_ticker": "CAT",
-    "last_progress_at": "2026-12-28T04:41:47.934994+00:00"
+    "last_progress_at": "2026-12-28T04:41:47.934994+00:00",
+    "news_cache_candidates": {
+      "CAT": 9
+    }
   },
   "last_complete_refresh": "2026-12-27T04:11:47.158255+00:00",
   "last_complete_business_date": "2026-12-26"
