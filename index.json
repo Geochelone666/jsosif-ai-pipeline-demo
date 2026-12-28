@@ -90684,6 +90684,33 @@
         "edgar": "07f143abec44c450fc88ab202c31516890299522e6f1b7b7e2bc867a5d295a7b",
         "fred": "1daddfb35c4d3413178008801d187c71df5a002236cb118e27af22fb0a4dd510"
       }
+    },
+    {
+      "report_id": "20261228T044133Z-a31ac896/COST",
+      "ticker": "COST",
+      "generated_at": "2026-12-28T04:42:22.946123+00:00",
+      "as_of": "2026-12-27",
+      "quality": "ready",
+      "market_as_of": "2026-12-24",
+      "news_as_of": "2026-12-27",
+      "sha256": {
+        "md": "d41ac4cc70ad610692043c5732a28e7acca4c4ba3d6d65ae88a14f9e7ea015a0",
+        "json": "2e4c9925a9edbc6c875274e5382e385363dcdf1009ad819913be3126d1772e28",
+        "pdf": "1ef439bfef83a630716563772db302a588a121d7e14490017be4591e6a5742d0"
+      },
+      "md": "archive/20261228T044133Z-a31ac896/COST/COST-intelligence-20261227.md",
+      "json": "archive/20261228T044133Z-a31ac896/COST/COST-intelligence-20261227.json",
+      "pdf": "archive/20261228T044133Z-a31ac896/COST/COST-intelligence-20261227.pdf",
+      "source_sha256": {
+        "quant": "6a053a38b9f95530ff0a89970832e082aedad872b71f23ee812f441f68c9e6ca",
+        "info": "4b6fb850fce2d042857dfabf7aeed00bcc2fec378ed957e4401e423290b3e14a",
+        "ai-intel": "effe13aebf3d3b6ea38c8b357e2cd18bb2e1def3ee22b088cec472e264cd9ec8",
+        "rss-items": "b3c31ce1dfc8b7dbd5067cae68a366335bda0c754883f38f0b486983ef13bdfb",
+        "comparables": "73de31876556a3fc67b72614cab0eef8a0812c24cab339ff3c4bca796f5027bd",
+        "earnings": "8cf7d6edadccda4fd71a152b95014c21932f576f897f9a92013e25881918bc3d",
+        "edgar": "6b8d0975cfa27a9ab6464f15618111c32a81134a4308445a3f5ba4d786198e2a",
+        "fred": "1daddfb35c4d3413178008801d187c71df5a002236cb118e27af22fb0a4dd510"
+      }
     }
   ],
   "refresh_plan": {
@@ -90863,7 +90890,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "CAT",
-      "CNQ.TO"
+      "CNQ.TO",
+      "COST"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52225834604",
@@ -90952,13 +90980,23 @@
         "edgar": 2.769,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
+      },
+      "COST": {
+        "quant": 0.766,
+        "ai_extract": 2.426,
+        "comparables": 1.216,
+        "earnings": 0.815,
+        "edgar": 2.168,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
       }
     },
     "current_ticker": "COST",
     "last_progress_at": "2026-12-28T04:42:12.680662+00:00",
     "news_cache_candidates": {
       "CAT": 9,
-      "CNQ.TO": 1
+      "CNQ.TO": 1,
+      "COST": 16
     }
   },
   "last_complete_refresh": "2026-12-27T04:11:47.158255+00:00",
