@@ -90657,6 +90657,33 @@
         "edgar": "22c0be1fa71f64bd216d99364d28dfa704ffccbe9a3a9244d72075ac80465062",
         "fred": "1daddfb35c4d3413178008801d187c71df5a002236cb118e27af22fb0a4dd510"
       }
+    },
+    {
+      "report_id": "20261228T044133Z-a31ac896/CNQ.TO",
+      "ticker": "CNQ.TO",
+      "generated_at": "2026-12-28T04:42:10.125144+00:00",
+      "as_of": "2026-12-27",
+      "quality": "ready",
+      "market_as_of": "2026-12-24",
+      "news_as_of": "2026-12-27",
+      "sha256": {
+        "md": "a86ec6311c3c49abd07355b4c119f4211568846898655d9162469a182e48c584",
+        "json": "5df64705534688669ffc9ecdedb583284d5584e0d8f9d0d0c7f1383bdb677fef",
+        "pdf": "abcd7b9ac0494eec7186097426fa9d384115b1bf73c0dfe43f06f2a325896f66"
+      },
+      "md": "archive/20261228T044133Z-a31ac896/CNQ.TO/CNQ.TO-intelligence-20261227.md",
+      "json": "archive/20261228T044133Z-a31ac896/CNQ.TO/CNQ.TO-intelligence-20261227.json",
+      "pdf": "archive/20261228T044133Z-a31ac896/CNQ.TO/CNQ.TO-intelligence-20261227.pdf",
+      "source_sha256": {
+        "quant": "e1ffa644c8f56436ff0e23e69bf6971b9ab8d7e3b15f30700adaaae40eeeda0b",
+        "info": "9e42bc474d1aac8d35f7ae8e6ee2f7b2763a403bd9b554042430cff16fce9cd8",
+        "ai-intel": "5cad2928dcb06f88bca725d169da4f3cfc43f8009213266b3d8cf6a262b3b23c",
+        "rss-items": "da8d0cad359645a43d39c623712f80ba82799d97cc9c93d1061c4ac4206802c5",
+        "comparables": "3c2c711369d402b0f34a8b43ce7d0075a79566c16ac1ebd2be5ca890f60add98",
+        "earnings": "38940657e72a9e4d220caf6c73d9f3f3d27a82fc5bf608671c9ed4219e74ec1f",
+        "edgar": "07f143abec44c450fc88ab202c31516890299522e6f1b7b7e2bc867a5d295a7b",
+        "fred": "1daddfb35c4d3413178008801d187c71df5a002236cb118e27af22fb0a4dd510"
+      }
     }
   ],
   "refresh_plan": {
@@ -90835,7 +90862,8 @@
     ],
     "successful_tickers": [
       "JWEL.TO",
-      "CAT"
+      "CAT",
+      "CNQ.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52225834604",
@@ -90915,12 +90943,22 @@
         "edgar": 2.318,
         "regenerate_report": 0.114,
         "report_pdf": 0.414
+      },
+      "CNQ.TO": {
+        "quant": 0.767,
+        "ai_extract": 2.218,
+        "comparables": 1.267,
+        "earnings": 0.866,
+        "edgar": 2.769,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.415
       }
     },
     "current_ticker": "CNQ.TO",
     "last_progress_at": "2026-12-28T04:41:59.337883+00:00",
     "news_cache_candidates": {
-      "CAT": 9
+      "CAT": 9,
+      "CNQ.TO": 1
     }
   },
   "last_complete_refresh": "2026-12-27T04:11:47.158255+00:00",
