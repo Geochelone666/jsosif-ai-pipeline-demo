@@ -1,0 +1,148 @@
+{
+  "ticker": "SPGI",
+  "errors": [],
+  "sources": [
+    "https://finance.yahoo.com/quote/SPGI/history/",
+    "https://finance.yahoo.com/quote/SPY/history/",
+    "https://finance.yahoo.com/quote/SPGI/key-statistics/"
+  ],
+  "metrics": {
+    "Close": 470.6000061035156,
+    "Return 1D (%)": 0.09571673144173065,
+    "Return 1W (%)": 1.1108036673811439,
+    "Return 1M (%)": 2.029315772117779,
+    "Return YTD (%)": -3.952859570098599,
+    "Return 1Y (%)": -5.1973257869672995,
+    "Annualized volatility (%)": 31.72912143060203,
+    "Max drawdown (%)": -28.47807012213358,
+    "Sharpe (rf=0)": -0.013261212770550446,
+    "Beta vs SPY": 0.4364522071320517,
+    "MA50": 459.178134765625,
+    "Close vs MA50 (%)": 2.487459761933275,
+    "MA200": 420.6169903564453,
+    "Close vs MA200 (%)": 11.883261231248166,
+    "RSI (14, Wilder)": 57.646461498237514,
+    "MACD (12,26)": 2.9092959129523024,
+    "MACD signal (9)": 2.049312179405349,
+    "MACD histogram": 0.8599837335469536,
+    "Downside deviation (rf=0, %)": 23.880759860118843,
+    "Sortino (rf=0)": -0.017619482494630783,
+    "Historical VaR 95% (1D, %)": 2.9968636190931144,
+    "Historical ES 95% (1D, %)": 4.730336539736438,
+    "Correlation vs SPY": 0.21846894942652487,
+    "Tracking error vs SPY (%)": 32.230363661385894,
+    "P/E (trailing)": 28.112307,
+    "P/B": 6.921708,
+    "EV/EBITDA": 18.212,
+    "Revenue growth (%)": 6.800000000000001,
+    "Forward P/E (estimate)": 23.446426,
+    "Gross margin (%)": 70.994,
+    "Operating margin (%)": 44.092998,
+    "Return on equity (%)": 17.875999,
+    "Free cash flow yield (%)": 4.426453608238756
+  },
+  "as_of": "2026-12-28",
+  "verification": {
+    "base_date": "2025-12-26",
+    "base_close": 496.3995056152344,
+    "end_close": 470.6000061035156,
+    "manual_1Y_pct": -5.197325786967297,
+    "passed": true
+  },
+  "fetched_at": "2026-12-29T05:58:27.123137+00:00",
+  "requested_as_of": "2026-12-28",
+  "price_status": [
+    {
+      "stage": "price_fetch",
+      "symbol": "SPGI",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully"
+    },
+    {
+      "stage": "price_fetch",
+      "symbol": "SPY",
+      "source": "yfinance",
+      "status": "ok",
+      "category": null,
+      "retryable": false,
+      "attempts": 1,
+      "detail": "Price history fetched successfully",
+      "cache_hit": true,
+      "observed_at": 1798523510.284253
+    }
+  ],
+  "risk_methodology": {
+    "window": "trailing calendar year through latest observed close",
+    "annualization_days": 252,
+    "daily_return_observations": 250,
+    "tail_method": "historical 5th percentile of daily adjusted-close returns; ES averages returns at or below the percentile",
+    "tail_minimum_daily_returns": 100,
+    "benchmark": "SPY; intersect independently computed daily returns by end date; listing currencies are not converted",
+    "benchmark_minimum_aligned_returns": 20,
+    "risk_free_rate": 0
+  },
+  "metric_notes": {},
+  "fundamental_methodology": {
+    "source": "yfinance company info snapshot; vendor fundamental dates may differ from market close",
+    "margin_and_roe": "provider fractional ratios multiplied by 100",
+    "forward_pe": "provider estimate, not realized earnings",
+    "fcf_yield": "freeCashflow / marketCap * 100, only when listing and financial currencies explicitly match",
+    "listing_currency": "USD",
+    "financial_currency": "USD"
+  },
+  "history_count": {
+    "SPGI": 311,
+    "SPY": 311
+  },
+  "assumptions_version": 1,
+  "assumptions_checked": {
+    "prices-adjusted-close": {
+      "status": "uncheckable",
+      "detail": "Returns depend on provider adjustments; flags cannot verify their correctness."
+    },
+    "prices-lookback-start": {
+      "status": "ok",
+      "detail": "Observed '2025-10-02'. Earlier report dates or newer runs may lack the intended one-year coverage."
+    },
+    "stooq-us-only": {
+      "status": "ok",
+      "detail": "Observed []. A US fallback can otherwise select the wrong listing."
+    },
+    "prices-normalized-index": {
+      "status": "ok",
+      "detail": "Observed 311 labels; timezone=None. Date slicing and benchmark alignment require consistent daily labels."
+    },
+    "prices-trading-calendar": {
+      "status": "uncheckable",
+      "detail": "Observation counts do not establish continuous trading-day coverage."
+    },
+    "prices-currency-usd": {
+      "status": "uncheckable",
+      "detail": "Listing-currency returns must not be mistaken for USD portfolio returns."
+    },
+    "prices-minimum-history": {
+      "status": "ok",
+      "detail": "Observed 311. Without a usable close the quant snapshot has no price evidence; short histories still produce N/A metrics."
+    },
+    "phase1-artifacts-exist": {
+      "status": "uncheckable",
+      "detail": "Missing inputs prevent a complete report; existence does not establish schema validity or freshness."
+    },
+    "fred-shared-freshness": {
+      "status": "uncheckable",
+      "detail": "A report date does not imply current macro observations."
+    },
+    "supported-ticker": {
+      "status": "ok",
+      "detail": "Observed 'SPGI'. Unsupported symbols have no configured pipeline universe entry."
+    },
+    "report-as-of-date": {
+      "status": "ok",
+      "detail": "Observed '2026-12-28'. Invalid dates make snapshot selection unreliable."
+    }
+  }
+}
