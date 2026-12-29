@@ -92034,6 +92034,33 @@
         "edgar": "48aa2bdeb44504800639fbf7ceafbd893e23455714235f62c40b3ca49203201e",
         "fred": "a257b646f17b3b7c05349bd55a03a8f44d327ee77ae93a9fbfb26325f2e2639e"
       }
+    },
+    {
+      "report_id": "20261229T055141Z-13bf21da/MG.TO",
+      "ticker": "MG.TO",
+      "generated_at": "2026-12-29T05:52:39.002305+00:00",
+      "as_of": "2026-12-28",
+      "quality": "ready",
+      "market_as_of": "2026-12-24",
+      "news_as_of": "2026-12-28",
+      "sha256": {
+        "md": "76c1a9e3b80579eda8ea31e4cfee02dcc213ade01a42f207f9f62c0a238d0fe2",
+        "json": "f26f2b61829ff5c99db7beaae2c7e4392fb0019ba5971237145d3d568e36e38c",
+        "pdf": "2ad0ee974e0f22e99a3bc66dd0a4d1856196ca9c02a86e076a381d37ed76fa1f"
+      },
+      "md": "archive/20261229T055141Z-13bf21da/MG.TO/MG.TO-intelligence-20261228.md",
+      "json": "archive/20261229T055141Z-13bf21da/MG.TO/MG.TO-intelligence-20261228.json",
+      "pdf": "archive/20261229T055141Z-13bf21da/MG.TO/MG.TO-intelligence-20261228.pdf",
+      "source_sha256": {
+        "quant": "909adcb71002ca12665cb2fdec62e58b6ae0e135b782a18de2e77a4ada110074",
+        "info": "efb1bf5834c5690286c6da26a9a6e31fecde81ea3d6d89f0c53a020788df60f3",
+        "ai-intel": "e1fc50743eb76266664a8795c1bd343ea994cab4b0206e94f0b1d92518aba209",
+        "rss-items": "5ea4837dd7c589086e683ab9668e91f77d3c6a55c621f8f09fc5fa970c487ad2",
+        "comparables": "6e297efb7134d3d3c1b241f305b9a9b7439704c6d3e236035bfe4e2b9831b2c7",
+        "earnings": "7e241b182be76b7406db277ed0b7250084c1c90a4affac5998a4d12050ec8f04",
+        "edgar": "0fb4ac6501ff5c50449358b8cf60141e388d927d4a3c647ffc89657381083077",
+        "fred": "a257b646f17b3b7c05349bd55a03a8f44d327ee77ae93a9fbfb26325f2e2639e"
+      }
     }
   ],
   "refresh_plan": {
@@ -92213,7 +92240,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "MCO",
-      "META"
+      "META",
+      "MG.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52459551060",
@@ -92302,13 +92330,23 @@
         "edgar": 2.019,
         "regenerate_report": 0.114,
         "report_pdf": 0.565
+      },
+      "MG.TO": {
+        "quant": 0.966,
+        "ai_extract": 2.424,
+        "comparables": 1.618,
+        "earnings": 1.068,
+        "edgar": 2.721,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.566
       }
     },
     "current_ticker": "MG.TO",
     "last_progress_at": "2026-12-29T05:52:26.944067+00:00",
     "news_cache_candidates": {
       "MCO": 2,
-      "META": 16
+      "META": 16,
+      "MG.TO": 4
     }
   },
   "last_complete_refresh": "2026-12-28T04:41:33.051219+00:00",
