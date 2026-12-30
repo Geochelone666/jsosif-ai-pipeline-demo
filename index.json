@@ -93546,6 +93546,33 @@
         "edgar": "c9637f9dbafce73892ec4d88083651a365a5b64f8e13042f3fabd6ed1ad162d7",
         "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
       }
+    },
+    {
+      "report_id": "20261230T045225Z-df65c834/AAPL",
+      "ticker": "AAPL",
+      "generated_at": "2026-12-30T04:57:58.785886+00:00",
+      "as_of": "2026-12-29",
+      "quality": "ready",
+      "market_as_of": "2026-12-29",
+      "news_as_of": "2026-12-29",
+      "sha256": {
+        "md": "9b869cfe433784850f9836fe9d07b0cb046b6e715b450f7c33fcc75eb3416ed1",
+        "json": "d50757eac15f4b175be49aa88d44e0325bb514f5d8cb468b2c47ea4effd99bf2",
+        "pdf": "27500f348b717174f9eba38f40a2fb9f840ed0c3b0fba2d58f60e91463ebdcef"
+      },
+      "md": "archive/20261230T045225Z-df65c834/AAPL/AAPL-intelligence-20261229.md",
+      "json": "archive/20261230T045225Z-df65c834/AAPL/AAPL-intelligence-20261229.json",
+      "pdf": "archive/20261230T045225Z-df65c834/AAPL/AAPL-intelligence-20261229.pdf",
+      "source_sha256": {
+        "quant": "0d465e9329d447b88fce399f57e0b7032a447c63ca83961d5d4eb1fcc61796c6",
+        "info": "6d321a0fdc4d8508b5f6dfeb9a21b4a37a23faed003614eae9930be988b8080f",
+        "ai-intel": "627f3a61d017fcb6c370107ac0cd21329ecffed8818a54bfd2222931960bd73f",
+        "rss-items": "915e3c781de6a115d04c1ce17fa44128930707a0cf24e803975b230ed17ee7f8",
+        "comparables": "9298f352b3cf5097ccb3e60db661cbfd6c23cb18b779883fd91ed473bfc731fc",
+        "earnings": "63c6e4ca891993c37393ccd137c7be6dad1c77d1cc9a2dc0c6ba0c03b60c8ef7",
+        "edgar": "c4caef2bbe3026d563d6747f452c8862d71ff1184b971ad6bcad4dbf34da9733",
+        "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
+      }
     }
   ],
   "refresh_plan": {
@@ -93731,7 +93758,8 @@
       "TSM",
       "V",
       "VRTX",
-      "XYL"
+      "XYL",
+      "AAPL"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52682114591",
@@ -93874,6 +93902,15 @@
         "edgar": 1.868,
         "regenerate_report": 0.115,
         "report_pdf": 0.566
+      },
+      "AAPL": {
+        "quant": 1.016,
+        "ai_extract": 2.87,
+        "comparables": 1.468,
+        "earnings": 1.117,
+        "edgar": 1.818,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.615
       }
     },
     "current_ticker": "AAPL",
@@ -93886,7 +93923,8 @@
       "TSM": 17,
       "V": 13,
       "VRTX": 13,
-      "XYL": 4
+      "XYL": 4,
+      "AAPL": 10
     }
   },
   "last_complete_refresh": "2026-12-29T05:51:41.587868+00:00",
