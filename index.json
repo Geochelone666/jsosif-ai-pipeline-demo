@@ -93573,6 +93573,33 @@
         "edgar": "c4caef2bbe3026d563d6747f452c8862d71ff1184b971ad6bcad4dbf34da9733",
         "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
       }
+    },
+    {
+      "report_id": "20261230T045225Z-df65c834/ACN",
+      "ticker": "ACN",
+      "generated_at": "2026-12-30T04:58:12.006781+00:00",
+      "as_of": "2026-12-29",
+      "quality": "ready",
+      "market_as_of": "2026-12-29",
+      "news_as_of": "2026-12-29",
+      "sha256": {
+        "md": "dc0b5121ca4286070c60f99ccbf956fcd6d6d2a2d46f5f8edfaa0076221acee4",
+        "json": "9bb727f996d31a3e4a95bd644618500ea2b1de1a007c348f2dc88c82cce0da2c",
+        "pdf": "1a56f7cfa4eddf327a999aa2ac6aea9d1cf5e4d719455fe71bfcc310f44a4696"
+      },
+      "md": "archive/20261230T045225Z-df65c834/ACN/ACN-intelligence-20261229.md",
+      "json": "archive/20261230T045225Z-df65c834/ACN/ACN-intelligence-20261229.json",
+      "pdf": "archive/20261230T045225Z-df65c834/ACN/ACN-intelligence-20261229.pdf",
+      "source_sha256": {
+        "quant": "f3cda2e049fb0055e3ce09dc5f375f5114e770cbc434bef4e14c6c92763760d0",
+        "info": "acf8672993539ca9ae654aa6e5f0790765f0cb877df6beb2a885c7e8da6ec13b",
+        "ai-intel": "91b612ba64399b084249122ee135ff5bf669e9564e13334227439563480292c9",
+        "rss-items": "d1ef5304e215f73af36ffffec1761b2cf699dc09d7b5930f26399d325d6f65eb",
+        "comparables": "5bcaf19e4dbec080bac314e5c70a4ad9216a1fc2fd632bf84368a3a40b3702bd",
+        "earnings": "4d04662c81b4aa7ee4a74cc5e02270d2be6db96157b49a8d45c3995558765059",
+        "edgar": "15cbce26971166d44657e5c55793a38c247c63b0e3e32b2f28e30a1669e02e1a",
+        "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
+      }
     }
   ],
   "refresh_plan": {
@@ -93759,7 +93786,8 @@
       "V",
       "VRTX",
       "XYL",
-      "AAPL"
+      "AAPL",
+      "ACN"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52682114591",
@@ -93911,6 +93939,15 @@
         "edgar": 1.818,
         "regenerate_report": 0.114,
         "report_pdf": 0.615
+      },
+      "ACN": {
+        "quant": 1.016,
+        "ai_extract": 0.515,
+        "comparables": 1.719,
+        "earnings": 1.067,
+        "edgar": 2.119,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.566
       }
     },
     "current_ticker": "ACN",
@@ -93924,7 +93961,8 @@
       "V": 13,
       "VRTX": 13,
       "XYL": 4,
-      "AAPL": 10
+      "AAPL": 10,
+      "ACN": 7
     }
   },
   "last_complete_refresh": "2026-12-29T05:51:41.587868+00:00",
