@@ -93384,6 +93384,33 @@
         "edgar": "689306436168e86e84392119b214df06db301e2421275806492282f9b449bacc",
         "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
       }
+    },
+    {
+      "report_id": "20261230T045225Z-df65c834/TD.TO",
+      "ticker": "TD.TO",
+      "generated_at": "2026-12-30T04:54:24.723214+00:00",
+      "as_of": "2026-12-29",
+      "quality": "ready",
+      "market_as_of": "2026-12-29",
+      "news_as_of": "2026-12-29",
+      "sha256": {
+        "md": "5e83afea8e06a694042084d520b36430385f3bff27554c94f46a906cc39b0c3d",
+        "json": "d701debd61b0105b413d635a5fd891ed7e9d418d477fbeecb4354204164b9b9d",
+        "pdf": "2864f6843389a8f9a83ff482e7b0326da81985139e607058ae1fe39073d7b94e"
+      },
+      "md": "archive/20261230T045225Z-df65c834/TD.TO/TD.TO-intelligence-20261229.md",
+      "json": "archive/20261230T045225Z-df65c834/TD.TO/TD.TO-intelligence-20261229.json",
+      "pdf": "archive/20261230T045225Z-df65c834/TD.TO/TD.TO-intelligence-20261229.pdf",
+      "source_sha256": {
+        "quant": "5e189a2986394fbfce65137d7c39dabd00307649bfe5d1bce5b784ec528f5aea",
+        "info": "e64abe96f39c296c9fb80ed31d5d533f39a5944fafc3ab4f3e48f15e4b0c331d",
+        "ai-intel": "d2db02deec884c173111d23153a223664e4f4d5b7ba88cf982059bd9034f6199",
+        "rss-items": "8b9d157c80a401cb074d05c7c1f10c6f5a5b805899c5f627448649680463b99f",
+        "comparables": "6e4729347bebca93ff1acd2be501773b68316c3c76b91d7960f6717760938c1a",
+        "earnings": "1b24b53c5c82ba676982a92c36135715e1416b21b6e67e1f7fb9271b46f444db",
+        "edgar": "fdbad70495d3a20d04a817374040f426c7cc410d49f9120b667b4fa6d7d01276",
+        "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
+      }
     }
   ],
   "refresh_plan": {
@@ -93563,7 +93590,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "AMZN",
-      "T"
+      "T",
+      "TD.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52682114591",
@@ -93652,13 +93680,23 @@
         "edgar": 1.918,
         "regenerate_report": 0.114,
         "report_pdf": 0.616
+      },
+      "TD.TO": {
+        "quant": 1.167,
+        "ai_extract": 0.566,
+        "comparables": 1.618,
+        "earnings": 1.117,
+        "edgar": 0.064,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.565
       }
     },
     "current_ticker": "TD.TO",
     "last_progress_at": "2026-12-30T04:54:16.655767+00:00",
     "news_cache_candidates": {
       "AMZN": 23,
-      "T": 13
+      "T": 13,
+      "TD.TO": 3
     }
   },
   "last_complete_refresh": "2026-12-29T05:51:41.587868+00:00",
