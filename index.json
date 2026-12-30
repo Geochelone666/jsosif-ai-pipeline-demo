@@ -93330,6 +93330,33 @@
         "edgar": "83a60fbd7fc7cbb0ebec5389d20330b894de84b4ec4fb7e1f098408af8b08518",
         "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
       }
+    },
+    {
+      "report_id": "20261230T045225Z-df65c834/AMZN",
+      "ticker": "AMZN",
+      "generated_at": "2026-12-30T04:53:57.136507+00:00",
+      "as_of": "2026-12-29",
+      "quality": "ready",
+      "market_as_of": "2026-12-29",
+      "news_as_of": "2026-12-29",
+      "sha256": {
+        "md": "872af288192deb7878157a4f4cd5d4e750e23154eb7af91a02de225dc0baeb26",
+        "json": "4dadf93821e43a50411760805abdeae7d3b1905cc5ad15da59632f7a26605a3e",
+        "pdf": "4dcbdc3a4e0d7d84cf2eb88d8d6f4c4d8d4c833aa22882f1f094709b5e0302b8"
+      },
+      "md": "archive/20261230T045225Z-df65c834/AMZN/AMZN-intelligence-20261229.md",
+      "json": "archive/20261230T045225Z-df65c834/AMZN/AMZN-intelligence-20261229.json",
+      "pdf": "archive/20261230T045225Z-df65c834/AMZN/AMZN-intelligence-20261229.pdf",
+      "source_sha256": {
+        "quant": "9c0ec4195202d7319916b92f75a742f06a751e801d62dc3989a3e4c6feea7408",
+        "info": "62d9f78679dfcfc426c96fb1b6a765607cc624bb9d84de297c9d71dbff70d383",
+        "ai-intel": "de507d3f04def5ac4615434eb09f056658003840e69b90f72b4a079b09d4e212",
+        "rss-items": "914e7faae339181578e590ce8575822f65524f1e89ce1f13c27fc3f77640b5de",
+        "comparables": "f0e82cac14927a84669f12388500b110518d312da23bd067aa58995bdd86aedf",
+        "earnings": "c5aa96e41b517ead8c2c39f52da2d85ac4f3d0c707e37767a85fe7f4ff4063b9",
+        "edgar": "ccd9fa4e14d6108bd90750f462b94f6b0d2ae75a8c4b3056e515863e444b5ea9",
+        "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
+      }
     }
   ],
   "refresh_plan": {
@@ -93507,7 +93534,8 @@
       "XYL"
     ],
     "successful_tickers": [
-      "JWEL.TO"
+      "JWEL.TO",
+      "AMZN"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52682114591",
@@ -93578,10 +93606,22 @@
         "edgar": 0.064,
         "regenerate_report": 0.164,
         "report_pdf": 0.716
+      },
+      "AMZN": {
+        "quant": 1.017,
+        "ai_extract": 64.579,
+        "comparables": 1.768,
+        "earnings": 1.117,
+        "edgar": 2.47,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.615
       }
     },
     "current_ticker": "AMZN",
-    "last_progress_at": "2026-12-30T04:52:42.409585+00:00"
+    "last_progress_at": "2026-12-30T04:52:42.409585+00:00",
+    "news_cache_candidates": {
+      "AMZN": 23
+    }
   },
   "last_complete_refresh": "2026-12-29T05:51:41.587868+00:00",
   "last_complete_business_date": "2026-12-28"
