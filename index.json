@@ -94302,6 +94302,33 @@
         "edgar": "3214c434e70d7092ff0accae48dcba2b6f7017f49e7125a7864af940aaa6ccc1",
         "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
       }
+    },
+    {
+      "report_id": "20261230T045225Z-df65c834/MU",
+      "ticker": "MU",
+      "generated_at": "2026-12-30T05:14:47.953389+00:00",
+      "as_of": "2026-12-29",
+      "quality": "degraded",
+      "market_as_of": "2026-12-29",
+      "news_as_of": "2026-12-29",
+      "sha256": {
+        "md": "5a57a46af1b9d70ae264201466f4bbb9bd65371206324c592b4ad5c918894005",
+        "json": "89c058986ee323fe14a6e58b67a42ecdad18edb490d04e88618b8d0be31f2a4c",
+        "pdf": "d3077c153a40b7e943b33d24ad108cb0b77a8b956abbd93b432476a966357511"
+      },
+      "md": "archive/20261230T045225Z-df65c834/MU/MU-intelligence-20261229.md",
+      "json": "archive/20261230T045225Z-df65c834/MU/MU-intelligence-20261229.json",
+      "pdf": "archive/20261230T045225Z-df65c834/MU/MU-intelligence-20261229.pdf",
+      "source_sha256": {
+        "quant": "575e0269445158e9989f7cf85910f459f904e68826cd1f842ad0f313c05562d4",
+        "info": "6c8689232b3c934ca33137184121aed992c13366f390150987d203402047f3d4",
+        "ai-intel": "37cf921111d70f4d14df30ff13002beb538c5dd6838ec13c988e696565a4221b",
+        "rss-items": "20f15f36d5476d811c196b78906817b5e0ae62191490bfe889e277afbc0e8d67",
+        "comparables": "32b44cc8fd012930453bb9a5348e867fdd9669bc5be0cfb2caced0356a2f4305",
+        "earnings": "e2de94ee8c500a7aa385c6793975c87e40710618610f66c2190fb6bd29aa1220",
+        "edgar": "1aec822bd8688ae9c91837d4f321964273012411a132ae617de148287713c20b",
+        "fred": "0ade1e0d16f742348e0614e2dbbe9a0799f9a266ed272f28d0bb928d47c59d53"
+      }
     }
   ],
   "refresh_plan": {
@@ -94515,13 +94542,15 @@
       "MCO",
       "META",
       "MG.TO",
-      "MSFT"
+      "MSFT",
+      "MU"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52682114591",
     "degraded_tickers": [
       "JWEL.TO",
-      "GOOGL"
+      "GOOGL",
+      "MU"
     ],
     "failed_tickers": [],
     "failures": [],
@@ -94911,6 +94940,15 @@
         "edgar": 1.868,
         "regenerate_report": 0.114,
         "report_pdf": 0.616
+      },
+      "MU": {
+        "quant": 1.066,
+        "ai_extract": 87.54,
+        "comparables": 1.869,
+        "earnings": 1.219,
+        "edgar": 1.919,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.615
       }
     },
     "current_ticker": "MU",
@@ -94951,7 +94989,8 @@
       "MCO": 2,
       "META": 17,
       "MG.TO": 2,
-      "MSFT": 20
+      "MSFT": 20,
+      "MU": 21
     }
   },
   "last_complete_refresh": "2026-12-29T05:51:41.587868+00:00",
