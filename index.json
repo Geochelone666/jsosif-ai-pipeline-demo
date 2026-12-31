@@ -94707,6 +94707,33 @@
         "edgar": "d07a86b21e04a792b7e86f5ceb8024014c65bfb1e0d5a097eb427142ed4bed6e",
         "fred": "33317508180e65367d6312b07ab66b57a748a05437517c6fb58245af37b251fb"
       }
+    },
+    {
+      "report_id": "20261231T045607Z-fd6afa06/MU",
+      "ticker": "MU",
+      "generated_at": "2026-12-31T04:59:51.638881+00:00",
+      "as_of": "2026-12-30",
+      "quality": "ready",
+      "market_as_of": "2026-12-30",
+      "news_as_of": "2026-12-30",
+      "sha256": {
+        "md": "03037f9658b38f8bf54cb6fbfc9f8b37a4ab9aecc68161062938329c07134010",
+        "json": "19df404b5acfd0862c2bfc4377d6a0ebe6b5080e9b5640f595d999d0a1c12ef2",
+        "pdf": "4d29f0332006d0079bf322d14e45f7428304c383de371ee02efd2a8bebc8a9b1"
+      },
+      "md": "archive/20261231T045607Z-fd6afa06/MU/MU-intelligence-20261230.md",
+      "json": "archive/20261231T045607Z-fd6afa06/MU/MU-intelligence-20261230.json",
+      "pdf": "archive/20261231T045607Z-fd6afa06/MU/MU-intelligence-20261230.pdf",
+      "source_sha256": {
+        "quant": "7e6e884fbe9b02a6b9d38ff8bf10bcd9ca7e2719deec74e11aebc4dd2406b7b9",
+        "info": "4db8db811b457d99f9cb000ccfb05ff25c9d201e1589388a9e94f103125fa71f",
+        "ai-intel": "9e6aa028b05ae8a54bc7c40dfc74f7e4a8da85200b47b952adb887a4d6681d42",
+        "rss-items": "1991f18adbe72d3e4907e1dfaca65f362710e2c6a5794e0c2c970b8dc23b2db4",
+        "comparables": "83f7cfb993651e51ab0ff574c531f0e692c4b45e8376784334d79df07099b67f",
+        "earnings": "e2de94ee8c500a7aa385c6793975c87e40710618610f66c2190fb6bd29aa1220",
+        "edgar": "1aec822bd8688ae9c91837d4f321964273012411a132ae617de148287713c20b",
+        "fred": "33317508180e65367d6312b07ab66b57a748a05437517c6fb58245af37b251fb"
+      }
     }
   ],
   "refresh_plan": {
@@ -94885,7 +94912,8 @@
     ],
     "successful_tickers": [
       "JWEL.TO",
-      "GOOGL"
+      "GOOGL",
+      "MU"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52904713058",
@@ -94965,12 +94993,22 @@
         "edgar": 2.067,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
+      },
+      "MU": {
+        "quant": 0.969,
+        "ai_extract": 122.754,
+        "comparables": 1.568,
+        "earnings": 1.217,
+        "edgar": 2.169,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.466
       }
     },
     "current_ticker": "MU",
     "last_progress_at": "2026-12-31T04:57:39.244137+00:00",
     "news_cache_candidates": {
-      "GOOGL": 18
+      "GOOGL": 18,
+      "MU": 21
     }
   },
   "last_complete_refresh": "2026-12-30T04:52:25.793692+00:00",
