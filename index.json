@@ -95166,6 +95166,33 @@
         "edgar": "76057c8b8f72a745fc1194dbb80bb705c0610eddb11c5321d03b066cc967e720",
         "fred": "33317508180e65367d6312b07ab66b57a748a05437517c6fb58245af37b251fb"
       }
+    },
+    {
+      "report_id": "20261231T045607Z-fd6afa06/META",
+      "ticker": "META",
+      "generated_at": "2026-12-31T05:07:05.184838+00:00",
+      "as_of": "2026-12-30",
+      "quality": "ready",
+      "market_as_of": "2026-12-30",
+      "news_as_of": "2026-12-30",
+      "sha256": {
+        "md": "d30785c33657c15d5117bbeea7f8b666e49098e97e0387496d28f145c55f259e",
+        "json": "c63d109803fc9b91581dec8b2a9600ef0173b8e85eb6d0c3d584f80fc57ed837",
+        "pdf": "fbbd6ddd033303b34fd90704afff05fddd34159379f93579befc9ccfa0fc76fe"
+      },
+      "md": "archive/20261231T045607Z-fd6afa06/META/META-intelligence-20261230.md",
+      "json": "archive/20261231T045607Z-fd6afa06/META/META-intelligence-20261230.json",
+      "pdf": "archive/20261231T045607Z-fd6afa06/META/META-intelligence-20261230.pdf",
+      "source_sha256": {
+        "quant": "2ba08da4b2dbc4e1a7ceae1dacc10cee24594640494627752951939b52454b4e",
+        "info": "d2ee1f767a82cd9c0f7023aea3e0b4958d3fa463b9a5a2ad211b5567b6e232ad",
+        "ai-intel": "de2fe2ac8694012dd7aafee19591a233437725c72f1d56de69cddae884661571",
+        "rss-items": "02f9dbea9426bcea9ac3d36cde3e9bfc2b500e1953ce731a12dab1c994596bc5",
+        "comparables": "5518b7edb78fb64009e7eea45d0b13a303bf15fd4a4322122343ee10c57d84da",
+        "earnings": "4e3f3f5efc61f9add6142bf155cd9d4af888b74f92e1f70a252d43572235379f",
+        "edgar": "48aa2bdeb44504800639fbf7ceafbd893e23455714235f62c40b3ca49203201e",
+        "fred": "33317508180e65367d6312b07ab66b57a748a05437517c6fb58245af37b251fb"
+      }
     }
   ],
   "refresh_plan": {
@@ -95361,7 +95388,8 @@
       "JPM",
       "MC.PA",
       "MCK",
-      "MCO"
+      "MCO",
+      "META"
     ],
     "reused_tickers": [],
     "workflow_run_id": "52904713058",
@@ -95594,6 +95622,15 @@
         "edgar": 2.168,
         "regenerate_report": 0.114,
         "report_pdf": 0.415
+      },
+      "META": {
+        "quant": 1.016,
+        "ai_extract": 2.87,
+        "comparables": 2.118,
+        "earnings": 1.167,
+        "edgar": 2.318,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.465
       }
     },
     "current_ticker": "META",
@@ -95616,7 +95653,8 @@
       "JPM": 20,
       "MC.PA": 2,
       "MCK": 9,
-      "MCO": 2
+      "MCO": 2,
+      "META": 21
     }
   },
   "last_complete_refresh": "2026-12-30T04:52:25.793692+00:00",
