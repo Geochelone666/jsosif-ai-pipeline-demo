@@ -96813,6 +96813,33 @@
         "edgar": "1c379c91a6cfa737d5d731ce6fe954a101161a600ef6bbf75811386c15d4dfed",
         "fred": "e539f79836b3b61bfd70bd51fa10a691417bd8358efde223b8ffd5857d3722fa"
       }
+    },
+    {
+      "report_id": "20270101T051715Z-58433a06/ATD.TO",
+      "ticker": "ATD.TO",
+      "generated_at": "2027-01-01T05:31:34.162893+00:00",
+      "as_of": "2026-12-31",
+      "quality": "ready",
+      "market_as_of": "2026-12-31",
+      "news_as_of": "2026-12-31",
+      "sha256": {
+        "md": "010ba49b603a1d485f7454460e751ad095e30950abec6e952d7bcad8005dafb4",
+        "json": "ba9f52bc01d4ff8aadbb60938bfd5e317f5b0594495b4ed564a309380ad25c08",
+        "pdf": "98741959fa2bcd1270830514b1b5b9431a60087465ce81eef7e41917cc639c94"
+      },
+      "md": "archive/20270101T051715Z-58433a06/ATD.TO/ATD.TO-intelligence-20261231.md",
+      "json": "archive/20270101T051715Z-58433a06/ATD.TO/ATD.TO-intelligence-20261231.json",
+      "pdf": "archive/20270101T051715Z-58433a06/ATD.TO/ATD.TO-intelligence-20261231.pdf",
+      "source_sha256": {
+        "quant": "d231a10786c8394649ad81c2880563e2b454b11ab72b6df251b994a283a342a2",
+        "info": "2fbd8a9eb51d0b1e2fa5ba5fdbfea3a6043d73a7b00ef16e054462771b4ab0da",
+        "ai-intel": "229fb6ca64a808401a285e1030e2ec9ee24ed1fdc4f21b7bbe297f61c6ee3a0f",
+        "rss-items": "fd54a76a11cd4d9adcab7f110c5e05d1243ead449ef5d44590a7bfa31c427abe",
+        "comparables": "7e2349577bc21d8fc9ca6eacc571247eb3bcf5d5ec009ac56c27947d58f21151",
+        "earnings": "5e5663bae17c04e859c3782ce7136fd07b7c925277aebfcde12aa2b7b8efd645",
+        "edgar": "4b862c74e0a8c8a2d3bb8372a327da1726e0e1e6d23d18f25b594ad5f28d6342",
+        "fred": "e539f79836b3b61bfd70bd51fa10a691417bd8358efde223b8ffd5857d3722fa"
+      }
     }
   ],
   "refresh_plan": {
@@ -97019,7 +97046,8 @@
       "AMD",
       "AMTM",
       "AMZN",
-      "ASML"
+      "ASML",
+      "ATD.TO"
     ],
     "reused_tickers": [],
     "workflow_run_id": "53093285888",
@@ -97351,6 +97379,15 @@
         "edgar": 2.722,
         "regenerate_report": 0.114,
         "report_pdf": 0.619
+      },
+      "ATD.TO": {
+        "quant": 1.117,
+        "ai_extract": 0.516,
+        "comparables": 1.768,
+        "earnings": 1.218,
+        "edgar": 0.064,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.566
       }
     },
     "current_ticker": "ATD.TO",
@@ -97384,7 +97421,8 @@
       "AMD": 16,
       "AMTM": 2,
       "AMZN": 21,
-      "ASML": 22
+      "ASML": 22,
+      "ATD.TO": 3
     }
   },
   "last_complete_refresh": "2026-12-31T04:56:07.702943+00:00",
