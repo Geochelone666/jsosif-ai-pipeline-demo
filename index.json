@@ -96084,6 +96084,33 @@
         "edgar": "0fb4ac6501ff5c50449358b8cf60141e388d927d4a3c647ffc89657381083077",
         "fred": "e539f79836b3b61bfd70bd51fa10a691417bd8358efde223b8ffd5857d3722fa"
       }
+    },
+    {
+      "report_id": "20270101T051715Z-58433a06/MSFT",
+      "ticker": "MSFT",
+      "generated_at": "2027-01-01T05:19:02.524752+00:00",
+      "as_of": "2026-12-31",
+      "quality": "ready",
+      "market_as_of": "2026-12-31",
+      "news_as_of": "2026-12-31",
+      "sha256": {
+        "md": "3d5c7dfbd12582a7d74d83f24a699f02d49cce30dcffda29583b46e88627e1bc",
+        "json": "16a98234ce6f7e820e271e2a89ef8c49044dfec596c3ee2a74853af7ab8c8089",
+        "pdf": "fb8a0ef38cd2fb405787ee9b36cd019d0240047b463fea2e5772809bc1512dc0"
+      },
+      "md": "archive/20270101T051715Z-58433a06/MSFT/MSFT-intelligence-20261231.md",
+      "json": "archive/20270101T051715Z-58433a06/MSFT/MSFT-intelligence-20261231.json",
+      "pdf": "archive/20270101T051715Z-58433a06/MSFT/MSFT-intelligence-20261231.pdf",
+      "source_sha256": {
+        "quant": "635c03a4cd654f1f14585e60947779793f55a79fc2b86047cb7cccbf507e2fac",
+        "info": "d5b41b5673ff4aab1275359ed04cdda98ef69d7d347bcefc3111d21402465406",
+        "ai-intel": "e0ce0ef1bf731874fd568785fc31d89fb633943aad1464fe5b51531d68fe9183",
+        "rss-items": "c4527a3f4f2f71644945f9548c327e9185f19568a3f32eef1672b8ac9ab77807",
+        "comparables": "e3b1deba5f8efff335b33c3914e73e3a394c8bc3647122bc800fb02e1d428e25",
+        "earnings": "a86f06891b8ddaa44a0f3a3749a9ae61f0b30285c3a60aa346a22ae4d90183f4",
+        "edgar": "3214c434e70d7092ff0accae48dcba2b6f7017f49e7125a7864af940aaa6ccc1",
+        "fred": "e539f79836b3b61bfd70bd51fa10a691417bd8358efde223b8ffd5857d3722fa"
+      }
     }
   ],
   "refresh_plan": {
@@ -96263,7 +96290,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "META",
-      "MG.TO"
+      "MG.TO",
+      "MSFT"
     ],
     "reused_tickers": [],
     "workflow_run_id": "53093285888",
@@ -96352,13 +96380,23 @@
         "edgar": 2.621,
         "regenerate_report": 0.114,
         "report_pdf": 0.565
+      },
+      "MSFT": {
+        "quant": 1.166,
+        "ai_extract": 46.595,
+        "comparables": 1.718,
+        "earnings": 1.268,
+        "edgar": 1.97,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.616
       }
     },
     "current_ticker": "MSFT",
     "last_progress_at": "2027-01-01T05:18:05.878696+00:00",
     "news_cache_candidates": {
       "META": 19,
-      "MG.TO": 3
+      "MG.TO": 3,
+      "MSFT": 25
     }
   },
   "last_complete_refresh": "2026-12-31T04:56:07.702943+00:00",
