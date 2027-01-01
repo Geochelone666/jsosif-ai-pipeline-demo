@@ -97110,6 +97110,33 @@
         "edgar": "83c3d9e07b9d286ac249125859caeca15a910785114e8f2db2bd443ca118b3b1",
         "fred": "e539f79836b3b61bfd70bd51fa10a691417bd8358efde223b8ffd5857d3722fa"
       }
+    },
+    {
+      "report_id": "20270101T051715Z-58433a06/EW",
+      "ticker": "EW",
+      "generated_at": "2027-01-01T05:39:50.247778+00:00",
+      "as_of": "2026-12-31",
+      "quality": "ready",
+      "market_as_of": "2026-12-31",
+      "news_as_of": "2026-12-31",
+      "sha256": {
+        "md": "0dc48823f40cb0c687b1e2f67f55e4535b87adcf70bcd92103862d9ba02e2e67",
+        "json": "f8d6af9fce96c1c91893fd087e89df5b6a7ad8f0fc1ee9e207f7101635073602",
+        "pdf": "bc303551e23a436ffbec1ac701cd95b76d7000c81dea8dd74f971e77b8dc4228"
+      },
+      "md": "archive/20270101T051715Z-58433a06/EW/EW-intelligence-20261231.md",
+      "json": "archive/20270101T051715Z-58433a06/EW/EW-intelligence-20261231.json",
+      "pdf": "archive/20270101T051715Z-58433a06/EW/EW-intelligence-20261231.pdf",
+      "source_sha256": {
+        "quant": "4db13860e17f95a156ce16d31d9c3597e272cdb725d5d7331e5e32f354a563ea",
+        "info": "bb79a9d1d535aa11fcfbec62feb3758deb07a4b10cd7cbbe35c010c792460fa1",
+        "ai-intel": "523fd3229bd0e75e293150a80182bce70da722bca476691b392579ba9e93a892",
+        "rss-items": "6c3274874f2af88f1e093b0cd019c952849405140de923f2790b81e33195de61",
+        "comparables": "8ba07f90280b06c5ecb9fbbf309b5e8dede8b23f9e6e818a17708274d8978809",
+        "earnings": "5c7f9e11874aab7a52df4ec11ec63598b3b19552d0ab959fe041302f913f16ad",
+        "edgar": "748e4b58d0461f2a9407df065979e185a9fda127e302722f6c92bd9f1a058025",
+        "fred": "e539f79836b3b61bfd70bd51fa10a691417bd8358efde223b8ffd5857d3722fa"
+      }
     }
   ],
   "refresh_plan": {
@@ -97327,7 +97354,8 @@
       "CSCO",
       "CSU.TO",
       "DIS",
-      "ENB"
+      "ENB",
+      "EW"
     ],
     "reused_tickers": [],
     "workflow_run_id": "53093285888",
@@ -97758,6 +97786,15 @@
         "edgar": 3.072,
         "regenerate_report": 0.114,
         "report_pdf": 0.566
+      },
+      "EW": {
+        "quant": 1.168,
+        "ai_extract": 2.271,
+        "comparables": 1.868,
+        "earnings": 1.268,
+        "edgar": 2.671,
+        "regenerate_report": 0.115,
+        "report_pdf": 0.565
       }
     },
     "current_ticker": "EW",
@@ -97802,7 +97839,8 @@
       "CSCO": 18,
       "CSU.TO": 1,
       "DIS": 22,
-      "ENB": 11
+      "ENB": 11,
+      "EW": 3
     }
   },
   "last_complete_refresh": "2026-12-31T04:56:07.702943+00:00",
