@@ -97434,6 +97434,33 @@
         "edgar": "42a3cb93fc6de3760afac99c1c28e3a57374ebfca491329c46a5f52659fa7dd9",
         "fred": "ec5b221009a6b54b89cb101abfeaf2304e8776fca44d5bf03aa7a8f7c23d55b4"
       }
+    },
+    {
+      "report_id": "20270102T044637Z-5ed11cab/TSM",
+      "ticker": "TSM",
+      "generated_at": "2027-01-02T04:48:07.834773+00:00",
+      "as_of": "2027-01-01",
+      "quality": "ready",
+      "market_as_of": "2026-12-31",
+      "news_as_of": "2027-01-01",
+      "sha256": {
+        "md": "3059904ffefe0e61019b28d7b14e3be22fabb489e3cb90d75022a3368304b27e",
+        "json": "813995142d38f67be338cdcd6283b205db7975a547d4cd0c4903fe9eebce5ca1",
+        "pdf": "1d486e616cbff0bbcbc19432816b03ba530025b9261312bb6f850741077dc3cb"
+      },
+      "md": "archive/20270102T044637Z-5ed11cab/TSM/TSM-intelligence-20270101.md",
+      "json": "archive/20270102T044637Z-5ed11cab/TSM/TSM-intelligence-20270101.json",
+      "pdf": "archive/20270102T044637Z-5ed11cab/TSM/TSM-intelligence-20270101.pdf",
+      "source_sha256": {
+        "quant": "09d83d0af5cdba88260724bb1a0ab22124a3db22e7c8abb6a6821ada86b887ff",
+        "info": "17e4d96cad44c31de6da835ed8cc20b51652072d82e743f46e3768612bf5bd58",
+        "ai-intel": "db9ef76b3caccfa96b1d01a08a788e88df04387a369785c4deedccf0db45c98d",
+        "rss-items": "fb2d365998643f15240c7ecb91c8ba03f7492cde0b883e456ef4bba93fcbd5b6",
+        "comparables": "d769c10a5645b3032249b44076c46a8ef079894385f654231a0c72d3283f3f8b",
+        "earnings": "8e9d7f712489020cf296f44938c8150ec1ee4b5cf36865430ab6bff93db82659",
+        "edgar": "6926ecf322b7d73e23f466fc41aeeaf0a9909607c7d690f772090f5197ed62b7",
+        "fred": "ec5b221009a6b54b89cb101abfeaf2304e8776fca44d5bf03aa7a8f7c23d55b4"
+      }
     }
   ],
   "refresh_plan": {
@@ -97613,7 +97640,8 @@
     "successful_tickers": [
       "JWEL.TO",
       "TD.TO",
-      "TMC"
+      "TMC",
+      "TSM"
     ],
     "reused_tickers": [],
     "workflow_run_id": "53249968305",
@@ -97702,13 +97730,23 @@
         "edgar": 2.27,
         "regenerate_report": 0.114,
         "report_pdf": 0.516
+      },
+      "TSM": {
+        "quant": 0.967,
+        "ai_extract": 36.178,
+        "comparables": 1.769,
+        "earnings": 1.168,
+        "edgar": 2.521,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.566
       }
     },
     "current_ticker": "TSM",
     "last_progress_at": "2027-01-02T04:47:21.630402+00:00",
     "news_cache_candidates": {
       "TD.TO": 3,
-      "TMC": 8
+      "TMC": 8,
+      "TSM": 18
     }
   },
   "last_complete_refresh": "2027-01-01T05:17:15.504701+00:00",
