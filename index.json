@@ -97515,6 +97515,33 @@
         "edgar": "f085527fbea5b719a7c0a140c4fdeabf76bfcafb9a6e883cb1e85fb75e9a3998",
         "fred": "ec5b221009a6b54b89cb101abfeaf2304e8776fca44d5bf03aa7a8f7c23d55b4"
       }
+    },
+    {
+      "report_id": "20270102T044637Z-5ed11cab/XYL",
+      "ticker": "XYL",
+      "generated_at": "2027-01-02T04:49:05.584866+00:00",
+      "as_of": "2027-01-01",
+      "quality": "ready",
+      "market_as_of": "2026-12-31",
+      "news_as_of": "2027-01-01",
+      "sha256": {
+        "md": "974c0a94601d186c64312820deb1b451c196c5bf2d15a13f4f3d5161c6474fed",
+        "json": "0480ad1c3c005f325cbfb3e661cd0f5f2e89965f1c6b22afb1dec2e39f99dfed",
+        "pdf": "c41f0409f85cad99495fbd704270918d7895e6dfa3eb241a54f4f3b5ceb774fd"
+      },
+      "md": "archive/20270102T044637Z-5ed11cab/XYL/XYL-intelligence-20270101.md",
+      "json": "archive/20270102T044637Z-5ed11cab/XYL/XYL-intelligence-20270101.json",
+      "pdf": "archive/20270102T044637Z-5ed11cab/XYL/XYL-intelligence-20270101.pdf",
+      "source_sha256": {
+        "quant": "3b1401564ed4dfca2128a117f42dd6e29083439c9605874e96a30af89b1b11fc",
+        "info": "018abab2dec0bfef80b16d132c24092120415278f027b871d8ea77c86c942d77",
+        "ai-intel": "0a49e00010faf7123b74a433163e5cd2744b15c9bd9a96acf535b8a08e407617",
+        "rss-items": "dca4736d63ae2fac109ecfecc6b89f0687356ff879435d826a4fcb9163646fc2",
+        "comparables": "0b043c95ddd2921ad7b168cdbddcab0a889aaf22820903ed40e414cb09517878",
+        "earnings": "011bab96f93bd90e06cb0756137dd1692cb0064b5e30806de9d6a5331a694dac",
+        "edgar": "c9637f9dbafce73892ec4d88083651a365a5b64f8e13042f3fabd6ed1ad162d7",
+        "fred": "ec5b221009a6b54b89cb101abfeaf2304e8776fca44d5bf03aa7a8f7c23d55b4"
+      }
     }
   ],
   "refresh_plan": {
@@ -97697,7 +97724,8 @@
       "TMC",
       "TSM",
       "V",
-      "VRTX"
+      "VRTX",
+      "XYL"
     ],
     "reused_tickers": [],
     "workflow_run_id": "53249968305",
@@ -97813,6 +97841,15 @@
         "edgar": 2.02,
         "regenerate_report": 0.114,
         "report_pdf": 0.518
+      },
+      "XYL": {
+        "quant": 1.016,
+        "ai_extract": 2.472,
+        "comparables": 1.668,
+        "earnings": 1.067,
+        "edgar": 2.07,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.566
       }
     },
     "current_ticker": "XYL",
@@ -97822,7 +97859,8 @@
       "TMC": 8,
       "TSM": 18,
       "V": 14,
-      "VRTX": 8
+      "VRTX": 8,
+      "XYL": 3
     }
   },
   "last_complete_refresh": "2027-01-01T05:17:15.504701+00:00",
