@@ -98163,6 +98163,33 @@
         "edgar": "03ef020248d59ce665e95e6aae8f048cdfe42b0a4406bb5ae1c91074ba5591fb",
         "fred": "ec5b221009a6b54b89cb101abfeaf2304e8776fca44d5bf03aa7a8f7c23d55b4"
       }
+    },
+    {
+      "report_id": "20270102T044637Z-5ed11cab/MC.PA",
+      "ticker": "MC.PA",
+      "generated_at": "2027-01-02T04:57:59.576710+00:00",
+      "as_of": "2027-01-01",
+      "quality": "ready",
+      "market_as_of": "2026-12-31",
+      "news_as_of": "2027-01-01",
+      "sha256": {
+        "md": "65e28bc195a603d0dc4bed15e83f6f16bf83de0610723828cdd5c06fbaa4ddcc",
+        "json": "04076effb9d4da55592c622c2c2f8bae6663f4ee571c39a96aa13e9a39b9f734",
+        "pdf": "ea5cf8c8a78270927967aac316e39859e10ba5e52850131d6b389df22fb242c5"
+      },
+      "md": "archive/20270102T044637Z-5ed11cab/MC.PA/MC.PA-intelligence-20270101.md",
+      "json": "archive/20270102T044637Z-5ed11cab/MC.PA/MC.PA-intelligence-20270101.json",
+      "pdf": "archive/20270102T044637Z-5ed11cab/MC.PA/MC.PA-intelligence-20270101.pdf",
+      "source_sha256": {
+        "quant": "a4eca2079a8ecc97b2fae65a8a8379f7dc8648d6a082accf1203e22d23151ce7",
+        "info": "509c75e47dbde2dcd65812514a374d6f4f87f6b7128643aa6ffc0e5055485855",
+        "ai-intel": "6e7f9675c1718d6e18cc0baec7b14385575d70c3d077d3e027aa5f1f418319d2",
+        "rss-items": "5a7df3e1570fd9e6ce1558f22e2f123b404cab6996e326edbf2873be8ac9c2d4",
+        "comparables": "15e31e2964a8239299e57c5487686fbdbca46b264c5218760490264f33c3fda4",
+        "earnings": "68ecd8122358bf8fb36e8b24abd7780171728f2738dbbdf237ee43450b0f09e6",
+        "edgar": "c3adc003a1afa8354b44bd5c85d3fd7e6871888fe607729ec456f248ace5a5db",
+        "fred": "ec5b221009a6b54b89cb101abfeaf2304e8776fca44d5bf03aa7a8f7c23d55b4"
+      }
     }
   ],
   "refresh_plan": {
@@ -98369,7 +98396,8 @@
       "GOOGL",
       "ISRG",
       "J",
-      "JPM"
+      "JPM",
+      "MC.PA"
     ],
     "reused_tickers": [],
     "workflow_run_id": "53249968305",
@@ -98701,6 +98729,15 @@
         "edgar": 1.97,
         "regenerate_report": 0.114,
         "report_pdf": 0.565
+      },
+      "MC.PA": {
+        "quant": 0.966,
+        "ai_extract": 17.221,
+        "comparables": 1.668,
+        "earnings": 1.018,
+        "edgar": 0.064,
+        "regenerate_report": 0.114,
+        "report_pdf": 0.516
       }
     },
     "current_ticker": "MC.PA",
@@ -98733,7 +98770,8 @@
       "GOOGL": 23,
       "ISRG": 8,
       "J": 3,
-      "JPM": 15
+      "JPM": 15,
+      "MC.PA": 2
     }
   },
   "last_complete_refresh": "2027-01-01T05:17:15.504701+00:00",
